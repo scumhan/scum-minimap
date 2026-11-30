@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.7.3","fileSize":"124MB","inLanguage":"zh-CN","datePublished":"2026-11-30","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.7.7","fileSize":"126MB","inLanguage":"zh-CN","datePublished":"2026-11-30","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -645,7 +645,7 @@
       <a href="#changelog">更新日志</a>
       <a href="#faq">问题</a>
     </nav>
-    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.7.3</span></button>
+    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.7.7</span></button>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="tnav" aria-label="打开页面目录">目录</button>
   </div>
 </div>
@@ -653,7 +653,7 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.7.3</span> <s>·</s> <span data-date>2026-11-30</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
+      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.7.7</span> <s>·</s> <span data-date>2026-11-30</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
       <h1>SCUM <em>小地图</em><small>Real-time tactical radar</small></h1>
       <p class="lede">
         自动读游戏坐标，在屏幕上画一个实时雷达。<br>
@@ -663,7 +663,7 @@
         <span>不读内存</span><span>不注入游戏</span><span>不改游戏文件</span><span>不上传存档</span>
       </p>
       <div class="cta">
-        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.7.3</span> · <span data-size>124 MB</span> · Win10/11</span></span></button>
+        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.7.7</span> · <span data-size>126 MB</span> · Win10/11</span></span></button>
         <button class="btn btn-ghost" id="dlMirror" type="button"><span>🚀 国内加速下载<span class="btn-sub">备用线路 · 同一个包</span></span></button>
       </div>
       <p class="site-url">本站地址 <code>scumhan.github.io/scum-minimap</code> · 收藏这一页，更新都在这</p>
@@ -856,7 +856,7 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="sec-no">01 / FEATURES</span>
-      <h2><span data-ver>v1.7.3</span> 全部功能</h2>
+      <h2><span data-ver>v1.7.7</span> 全部功能</h2>
       <p class="sec-sub">五大类、三十一个设置分页、九十二张卡片，全在这里。每一项都能单独开关，改完当场生效，没有「保存」按钮。</p>
     </div>
 
@@ -1316,14 +1316,80 @@
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.7.3</span>，一共一百七十三批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.7.7</span>，一共一百七十七批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v1.7.3</span>
+                <span class="clv">v1.7.7</span>
                 <span class="clnew">最新</span>
+                <span class="clt">UE4SS 这版终于能装上了</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>🚀 启动参数这次真的传进游戏了</b>　以前有 mod 或 UE4SS 启用时，程序走的是 Steam 的启动命令，SCUM 收不到后面的参数：BattlEye 没关，注入文件直接被拦，UE4SS 等于没装。现在带参数时直接跑 Win64 目录里的 SCUM.exe，只有 mod 全关才走 Steam。</li>
+                  <li><b>🧩 蓝图加载器按社区默认关掉</b>　它俩会扫 pak、hook 蓝图类，而 SCUM 的玩家控制器正好是蓝图类，装了就卡启动。默认只开 Keybinds，要跑蓝图 mod 自己去 ue4ss 目录下的 mods.json 打开。</li>
+                  <li><b>↩️ 覆盖安装能把开关关回去</b>　以前装过一次的，重装时会把内置那几个设回作者默认，你自己加的 mod 不动。</li>
+                  <li><b>🗑 「检查新版」按钮删了</b>　它查的是 UE4SS 官方仓库的最新版，现在挂的是 v4.0.0 —— 那个版本在 SCUM 1.3.6 上装了就进不去，查出来只会把人往坑里带。按钮和背后整条查询链路一起删掉，以后也不查了。</li>
+                  <li><b>📦 安装只认内置包</b>　UE4SS 页签现在只剩一个「安装 UE4SS」，装的永远是内置的 SCUM-Clean v3.0.1-451；内置包缺失时直接提示重装，不会再偷偷去下最新版。</li>
+                  <li><b>🌐 单测 766 项全过</b></li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.7.6</span>
+                <span class="clt">装完 UE4SS 卡启动，把蓝图加载器关掉</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.7.7 一起发</b></li>
+                  <li><b>🚀 启动游戏时参数其实没传进去</b>　有 mod 时走的是 Steam 的启动命令，SCUM 收不到后面的参数，BattlEye 没关，注入文件被拦。现在带参数时直接跑 Win64 里的 SCUM.exe。</li>
+                  <li><b>🧩 默认只开 Keybinds</b>　蓝图加载器两个会扫 pak、hook 蓝图类，装了就卡启动，跟包作者默认保持一致关着。</li>
+                  <li><b>↩️ 覆盖安装能把开关关回去</b>　以前装过一次的用户，重装不会改回默认；现在会把内置那几个设回作者默认，用户自己加的 mod 不碰。</li>
+                  <li><b>🛡 启动参数不变</b>　关闭反作弊和文件访问日志两个参数照旧带上。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.7.5</span>
+                <span class="clt">UE4SS 换成 SCUM 能跑的稳定版</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.7.7 一起发</b></li>
+                  <li><b>📦 内置 UE4SS 换包</b>　换成 SCUM 社区在用的 SCUM-Clean v3.0.1-451。原来内置的官方 v3.0.1 稳定版是 2024 年的，扫描规则对 SCUM 1.3.6 已经失效，装了起不来。</li>
+                  <li><b>🗂 认新布局</b>　这个构建把注入代理放在 Win64 根、本体全在 ue4ss 子目录。校验、安装、启停、卸载、备份全部跟着改。</li>
+                  <li><b>🔄 旧版一键迁移</b>　检测到 Win64 根目录那套旧平铺文件时，界面标「旧版」，点「安装 UE4SS」自动备份旧文件再装新版，不会卡在「外部安装冲突」。</li>
+                  <li><b>🧹 卸载分清两套</b>　本程序装的只删清单里的文件，用户自己的 lua mod 留着；外面装的、旧平铺版先备份再清。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.7.4</span>
+                <span class="clt">热键能设单键和鼠标侧键</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.7.7 一起发</b></li>
+                  <li><b>⌨️ 单键能设了</b>　字母、数字、符号、F1~F24 都能单独当热键，录制时不再被挡回去。</li>
+                  <li><b>🖱 鼠标中键和两个侧键能设了</b>　按一下就录上，也能跟 Ctrl / Alt / Shift 组着用；左右键不接，那两个当热键等于点一下就触发。</li>
+                  <li><b>🎯 单键和鼠标键只在游戏里生效</b>　这两类走一个常驻的低级钩子进程，只有前台是 SCUM 时才响应；切到桌面打字、按侧键都不受影响。钩子只监听不吞键，侧键在游戏里原本的功能还在。</li>
+                  <li><b>🪝 钩子进程按需起</b>　没配单键 / 鼠标键就一个进程都不起；挂了按 3 秒起、逐步退到 60 秒重试；主程序退出时一起收掉。</li>
+                  <li><b>🌐 45 个热键框的占位文案改了</b>　从「点这里再按组合键」改成「点这里再按键」，设成单键 / 鼠标键时提示「（只在游戏里生效）」。6 条新文案进 11 个语言包。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.7.3</span>
                 <span class="clt">第一次装就先改采集键</span>
                 <span class="cld">2026-11-30</span>
         </summary>
@@ -4341,7 +4407,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <p>作者 <b>韩老魔</b> · QQ <a href="https://wpa.qq.com/msgrd?v=3&amp;uin=3182380548&amp;site=qq&amp;menu=yes" target="_blank" rel="noopener noreferrer">3182380548</a> · 邮箱 <b>3182380548@qq.com</b></p>
-      <p>当前版本 <b data-ver>v1.7.3</b> · <span data-date>2026-11-30</span></p>
+      <p>当前版本 <b data-ver>v1.7.7</b> · <span data-date>2026-11-30</span></p>
     </div>
     <p class="fine">
       完全免费、无内购、无弹窗骚扰，作者无偿分享给 SCUM 玩家。不收钱、不注册、不上传你的存档。坐标来自游戏自带的「复制位置」功能，程序不读内存、不注入、不改游戏文件。
@@ -4358,11 +4424,11 @@
      发版只改这一段（或跑 scripts/bump_download.js 自动改）
      ══════════════════════════════════════════════════════════ */
   var CFG = {
-    ver:    '1.7.3',
+    ver:    '1.7.7',
     date:   '2026-11-30',
-    size:   129603193,
-    count:  2536,
-    sha256: '1654562fc2053ed3b415824b75ad1138db07ca984e191ebc399fcdcd49034d29'
+    size:   132257465,
+    count:  2622,
+    sha256: '22ae28ca7252cf391a5e6cf664f944aeee385b4d2d9a3b599dcbe6d76f8375af'
   };
 
   /* 域名与文件名不写明文 */
