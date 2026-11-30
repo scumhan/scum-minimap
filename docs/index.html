@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.6.7","fileSize":"124MB","inLanguage":"zh-CN","datePublished":"2026-11-30","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.6.9","fileSize":"124MB","inLanguage":"zh-CN","datePublished":"2026-11-30","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -645,7 +645,7 @@
       <a href="#changelog">更新日志</a>
       <a href="#faq">问题</a>
     </nav>
-    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.6.7</span></button>
+    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.6.9</span></button>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="tnav" aria-label="打开页面目录">目录</button>
   </div>
 </div>
@@ -653,7 +653,7 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.6.7</span> <s>·</s> <span data-date>2026-11-30</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
+      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.6.9</span> <s>·</s> <span data-date>2026-11-30</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
       <h1>SCUM <em>小地图</em><small>Real-time tactical radar</small></h1>
       <p class="lede">
         自动读游戏坐标，在屏幕上画一个实时雷达。<br>
@@ -663,7 +663,7 @@
         <span>不读内存</span><span>不注入游戏</span><span>不改游戏文件</span><span>不上传存档</span>
       </p>
       <div class="cta">
-        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.6.7</span> · <span data-size>124 MB</span> · Win10/11</span></span></button>
+        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.6.9</span> · <span data-size>124 MB</span> · Win10/11</span></span></button>
         <button class="btn btn-ghost" id="dlMirror" type="button"><span>🚀 国内加速下载<span class="btn-sub">备用线路 · 同一个包</span></span></button>
       </div>
       <p class="site-url">本站地址 <code>scumhan.github.io/scum-minimap</code> · 收藏这一页，更新都在这</p>
@@ -856,8 +856,8 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="sec-no">01 / FEATURES</span>
-      <h2><span data-ver>v1.6.7</span> 全部功能</h2>
-      <p class="sec-sub">六大类、三十个设置分页、九十三张卡片，全在这里。每一项都能单独开关，改完当场生效，没有「保存」按钮。</p>
+      <h2><span data-ver>v1.6.9</span> 全部功能</h2>
+      <p class="sec-sub">五大类、三十一个设置分页、九十二张卡片，全在这里。每一项都能单独开关，改完当场生效，没有「保存」按钮。</p>
     </div>
 
     <!-- 🗺️ 地图 -->
@@ -1300,7 +1300,7 @@
       </li>
       <li>
         <h3>最省事：在小地图里装</h3>
-        <p>打开小地图 → 设置 → MOD 管理 → 「📦 推荐 mod」→ 找到「小地图（游戏内）」→ 点安装。装完点「启动游戏」，<code>-nobattleye -fileopenlog</code> 会自动带上，不用你手填。</p>
+        <p>打开小地图 → 设置 → MOD 管理 → 「📦 推荐 mod」→ 找到「小地图MOD」→ 点安装。装完点「启动游戏」，<code>-nobattleye -fileopenlog</code> 会自动带上，不用你手填。</p>
       </li>
       <li>
         <h3>想自己放也行</h3>
@@ -1316,14 +1316,51 @@
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.6.7</span>，一共一百六十七批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.6.9</span>，一共一百六十九批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v1.6.7</span>
+                <span class="clv">v1.6.9</span>
                 <span class="clnew">最新</span>
+                <span class="clt">MOD 管理器补三件</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 这次一起发了两批</b>　MOD 管理器三件（169）+ 设置页重新分类（168），设置页那条见下一条日志。</li>
+                  <li><b>🔌 UE4SS 一键卸载</b>　以前外面自己装过 UE4SS 的机器，程序手里那份清单是空的，点「卸载」等于什么都没删。现在按标准布局把 Win64 里那几个注入文件（dwmapi.dll、UE4SS.dll、UE4SS-settings.ini、Mods、日志）一起清掉，Mods 整个文件夹先备份到程序目录再删，想留的 lua mod 能从备份捞回来。按钮改叫「一键卸载」，红描边。</li>
+                  <li><b>🛑 游戏还开着就拦住</b>　装、卸、启停 pak 和 UE4SS 之前先看 SCUM.exe 在不在跑，在跑直接提示「先完全退出 SCUM 再操作」—— BattlEye 在跑，写 dll 和 pak 都会被系统拦，以前只报一句「失败」，现在说清为什么。</li>
+                  <li><b>⏻ 一键关闭所有 mod</b>　底栏「启动游戏」左边多一个按钮，上面带数字（几个 pak + UE4SS）。点了先确认，把所有 pak 关掉、UE4SS 也停用，一次做完 —— 只关 pak 的话 UE4SS 还挂着，启动照样得带 -nobattleye，等于没关干净。关完启动就是原版，BattlEye 正常。</li>
+                  <li><b>🏷 推荐位改名「小地图MOD」</b>　推荐列表里原来叫「小地图（游戏内）」，改叫「小地图MOD」，装过的机器刷新列表跟着变，自己改过名的不覆盖。</li>
+                  <li><b>🔢 版本号按批次走</b>　第 169 批 = v1.6.9，740 项单测全过。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.6.8</span>
+                <span class="clt">设置页重新分类了</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.6.9 一起发</b></li>
+                  <li><b>🗂 六组收成五组</b>　「跟随」和「读数」并成「🔧 功能」—— 两个小栏目各自只剩一两张卡，摆两个标签不如并成一个；地图组从六页收到五页。</li>
+                  <li><b>🎨 箭头和形状搬进外观</b>　「我的箭头」「地图形状」原来各占一页，都是「图上长什么样」，搬进「🎨 外观」。</li>
+                  <li><b>🗑 同步地图整张删掉</b>　设置里那张预览地图用得少，卡片、样式、拖拽选区的预览逻辑、主进程转发通道、渲染端每秒推帧一起删干净 —— 少一份每秒都在算的开销。</li>
+                  <li><b>📦 点位包进标点，📁 配置档进列表</b>　点位包搬到「📍 标点」末尾；配置档搬到「📋 列表」顶上，存读档就在标点旁边。</li>
+                  <li><b>👁 队友四页并成一页</b>　「身份」「显示」「在线」「说明」都是「我长什么样、队友看得到什么」，并回一页叫「👁 显示」，不用来回点。</li>
+                  <li><b>📱 手机挂到队友下面</b>　手机那六页（局域网 / 跨网 / 显示 / 标点 / 权限 / 说明）变成「👥 队友 → 📱 手机」下面的第三级小页，切走再回来还停原处。六个小页名字一个没改。</li>
+                  <li><b>🎛 恢复默认跟着归位</b>　点「功能」只清跟随和读数，点「外观」连箭头形状一起回默认，「显示」管名字颜色同步在线；地图形状的窗口大小和位置不登记，一按不会把地图挪回中间。</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.6.7</span>
                 <span class="clt">地图上能看分区了</span>
                 <span class="cld">2026-11-30</span>
         </summary>
@@ -4237,7 +4274,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <p>作者 <b>韩老魔</b> · QQ <a href="https://wpa.qq.com/msgrd?v=3&amp;uin=3182380548&amp;site=qq&amp;menu=yes" target="_blank" rel="noopener noreferrer">3182380548</a> · 邮箱 <b>3182380548@qq.com</b></p>
-      <p>当前版本 <b data-ver>v1.6.7</b> · <span data-date>2026-11-30</span></p>
+      <p>当前版本 <b data-ver>v1.6.9</b> · <span data-date>2026-11-30</span></p>
     </div>
     <p class="fine">
       完全免费、无内购、无弹窗骚扰，作者无偿分享给 SCUM 玩家。不收钱、不注册、不上传你的存档。坐标来自游戏自带的「复制位置」功能，程序不读内存、不注入、不改游戏文件。
@@ -4254,11 +4291,11 @@
      发版只改这一段（或跑 scripts/bump_download.js 自动改）
      ══════════════════════════════════════════════════════════ */
   var CFG = {
-    ver:    '1.6.7',
+    ver:    '1.6.9',
     date:   '2026-11-30',
-    size:   129660738,
-    count:  2487,
-    sha256: '4351af9ea7b0bb2f4e33ef7943a394e7af655dce44af06ebd5fd90fe071347e4'
+    size:   129583985,
+    count:  2501,
+    sha256: '0f07028d42d59777d2fc15dd5852a0fcc3d1fa47dd322dbb650f886be86ada84'
   };
 
   /* 域名与文件名不写明文 */
