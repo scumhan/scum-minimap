@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.6.9","fileSize":"124MB","inLanguage":"zh-CN","datePublished":"2026-11-30","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.7.3","fileSize":"124MB","inLanguage":"zh-CN","datePublished":"2026-11-30","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -645,7 +645,7 @@
       <a href="#changelog">更新日志</a>
       <a href="#faq">问题</a>
     </nav>
-    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.6.9</span></button>
+    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.7.3</span></button>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="tnav" aria-label="打开页面目录">目录</button>
   </div>
 </div>
@@ -653,7 +653,7 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.6.9</span> <s>·</s> <span data-date>2026-11-30</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
+      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.7.3</span> <s>·</s> <span data-date>2026-11-30</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
       <h1>SCUM <em>小地图</em><small>Real-time tactical radar</small></h1>
       <p class="lede">
         自动读游戏坐标，在屏幕上画一个实时雷达。<br>
@@ -663,7 +663,7 @@
         <span>不读内存</span><span>不注入游戏</span><span>不改游戏文件</span><span>不上传存档</span>
       </p>
       <div class="cta">
-        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.6.9</span> · <span data-size>124 MB</span> · Win10/11</span></span></button>
+        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.7.3</span> · <span data-size>124 MB</span> · Win10/11</span></span></button>
         <button class="btn btn-ghost" id="dlMirror" type="button"><span>🚀 国内加速下载<span class="btn-sub">备用线路 · 同一个包</span></span></button>
       </div>
       <p class="site-url">本站地址 <code>scumhan.github.io/scum-minimap</code> · 收藏这一页，更新都在这</p>
@@ -856,7 +856,7 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="sec-no">01 / FEATURES</span>
-      <h2><span data-ver>v1.6.9</span> 全部功能</h2>
+      <h2><span data-ver>v1.7.3</span> 全部功能</h2>
       <p class="sec-sub">五大类、三十一个设置分页、九十二张卡片，全在这里。每一项都能单独开关，改完当场生效，没有「保存」按钮。</p>
     </div>
 
@@ -1316,14 +1316,81 @@
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.6.9</span>，一共一百六十九批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.7.3</span>，一共一百七十三批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v1.6.9</span>
+                <span class="clv">v1.7.3</span>
                 <span class="clnew">最新</span>
+                <span class="clt">第一次装就先改采集键</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>⌨️ 引导多了「采集键」一步</b>　以前改键入口藏在「坐标」步一个默认收起的分组里，第一次装的人基本不会点开，默认键就一直用下去了。现在第 2 步就是它，三条理由摊开写：采集器每 1.2 秒替你按一次、SCUM 里 C 是蹲、聊天框开着还会把字打进去。</li>
+                  <li><b>⚡ 一键换 F11</b>　不用展开列表也不用自己按键，点一下写进游戏 Input.ini，重启游戏生效。</li>
+                  <li><b>🚪 「保留 Ctrl + C，先不改」</b>　正经按钮，点了直接下一步，不拦人、不反复问；之后在 设置 → 📡 采集 里随时能改。</li>
+                  <li><b>🔔 没改键的老用户也提醒一次</b>　教程早看过、键却还是原生的，启动时单独弹一屏「采集键提醒」，改键或点「先不改，关闭」都算问过，只提醒这一次。</li>
+                  <li><b>🧭 引导六步变七步</b>　采集键单独一步放在「坐标」前面，先定键再验坐标；完成页多一行「采集键」，原生键标「（原生，未改）」。</li>
+                  <li><b>🌐 19 条新文案进 11 个语言包</b>　单测 742 项全过。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.7.2</span>
+                <span class="clt">三级分类铺满全站</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.7.3 一起发</b></li>
+                  <li><b>🗂 剩下 13 个页也分了组</b>　上一批只做了地图组，这批把卡片多的页全铺上：作战、接近提醒、标点、标点显示、标点列表、热键、音效、队友、手机权限、手机帮助、关于、程序、备份，一共 32 组。规则一样 —— 同类的卡连着放，点标签只看这一组。手机帮助页六张卡、「📖 三步用起来」和「🌍 跨网」并成「📖 上手」，一屏看得完。</li>
+                  <li><b>🩺 程序页按「装在哪 / 出问题 / 语言 / 性能」分开</b>　七张卡一路往下排太长；「📊 性能 · 进程」一组直接看占用，进程明细还挂在性能卡里。</li>
+                  <li><b>🪶 一两张卡的页没动</b>　校准、服务器、准星、夜视、跨网、手机画面这些只有一两张卡，拆成一个卡一个标签反而更绕。</li>
+                  <li><b>🌐 24 条新分组名进语言包</b></li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.7.1</span>
+                <span class="clt">设置页加了三级分类</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.7.3 一起发</b></li>
+                  <li><b>🗂 地图组四个页分了三级</b>　原来一张卡挨一张往下排，「🎨 外观」八张卡要滚两屏才够到启动动画。现在按「你要调什么」再分一组，点标签只显示这一组，一屏看完：🖱️ 开关 → 穿透 / 采集 · 自查；🔧 功能 → 跟随 / 读数 / 环 · 按钮；🎨 外观 → 地图样式 / 箭头 · 图层 / 截图 · 动画；🎛 极简 → 开关 / 保留什么 / 效果 · 提示。</li>
+                  <li><b>🔎 搜索跳转自动切组</b>　搜到的卡要是在别的组里，跳过去先把那组切出来，不然落在一片空白上。</li>
+                  <li><b>🪗 每组各开自己的第一张</b>　原来按「整页只开第一张」算，切到第二、三组全是收着的标题，跟没开一样。</li>
+                  <li><b>💾 切走再回来停原处</b>　上次看的是哪一组，切回来还是那组。</li>
+                  <li><b>🌐 11 个语言包各 +9 条组名</b>　另补两条漏翻的 UE4SS 提示。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.7.0</span>
+                <span class="clt">内置 UE4SS 包补回来了</span>
+                <span class="cld">2026-11-30</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.7.3 一起发</b></li>
+                  <li><b>🔌 增量包把 UE4SS 包排掉了</b>　打增量包时的排除规则里有一条 `.zip`（本意是不把安装包再塞进去），`assets/ue4ss/UE4SS_v3.0.1.zip` 正好也是 .zip，一起被排掉。全量安装包走白名单，文件在；只有走增量更新上来的老用户缺这个 5.5 MB 的包，点「安装 UE4SS」直接报 ENOENT。</li>
+                  <li><b>🛡 增量包强制带上</b>　`assets/ue4ss/` 目录不受排除规则影响，包里没有它就报错、不出废包。</li>
+                  <li><b>🔁 缺包自动转在线</b>　解包前先看本地包在不在（小于 100 KB 的半截包也算缺），不在就拉一次最新版地址走联网装，查不到再说网络。</li>
+                  <li><b>💬 界面如实说</b>　卡片写「内置包缺失，点「安装 UE4SS」会自动联网装」，不再显示「1 KB」。</li>
+                  <li><b>🌐 2 条新文案进语言包</b>　单测 741 项全过。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.6.9</span>
                 <span class="clt">MOD 管理器补三件</span>
                 <span class="cld">2026-11-30</span>
         </summary>
@@ -4274,7 +4341,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <p>作者 <b>韩老魔</b> · QQ <a href="https://wpa.qq.com/msgrd?v=3&amp;uin=3182380548&amp;site=qq&amp;menu=yes" target="_blank" rel="noopener noreferrer">3182380548</a> · 邮箱 <b>3182380548@qq.com</b></p>
-      <p>当前版本 <b data-ver>v1.6.9</b> · <span data-date>2026-11-30</span></p>
+      <p>当前版本 <b data-ver>v1.7.3</b> · <span data-date>2026-11-30</span></p>
     </div>
     <p class="fine">
       完全免费、无内购、无弹窗骚扰，作者无偿分享给 SCUM 玩家。不收钱、不注册、不上传你的存档。坐标来自游戏自带的「复制位置」功能，程序不读内存、不注入、不改游戏文件。
@@ -4291,11 +4358,11 @@
      发版只改这一段（或跑 scripts/bump_download.js 自动改）
      ══════════════════════════════════════════════════════════ */
   var CFG = {
-    ver:    '1.6.9',
+    ver:    '1.7.3',
     date:   '2026-11-30',
-    size:   129583985,
-    count:  2501,
-    sha256: '0f07028d42d59777d2fc15dd5852a0fcc3d1fa47dd322dbb650f886be86ada84'
+    size:   129603193,
+    count:  2536,
+    sha256: '1654562fc2053ed3b415824b75ad1138db07ca984e191ebc399fcdcd49034d29'
   };
 
   /* 域名与文件名不写明文 */
