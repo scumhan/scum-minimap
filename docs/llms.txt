@@ -5,7 +5,16 @@
 ## 页面
 
 - [下载页](https://scumhan.github.io/scum-minimap/): 安装包下载、安装步骤、全部功能清单、更新日志、常见问题
+- [MOD 专区](https://scumhan.github.io/scum-minimap/mods/): 整理好的 SCUM 实用 MOD 合集，含小地图、动物坐骑、千格背包、背包嵌套，每个都有安装说明和文件校验
 - [手机端](https://scumhan.github.io/scum-minimap/phone/phone.html): 在手机上查看地图和标点
+
+## MOD 专区
+
+- 收录：小地图、动物坐骑（13 种可驯服坐骑）、千格背包、背包嵌套 + 紧凑物品
+- 每个 MOD 有独立详情页：版本、体积、SHA-256 校验、下载次数、安装步骤、来源与授权标注
+- 动物坐骑详情页附 13 条生成指令，可直接复制
+- 安装位置：SCUM/Content/Paks/~mods，pak 文件平铺放入
+- 清单与客户端推荐库同源，加新 MOD 只改一份清单
 
 ## 事实
 
