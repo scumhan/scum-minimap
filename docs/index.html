@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.8.2","fileSize":"126MB","inLanguage":"zh-CN","datePublished":"2026-12-03","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.8.4","fileSize":"126MB","inLanguage":"zh-CN","datePublished":"2026-12-05","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -729,7 +729,7 @@
       <a href="#changelog">更新日志</a>
       <a href="#faq">问题</a>
     </nav>
-    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.8.2</span></button>
+    <button class="mini" id="dlTop" type="button">下载 <span data-ver>v1.8.4</span></button>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="tnav" aria-label="打开页面目录">目录</button>
   </div>
 </div>
@@ -737,7 +737,7 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.8.2</span> <s>·</s> <span data-date>2026-12-03</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
+      <a class="badge" href="#changelog" title="看这一版改了什么"><i></i> <span data-ver>v1.8.4</span> <s>·</s> <span data-date>2026-12-05</span> <s>·</s> 已上线 <em class="badge-more">改了什么 →</em></a>
       <h1>SCUM <em>小地图</em><small>Real-time tactical radar</small></h1>
       <p class="lede">
         自动读游戏坐标，在屏幕上画一个实时雷达。<br>
@@ -747,7 +747,7 @@
         <span>不读内存</span><span>不注入游戏</span><span>不改游戏文件</span><span>不上传存档</span>
       </p>
       <div class="cta">
-        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.8.2</span> · <span data-size>126 MB</span> · Win10/11</span></span></button>
+        <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub"><span data-ver>v1.8.4</span> · <span data-size>126 MB</span> · Win10/11</span></span></button>
         <button class="btn btn-ghost" id="dlMirror" type="button"><span>🚀 国内加速下载<span class="btn-sub">备用线路 · 同一个包</span></span></button>
       </div>
       <p class="site-url">本站地址 <code>scumhan.github.io/scum-minimap</code> · 收藏这一页，更新都在这</p>
@@ -963,7 +963,7 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="sec-no">01 / FEATURES</span>
-      <h2><span data-ver>v1.8.2</span> 全部功能</h2>
+      <h2><span data-ver>v1.8.4</span> 全部功能</h2>
       <p class="sec-sub">五大类、三十一个设置分页、九十三张卡片，全在这里。每一项都能单独开关，改完当场生效，没有「保存」按钮。</p>
     </div>
 
@@ -1423,14 +1423,45 @@
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.8.2</span>，一共一百八十二批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.8.4</span>，一共一百八十四批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v1.8.2</span>
+                <span class="clv">v1.8.4</span>
                 <span class="clnew">最新</span>
+                <span class="clt">千格背包和背包嵌套不能同时装</span>
+                <span class="cld">2026-12-04</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>⚠️ 冲突 mod 不能同时装</b>　千格背包和背包嵌套都改背包，一起进 ~mods 只会互相覆盖。对方开着时按钮变灰标「冲突」，名字旁挂红标，描述下面写明和谁冲突；「我的 mod」两条同时开着也挂红标，底栏汇总一句。</li>
+                  <li><b>🚫 三处都拦</b>　装推荐 mod 时对方开着就不下载；勾选启用时对方开着就不生效，提示先关谁；「全部启用」跳过冲突那条并点名。</li>
+                  <li><b>🧩 手动拖进来的也认</b>　从资源站自己下的 pak 没有 remoteId，按 pak 文件名对清单，照样拦得住；停用的不算冲突。MOD 专区详情页也加了提示。</li>
+                  <li><b>✅ 单测 778 全过</b></li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.8.3</span>
+                <span class="clt">一键无边框</span>
+                <span class="cld">2026-12-03</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版，跟着 v1.8.4 一起发</b></li>
+                  <li><b>🖥️ 一键无边框</b>　设置 → 🗺️ 地图 → 🖱️ 开关。把 SCUM 改成无边框全屏，小地图才能浮在全屏画面上面；状态行实时显示现在是哪种模式。</li>
+                  <li><b>↩ 恢复独占全屏</b>　改回原来的独占模式，随时能退。</li>
+                  <li><b>🔒 锁只读</b>　防止游戏退出时把设置写回去。代价是锁着的时候游戏里改画质不保存，要改先点「恢复独占全屏」解锁。游戏在跑会先拦住，第一次改之前自动备份。</li>
+                  <li><b>✅ 单测 770 全过</b></li>
+                </ul>
+              </div>
+            </details>
+                  <details class="cl-item">
+              <summary>
+                <span class="clv">v1.8.2</span>
                 <span class="clt">推荐 mod 能一条装多个文件</span>
                 <span class="cld">2026-12-03</span>
         </summary>
@@ -4587,7 +4618,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <p>作者 <b>韩老魔</b> · QQ <a href="https://wpa.qq.com/msgrd?v=3&amp;uin=3182380548&amp;site=qq&amp;menu=yes" target="_blank" rel="noopener noreferrer">3182380548</a> · 邮箱 <b>3182380548@qq.com</b> · <a href="mods/">MOD 专区</a></p>
-      <p>当前版本 <b data-ver>v1.8.2</b> · <span data-date>2026-12-03</span></p>
+      <p>当前版本 <b data-ver>v1.8.4</b> · <span data-date>2026-12-05</span></p>
     </div>
     <p class="fine">
       完全免费、无内购、无弹窗骚扰，作者无偿分享给 SCUM 玩家。不收钱、不注册、不上传你的存档。坐标来自游戏自带的「复制位置」功能，程序不读内存、不注入、不改游戏文件。
@@ -4604,11 +4635,11 @@
      发版只改这一段（或跑 scripts/bump_download.js 自动改）
      ══════════════════════════════════════════════════════════ */
   var CFG = {
-    ver:    '1.8.2',
-    date:   '2026-12-03',
-    size:   132352593,
-    count:  2945,
-    sha256: 'd735c215452e5e3998c5d7c03b2f2b382cf02b4595edaf24c842581a1da0a8ed'
+    ver:    '1.8.4',
+    date:   '2026-12-05',
+    size:   132281265,
+    count:  3218,
+    sha256: '967a91718ef1ce85bb28e915ed145019a06d7d6e08f11d1ba27adfbfb27f2d5f'
   };
 
   /* 域名与文件名不写明文 */
