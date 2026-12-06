@@ -701,20 +701,20 @@
 </style>
 <style>
 /* 金橙横幅带 */
-.hero-band{position:relative;height:clamp(176px,19.5vw,280px);overflow:hidden;
-  background-color:#0e0c0a;
+.hero-band{position:relative;height:clamp(172px,15.6vw,216px);overflow:hidden;
+  background-color:#fe9f02;
   background-image:url(/assets/hero-banner.webp);
-  background-size:auto 100%;background-position:right top;background-repeat:no-repeat;
+  background-size:auto 121%;background-position:right top;background-repeat:no-repeat;
   border-bottom:1px solid var(--line2)}
-.hero-band::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:
-  radial-gradient(70% 130% at 8% 52%,rgba(254,159,2,.22),transparent 62%),
-  linear-gradient(90deg,#0e0c0a 0%,#0e0c0a 38%,rgba(14,12,10,.99) 42%,rgba(14,12,10,.9) 46%,rgba(14,12,10,.66) 50%,rgba(14,12,10,.36) 54%,rgba(14,12,10,.12) 58%,rgba(14,12,10,0) 64%)}
-.hero-band::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(180deg,rgba(14,12,10,.20) 0%,transparent 18%,transparent 54%,rgba(14,12,10,.5) 78%,var(--bg) 100%)}
+.hero-band::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:linear-gradient(180deg,rgba(14,12,10,.5) 0%,rgba(14,12,10,.22) 24%,rgba(14,12,10,.05) 46%,transparent 64%)}
+.hero-band::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:linear-gradient(180deg,transparent 58%,rgba(254,159,2,.3) 78%,rgba(254,159,2,.88) 93%,#fe9f02 100%)}
 /* orange-theme-mobile */
 @media (max-width:620px){
-  .hero-band{height:172px;background-size:auto 100%;background-position:right top}
-  .hero-band::before{background:linear-gradient(90deg,#0e0c0a 0%,rgba(14,12,10,.95) 22%,rgba(14,12,10,.62) 40%,rgba(14,12,10,.24) 56%,rgba(14,12,10,0) 74%)}
-  .hero-band::after{background:linear-gradient(180deg,rgba(14,12,10,.18) 0%,transparent 20%,transparent 58%,rgba(14,12,10,.6) 86%,var(--bg) 100%)}
+  .hero-band{height:152px;background-size:auto 127%;background-position:right top}
+  .hero-band::before{background:linear-gradient(180deg,rgba(14,12,10,.46) 0%,rgba(14,12,10,.18) 28%,transparent 60%)}
+  .hero-band::after{background:linear-gradient(180deg,transparent 60%,rgba(254,159,2,.32) 80%,rgba(254,159,2,.9) 94%,#fe9f02 100%)}
 }
 html{overflow-x:hidden}
 
