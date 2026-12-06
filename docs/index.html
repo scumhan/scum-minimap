@@ -59,7 +59,7 @@
     --mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
   }
   * { box-sizing: border-box; }
-  .site-url { margin: 12px 0 0; font-size: 12.5px; color: var(--fg3); }
+  .site-url { margin: 9px 0 0; font-size: 12.5px; color: var(--fg3); }
   .site-url code { font-family: var(--mono); font-size: 12px; color: var(--fg2); background: rgba(255,255,255,.05); padding: 2px 6px; border-radius: 4px; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body {
@@ -139,8 +139,8 @@
   }
   .tnav a:hover { color: var(--fg); background: rgba(255, 255, 255, .05); text-decoration: none; }
   .topbar .mini {
-    font-size: 12.5px; font-weight: 700; color: #1a1206; white-space: nowrap;
-    background: var(--ac); padding: 6px 14px; border-radius: 7px; border: 0; cursor: pointer;
+    font-size: 12.5px; font-weight: 700; color: var(--ac); white-space: nowrap;
+    background: transparent; padding: 6px 14px; border-radius: 7px; border: 1px solid rgba(254,159,2,.5); cursor: pointer;
     font-family: inherit;
   }
   .topbar .mini:hover { background: var(--ac-l); }
@@ -204,19 +204,19 @@
     background: radial-gradient(circle at 50% 50%, #1a1409 0%, #140f08 62%, #0c0906 100%);
     box-shadow:
       0 0 0 1px rgba(254, 159, 2, .28),
-      0 0 60px rgba(254, 159, 2, .1),
+      0 0 56px rgba(254, 159, 2, .06),
       inset 0 0 70px rgba(0, 0, 0, .8);
   }
   .radar svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .radar-sweep {
     position: absolute; inset: 0; border-radius: 50%; overflow: hidden; pointer-events: none;
-    opacity: .85;
+    opacity: .7;
   }
   .radar-sweep::before {
     content: ""; position: absolute; inset: 0; border-radius: 50%;
     background: conic-gradient(from 0deg,
-      rgba(254, 159, 2, .34) 0deg,
-      rgba(254, 159, 2, .13) 26deg,
+      rgba(254, 159, 2, .22) 0deg,
+      rgba(254, 159, 2, .08) 26deg,
       transparent 58deg, transparent 360deg);
     animation: sweep 6s linear infinite;
   }
@@ -540,7 +540,7 @@
   .lede-safety span::before { content: "✓"; color: var(--ac); margin-right: 5px; font-weight: 700; }
 
   .proof {
-    display: flex; flex-wrap: wrap; gap: 4px 0; margin: 13px 0 0;
+    display: flex; flex-wrap: wrap; gap: 4px 0; margin: 9px 0 0;
     font-size: 12.5px; color: var(--fg3);
   }
   .proof > * { display: inline-flex; align-items: center; gap: 5px; }
@@ -575,7 +575,7 @@
   .dl-help .body p:last-child { margin-bottom: 0; }
   .dl-help .body b { color: var(--fg); font-weight: 650; }
 
-  .verify { margin: 10px 0 0; font-size: 11.5px; color: var(--fg3); }
+  .verify { margin: 8px 0 0; font-size: 11.5px; color: var(--fg3); }
   .verify code { font-family: var(--mono); color: var(--fg2); }
 
   /* ============ 对比表 ============ */
@@ -701,21 +701,29 @@
 </style>
 <style>
 /* 金橙横幅带 */
-.hero-band{position:relative;height:clamp(172px,15.6vw,216px);overflow:hidden;
-  background-color:#fe9f02;
-  background-image:url(/assets/hero-banner.webp);
-  background-size:auto 121%;background-position:right top;background-repeat:no-repeat;
-  border-bottom:1px solid var(--line2)}
-.hero-band::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
-  background:linear-gradient(180deg,rgba(14,12,10,.5) 0%,rgba(14,12,10,.22) 24%,rgba(14,12,10,.05) 46%,transparent 64%)}
-.hero-band::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
-  background:linear-gradient(180deg,transparent 58%,rgba(254,159,2,.3) 78%,rgba(254,159,2,.88) 93%,#fe9f02 100%)}
+.hero-band{position:relative;height:clamp(134px,11.2vw,158px);overflow:hidden;
+  background-color:#0b0907;
+  background-image:
+    repeating-linear-gradient(90deg,rgba(254,159,2,.055) 0 1px,transparent 1px 54px),
+    repeating-linear-gradient(0deg,rgba(254,159,2,.055) 0 1px,transparent 1px 54px);
+  border-bottom:1px solid rgba(254,159,2,.3)}
+.hero-band::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:
+    radial-gradient(ellipse 44% 160% at 76% 64%,rgba(254,159,2,.2),rgba(254,159,2,.03) 58%,transparent 78%),
+    linear-gradient(90deg,rgba(14,12,10,.92) 0%,rgba(14,12,10,.4) 34%,transparent 58%)}
+.hero-band::after{content:"";position:absolute;top:50%;right:5%;width:460px;height:460px;
+  transform:translateY(-50%);pointer-events:none;z-index:1;border-radius:50%;
+  background:
+    repeating-radial-gradient(circle at 50% 50%,rgba(254,159,2,.14) 0 1px,transparent 1px 64px),
+    conic-gradient(from -34deg at 50% 50%,rgba(254,159,2,.15) 0deg,rgba(254,159,2,.02) 44deg,transparent 76deg,transparent 360deg);
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 0%,#000 58%,transparent 76%);
+  mask-image:radial-gradient(circle at 50% 50%,#000 0%,#000 58%,transparent 76%)}
 /* orange-theme-mobile */
 @media (max-width:620px){
-  .hero-band{height:152px;background-size:auto 127%;background-position:right top}
-  .hero-band::before{background:linear-gradient(180deg,rgba(14,12,10,.46) 0%,rgba(14,12,10,.18) 28%,transparent 60%)}
-  .hero-band::after{background:linear-gradient(180deg,transparent 60%,rgba(254,159,2,.32) 80%,rgba(254,159,2,.9) 94%,#fe9f02 100%)}
-}
+  .hero-band{height:118px;background-image:repeating-linear-gradient(90deg,rgba(254,159,2,.055) 0 1px,transparent 1px 40px),repeating-linear-gradient(0deg,rgba(254,159,2,.055) 0 1px,transparent 1px 40px)}
+  .hero-band::before{background:radial-gradient(ellipse 66% 170% at 74% 62%,rgba(254,159,2,.18),transparent 72%),linear-gradient(90deg,rgba(14,12,10,.88) 0%,transparent 44%)}
+  .hero-band::after{width:300px;height:300px;right:-10%}
+  }
 html{overflow-x:hidden}
 
 /* ===== fx-motion ===== */
