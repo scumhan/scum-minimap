@@ -146,7 +146,14 @@
   .topbar .mini:hover { background: var(--ac-l); }
 
   /* ============ 首屏 ============ */
-  header.hero { padding: 66px 0 30px; position: relative; z-index: 1; }
+  header.hero { padding: 66px 0 34px; position: relative; z-index: 1; overflow: hidden;
+    background-image:
+      linear-gradient(180deg,transparent 64%,rgba(14,12,10,.88) 88%,#0e0c0a 100%),
+      linear-gradient(90deg,#0e0c0a 0%,rgba(14,12,10,.99) 36%,rgba(14,12,10,.9) 60%,rgba(14,12,10,.72) 82%,rgba(14,12,10,.55) 100%),
+      url(/assets/hero-banner.webp);
+    background-size: cover, cover, auto 92%;
+    background-position: center, center, right top;
+    background-repeat: no-repeat; }
   .hero-grid {
     display: grid; grid-template-columns: 1.05fr .95fr; gap: 46px; align-items: center;
   }
@@ -701,28 +708,14 @@
 </style>
 <style>
 /* 金橙横幅带 */
-.hero-band{position:relative;height:clamp(134px,11.2vw,158px);overflow:hidden;
-  background-color:#0b0907;
-  background-image:
-    repeating-linear-gradient(90deg,rgba(254,159,2,.055) 0 1px,transparent 1px 54px),
-    repeating-linear-gradient(0deg,rgba(254,159,2,.055) 0 1px,transparent 1px 54px);
-  border-bottom:1px solid rgba(254,159,2,.3)}
-.hero-band::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
-  background:
-    radial-gradient(ellipse 44% 160% at 76% 64%,rgba(254,159,2,.2),rgba(254,159,2,.03) 58%,transparent 78%),
-    linear-gradient(90deg,rgba(14,12,10,.92) 0%,rgba(14,12,10,.4) 34%,transparent 58%)}
-.hero-band::after{content:"";position:absolute;top:50%;right:5%;width:460px;height:460px;
-  transform:translateY(-50%);pointer-events:none;z-index:1;border-radius:50%;
-  background:
-    repeating-radial-gradient(circle at 50% 50%,rgba(254,159,2,.14) 0 1px,transparent 1px 64px),
-    conic-gradient(from -34deg at 50% 50%,rgba(254,159,2,.15) 0deg,rgba(254,159,2,.02) 44deg,transparent 76deg,transparent 360deg);
-  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 0%,#000 58%,transparent 76%);
-  mask-image:radial-gradient(circle at 50% 50%,#000 0%,#000 58%,transparent 76%)}
 /* orange-theme-mobile */
 @media (max-width:620px){
-  .hero-band{height:118px;background-image:repeating-linear-gradient(90deg,rgba(254,159,2,.055) 0 1px,transparent 1px 40px),repeating-linear-gradient(0deg,rgba(254,159,2,.055) 0 1px,transparent 1px 40px)}
-  .hero-band::before{background:radial-gradient(ellipse 66% 170% at 74% 62%,rgba(254,159,2,.18),transparent 72%),linear-gradient(90deg,rgba(14,12,10,.88) 0%,transparent 44%)}
-  .hero-band::after{width:300px;height:300px;right:-10%}
+  .hero { padding: 40px 0 26px;
+    background-image:
+      linear-gradient(180deg,rgba(14,12,10,.72) 0%,rgba(14,12,10,.9) 46%,rgba(14,12,10,.98) 100%),
+      url(/assets/hero-banner.webp);
+    background-size: cover, auto 78%;
+    background-position: center, right top; }
   }
 html{overflow-x:hidden}
 
@@ -786,9 +779,6 @@ html{overflow-x:hidden}
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="tnav" aria-label="打开页面目录">目录</button>
   </div>
 </div>
-
-<div class="hero-band" aria-hidden="true"></div>
-
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
