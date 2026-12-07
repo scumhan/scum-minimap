@@ -19,6 +19,11 @@ jobs:
       url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: 生成 sitemap（lastmod 取文件最后提交日）
+        run: python3 tools/gen_sitemap.py
 
       - uses: actions/configure-pages@v5
 
