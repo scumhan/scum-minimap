@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.9.6","fileSize":"127MB","inLanguage":"zh-CN","datePublished":"2026-12-07","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.9.7","fileSize":"126MB","inLanguage":"zh-CN","datePublished":"2026-12-08","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -777,14 +777,30 @@ html{overflow-x:hidden}
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.9.6</span>，一共一百九十六批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.9.7</span>，一共一百九十七批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v1.9.6</span>
+                <span class="clv">v1.9.7</span>
                 <span class="clnew">最新</span>
+                <span class="clt">MOD 管理器独立成软件</span>
+                <span class="cld">2026-12-08</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🎛 <b>MOD 管理器能单独装了</b>：装 mod 那一块整个抽出来，做成独立程序「SCUM MOD 管理器」v1.0.0，不想开地图也能装 pak、装 UE4SS、看推荐库、回滚备份。地图里的 MOD 管理器照旧在，两边同一套代码、同一份清单。</li>
+                  <li>🔒 <b>两头不会同时改清单</b>：谁开着管理器谁拿锁，另一边打开会提示先关掉；程序崩了留下的锁按进程号自动失效，不会卡死。</li>
+                  <li>🔄 <b>独立版有自己的更新</b>：清单单独走，下整包自动拉起安装器；装完自动把下载的安装包删掉，不用自己去下载目录清。</li>
+                  <li>📄 <b>两处多了下载入口</b>：MOD 专区站顶上加了下载卡，这一页「装 mod」那节也补了一句指过去。</li>
+                  <li>✅ 单测 820 全过</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v1.9.6</span>
                 <span class="clt">八层实测校准入库</span>
                 <span class="cld">2026-12-07</span>
         </summary>
