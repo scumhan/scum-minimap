@@ -1762,6 +1762,10 @@ html{overflow-x:hidden}
     try { localStorage.setItem('mm_mirror', String(mIdx)); } catch (e) {}
   });
 
+  /* 只认小地图自己的版本 tag（v1.9.8）。同仓库还有 MOD 管理器 modmgr-v1.0.1、
+     mod pak mod-v1.0.0 这些独立版本线，混进来会串包。 */
+  function isMiniVer(t) { return /^v?\d+\.\d+\.\d+$/.test(String(t || '')); }
+
   /* 下载数是「累计」口径：把每个 release 的每个资源下载量全加起来，
      跟设置页「累计下载次数」同一个算法（安装包、免安装包、增量更新、高清底图包都算）。
      只取最新一版的话，数字会永远停在几十次，看着像没人用。 */
@@ -1770,6 +1774,7 @@ html{overflow-x:hidden}
     for (var i = 0; i < list.length; i++) {
       var r = list[i];
       if (!r || r.draft) continue;
+      if (!isMiniVer(r.tag_name)) continue;
       var as = r.assets || [];
       for (var k = 0; k < as.length; k++) n += (as[k].download_count || 0);
     }
@@ -1791,11 +1796,12 @@ html{overflow-x:hidden}
       .then(function (list) {
         clearTimeout(tm);
         if (!list || !list.length) return;
-        /* 最新一版：剔掉草稿和预发布，再按发布时间挑 */
+        /* 最新一版：剔掉草稿、预发布和别的版本线（modmgr-* / mod-*），再按发布时间挑 */
         var j = null;
         for (var i = 0; i < list.length; i++) {
           var r = list[i];
           if (!r || !r.tag_name || r.draft || r.prerelease) continue;
+          if (!isMiniVer(r.tag_name)) continue;
           if (!j || String(r.published_at || '') > String(j.published_at || '')) j = r;
         }
         if (!j) return;
