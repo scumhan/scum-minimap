@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图">
 <meta property="og:title" content="更新日志 · SCUM 小地图">
-<meta property="og:description" content="自动读游戏坐标，在屏幕一角画实时雷达。队友位置共享、标点带距离、55 个热键。Windows 10 / 11，免费。">
+<meta property="og:description" content="自动读游戏坐标，在屏幕一角画实时雷达。队友位置共享、标点带距离、57 个热键。Windows 10 / 11，免费。">
 <meta property="og:image" content="og.jpg">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.9.9","fileSize":"126MB","inLanguage":"zh-CN","datePublished":"2026-12-10","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.1","fileSize":"127MB","inLanguage":"zh-CN","datePublished":"2026-12-10","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -777,14 +777,44 @@ html{overflow-x:hidden}
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.9.9</span>，一共一百九十九批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.1</span>，一共二百零一批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
-            <details class="cl-item now" open>
+            <details class="cl-item now">
+              <summary>
+                <span class="clv">v2.0.1</span>
+                <span class="clnew">最新</span>
+                <span class="clt">小地图一键全屏</span>
+                <span class="cld">2026-12-10</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>⛶ <b>一键全屏</b>：设置页「🗺️ 地图」→「🔷 地图形状」卡里多了个勾「一键全屏」。勾上之后地图左侧工具栏多一颗 ⛶，点一下铺满当前这块屏（任务栏一起盖住），再点一下回到原来的位置和大小。设置页那颗「⛶ 全屏 / 还原」按钮、热键「一键全屏」（Ctrl+Alt+F11，出厂不注册，要用去 ⌨️ 热键页打开）走的是同一个开关。</li>
+                  <li>📐 <b>全屏一律按长方形铺满</b>：不管你平时选的是圆、椭圆还是正方形，全屏都按整块屏铺满；退出全屏立刻回到你原来选的那个形状，形状设置本身一个字没动。</li>
+                  <li>🖱️ <b>全屏时拖不动、也不穿透</b>：全屏里拖边框不会把窗口拖变形，也不会因为圆形判定把四角变成点击穿透；退出全屏自动恢复原样。</li>
+                  <li>✅ 单测全过</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.0</span>
+                <span class="clt">队友连线总闸 · 队友导航（没单独发版，内容并进 v2.0.1）</span>
+                <span class="cld">2026-12-10</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🔗 <b>队友连线多了个总闸</b>：「👁 队友显示」里多了一行「队友连线」，一关全都不画，每个人的追踪勾选原样留着，再打开立刻恢复。升级上来默认开着，跟以前一模一样。</li>
+                  <li>🧭 <b>队友导航</b>：三个入口——设置页在线队友每行一颗罗盘、地图上点队友弹菜单选「导航到他」、或热键「导航到最近队友」（默认 Ctrl+Alt+K，出厂关着，去热键页打开）。走的是沿公路那套，跟标点导航同一个算法。</li>
+                  <li>🛣️ <b>队友会跑，路线跟着走</b>：他挪了 40 米以上、且离上次算路过了 8 秒，自动重算一次；到 15 米以内算到身边，提示一句就停；他下线了自动停导航并告诉你。</li>
+                  <li>🖱️ <b>点队友直接出菜单</b>：地图上左键点队友（右键也行）弹一个小菜单：导航到他 / 跳过去 / 闪一下 / 藏起来。队友正好站在标点旁边时，点的是人，不是标点。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v1.9.9</span>
-                <span class="clnew">最新</span>
                 <span class="clt">地堡二楼补上那间实验室</span>
                 <span class="cld">2026-12-10</span>
         </summary>
