@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.1","fileSize":"127MB","inLanguage":"zh-CN","datePublished":"2026-12-10","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.4","fileSize":"127MB","inLanguage":"zh-CN","datePublished":"2026-12-13","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -777,14 +777,60 @@ html{overflow-x:hidden}
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.1</span>，一共二百零一批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.4</span>，一共二百零四批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
-            <details class="cl-item now">
+            <details class="cl-item now" open>
+              <summary>
+                <span class="clv">v2.0.4</span>
+                <span class="clnew">最新</span>
+                <span class="clt">圆形下设置键找回</span>
+                <span class="cld">2026-12-13</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>⚙️ <b>圆 / 椭圆下设置键回来了</b>：上一版给左侧工具栏加了一键全屏，按钮从 5 颗变成 6 颗，可圆边那套弧位只排到第 5 个 —— 第 6 颗 ⚙ 算不出位置，掉到窗口左上角，正好被圆角裁掉，看着就是凭空消失了。现在六颗在圆边上按 16° 等距重排，⚔ 仍在最上面，⚙ 回到左下角。</li>
+                  <li>📐 <b>方形 / 长方形本来就没问题</b>：那边按实际按钮数量自动等距排两列，全屏也一律按矩形算，这批只动圆边。</li>
+                  <li>✅ 单测 840 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.3</span>
+                <span class="clt">MOD 按「装在哪一端」分类（没单独发版，内容并进 v2.0.4）</span>
+                <span class="cld">2026-12-12</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版</b>　这批的改动跟着 v2.0.4 一起发出去，没有单独的安装包，装 2.0.4 或更新的版本就都有了。</li>
+                  <li>📦 <b>三段分类</b>：「📦 我的 mod」列表按装在哪一端分成 <b>只需玩家装</b> / <b>玩家和服务器都装</b> / <b>只需服务器装</b>。每段有标题、数量、一句说明，点标题能折起来，折起来的状态会记住，下次打开还是那样；空段不画。</li>
+                  <li>🏷️ <b>分类标签</b>：每行名字后面多一颗小标签（蓝 = 玩家端 / 绿 = 双端 / 黄 = 服务器端），点一下弹出三选一，选完立刻生效。</li>
+                  <li>📤 <b>导出服务器清单</b>：把「双端 + 只服务器」且启用中的 mod 原始 pak 复制到一个 <code>server-mods</code> 文件夹，附一份说明：哪几个双端、哪几个只服务器、怎么装，直接发给服主。</li>
+                  <li>🎯 <b>服务器端不进客户端</b>：标成「只服务器装」的 mod 不再铺进游戏目录，上一轮铺进去的会自动清掉，改分类立刻生效，不用自己去 <code>~mods</code> 删。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.2</span>
+                <span class="clt">UE4SS 模组安装（没单独发版，内容并进 v2.0.4）</span>
+                <span class="cld">2026-12-11</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li><b>📌 没单独发版</b>　这批的改动跟着 v2.0.4 一起发出去，没有单独的安装包，装 2.0.4 或更新的版本就都有了。</li>
+                  <li>🧩 <b>UE4SS 模组区块</b>：UE4SS 页签里多一块，列出 <code>ue4ss\Mods</code> 里除自带 4 个之外的所有模组：名字、类型（Lua / C++）、大小、文件数、开关状态，每行能启用 / 停用、打开目录、删除。</li>
+                  <li>📥 <b>安装入口</b>：「安装模组…」选 zip、「选文件夹…」选目录、「打开 Mods」直接开目录；也支持把 zip / 文件夹拖到 UE4SS 页。</li>
+                  <li>🛠️ <b>落盘 + 自动登记</b>：解压 / 复制到 <code>ue4ss\Mods\&lt;模组名&gt;\</code>，同时写 <code>mods.json</code> + <code>mods.txt</code> 设为启用 —— 光丢文件夹 UE4SS 不会加载，这一步替你做掉。</li>
+                  <li>🔧 <b>修掉两个坑</b>：半装残骸被当成「别人装的」导致装不回去；卸载删不掉还报成功。两个都修了。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v2.0.1</span>
-                <span class="clnew">最新</span>
                 <span class="clt">小地图一键全屏</span>
                 <span class="cld">2026-12-10</span>
         </summary>
