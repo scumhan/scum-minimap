@@ -279,10 +279,10 @@ html{overflow-x:hidden}
     <div class="wrap clwrap">
     <article class="clog">
       <div class="clog-h"><span class="v">v1.0.3</span><span class="new">最新</span><span class="d">2026-12-13</span></div>
-      <p class="clog-t">增量更新：3 MB 就够</p>
+      <p class="clog-t">增量更新：116 MB → 9 MB</p>
       <p class="clsec">新增</p>
       <ul class="clul">
-        <li><b>⚡ 增量更新</b>　以前每次更新都要下 116 MB 整包重装，其实真正会变的只有程序里的 resources/app（11.5 MB），外面那层 Electron 壳和 dll 一个字节都没动。现在另发一个 3 MB 出头的增量包，下完直接盖上去、自动重启，配置、MOD 清单、游戏路径全都不用重新弄。</li>
+        <li><b>⚡ 增量更新</b>　以前每次更新都要下 116 MB 整包重装，其实真正会变的只有程序里的 resources/app（11.5 MB），外面那层 Electron 壳和 dll 一个字节都没动。现在另发一个 9 MB 左右的增量包（大头是内置的 UE4SS 安装包，本来就压不动，为了保险每次还是带上），下完直接盖上去、自动重启，配置、MOD 清单、游戏路径全都不用重新弄。</li>
         <li><b>🛡 校验 + 回滚</b>　增量包下完先对 sha256，解压后再核对包里的版本号；覆盖前只备份要被替换的文件，任何一个文件没盖上就整套还原成旧版，绝不留半新半旧的程序。断电 / 强杀装到一半，下次启动会自动铺回旧文件。</li>
       </ul>
       <p class="clsec">修复</p>
