@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.1。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.2。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../icon32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../icon32.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.1。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.2。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.1。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.2。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -263,12 +263,12 @@ html{overflow-x:hidden}
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.0.1</span></h2>
+        <h2>当前版本 <span class="v">v1.0.2</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，清单跟小地图共用，装过的东西两边都认。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjEvU0NVTS1Nb2RNYW5hZ2VyLTEuMC4xLXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjIvU0NVTS1Nb2RNYW5hZ2VyLTEuMC4yLXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -278,7 +278,28 @@ html{overflow-x:hidden}
   <section id="log">
     <div class="wrap clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.1</span><span class="new">最新</span><span class="d">2026-12-09</span></div>
+      <div class="clog-h"><span class="v">v1.0.2</span><span class="new">最新</span><span class="d">2026-12-13</span></div>
+      <p class="clog-t">UE4SS 模组 + 三段分类</p>
+      <p class="clsec">新增</p>
+      <ul class="clul">
+        <li><b>🧩 UE4SS 模组管理</b>　UE4SS 页签里列出你自己装的模组：名字、类型（Lua / C++）、大小、文件数，每行能启用 / 停用、打开目录、删除（删前先备份）。UE4SS 自带的 4 个不列、不能停也不能删。</li>
+        <li><b>📦 装模组</b>　「安装模组…」选 zip、「选文件夹…」选目录，也可以把 zip 或文件夹直接拖到 UE4SS 页。自动解压到 ue4ss\\Mods\\&lt;模组名&gt;\\ 并在 mods.json / mods.txt 里登记成启用——光丢文件夹 UE4SS 是不加载的，这一步替你做掉。</li>
+        <li><b>🗂 MOD 三段分类</b>　「我的 mod」按装在哪一端分成「只需玩家装 / 玩家和服务器都装 / 只需服务器装」，点行内小标签切换，折叠状态会记住。标成只服务器的不再往客户端 ~mods 铺文件。</li>
+        <li><b>📤 导出服务器清单</b>　把双端 + 只服务器且启用中的 pak 复制到 server-mods 文件夹，附一份 README，直接发给服主。</li>
+      </ul>
+      <p class="clsec">修复</p>
+      <ul class="clul">
+        <li><b>UE4SS 半装残骸</b>　卸载被打断、只剩 UE4SS.dll 没代理时，以前会被当成「别人装的」把安装按钮藏起来；现在判「安装不完整 · 待重装」，可以直接重装。</li>
+        <li><b>卸载不再假报成功</b>　删不掉的文件以前被吞掉照样返回成功，现在把失败项一起报出来。</li>
+        <li><b>源码版版本号</b>　源码直跑时顶上显示 v45.x（Electron 自己的版本），现在读 build/modmgr-version.json。</li>
+      </ul>
+      <p class="clsec">内部</p>
+      <ul class="clul">
+        <li><b>跟主程序同步</b>　直接复用 main/lib/ue4ss.js 的模组函数、main/lib/mods.js 的分段逻辑，小地图和独立版行为一致。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.1</span><span class="d">2026-12-09</span></div>
       <p class="clog-t">今日活跃</p>
       <p class="clsec">新增</p>
       <ul class="clul">
