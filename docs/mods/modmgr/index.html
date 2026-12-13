@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.2。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.3。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../icon32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../icon32.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.2。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.3。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.2。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.3。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -263,12 +263,12 @@ html{overflow-x:hidden}
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.0.2</span></h2>
+        <h2>当前版本 <span class="v">v1.0.3</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，清单跟小地图共用，装过的东西两边都认。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjIvU0NVTS1Nb2RNYW5hZ2VyLTEuMC4yLXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjMvU0NVTS1Nb2RNYW5hZ2VyLTEuMC4zLXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -278,7 +278,24 @@ html{overflow-x:hidden}
   <section id="log">
     <div class="wrap clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.2</span><span class="new">最新</span><span class="d">2026-12-13</span></div>
+      <div class="clog-h"><span class="v">v1.0.3</span><span class="new">最新</span><span class="d">2026-12-13</span></div>
+      <p class="clog-t">增量更新：3 MB 就够</p>
+      <p class="clsec">新增</p>
+      <ul class="clul">
+        <li><b>⚡ 增量更新</b>　以前每次更新都要下 116 MB 整包重装，其实真正会变的只有程序里的 resources/app（11.5 MB），外面那层 Electron 壳和 dll 一个字节都没动。现在另发一个 3 MB 出头的增量包，下完直接盖上去、自动重启，配置、MOD 清单、游戏路径全都不用重新弄。</li>
+        <li><b>🛡 校验 + 回滚</b>　增量包下完先对 sha256，解压后再核对包里的版本号；覆盖前只备份要被替换的文件，任何一个文件没盖上就整套还原成旧版，绝不留半新半旧的程序。断电 / 强杀装到一半，下次启动会自动铺回旧文件。</li>
+      </ul>
+      <p class="clsec">修复</p>
+      <ul class="clul">
+        <li><b>下不动自动退回整包</b>　镜像挂了、校验不过、覆盖失败都不再卡在「正在更新」——自动改下完整安装包，路还是通的。</li>
+      </ul>
+      <p class="clsec">内部</p>
+      <ul class="clul">
+        <li><b>打包 + 发版链</b>　build_modmgr.js 打完安装包顺手压 resources/app 出 patch zip 并算 sha256；gh_mod_release.js 一次能传安装包 + 增量包两个文件。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.2</span><span class="d">2026-12-13</span></div>
       <p class="clog-t">UE4SS 模组 + 三段分类</p>
       <p class="clsec">新增</p>
       <ul class="clul">
