@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.4","fileSize":"127MB","inLanguage":"zh-CN","datePublished":"2026-12-13","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.6","fileSize":"147MB","inLanguage":"zh-CN","datePublished":"2026-12-14","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -777,11 +777,44 @@ html{overflow-x:hidden}
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.4</span>，一共二百零四批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.6</span>，一共二百零六批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
+              <summary>
+                <span class="clv">v2.0.6</span>
+                <span class="clnew">最新</span>
+                <span class="clt">高清底图进安装包 · 无边框不再误判</span>
+                <span class="cld">2026-12-14</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🗺️ <b>高清底图跟着安装包一起装</b>：196 块 1024 切片（21.5 MB）内置在包里，装完就是高清，不用再点下载。第一次放到最大要等几秒解码，之后就是秒开，切片常驻内存。</li>
+                  <li>🗑 <b>以前下过的仍然优先用你那份</b>：设置页会显示「已内置（随安装包）」，删除按钮只管你下过的那份 —— 想省磁盘就删，删完照样用包里那份；两边都有且版本不同时，用版本新的那份。</li>
+                  <li>⛶ <b>一键无边框不再误判</b>：以前只要 SCUM-ModManager.exe 或小地图自己开着，就提示「SCUM.exe 还在运行」不给开。现在只认 SCUM.exe / SCUM-Win64-Shipping.exe 本体，别的一律不算。</li>
+                  <li>📦 安装包 126.6 MB → 约 147 MB；这次的增量包带一次切片（约 22 MB），以后换底图才需要重带。</li>
+                  <li>✅ 单测 857 项（新增底图选择 9 项、进程判定 8 项）</li>
+                  <li>📌 MOD 管理器这版没动。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.5</span>
+                <span class="clt">一键无边框不再把 MOD 管理器当成游戏</span>
+                <span class="cld">2026-12-13</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>📌 <b>没单独发版，跟着 v2.0.6 一起发</b></li>
+                  <li>⛶ <b>一键无边框误判修好了</b>：以前点它总提示「SCUM.exe 还在运行」，可游戏根本没开 —— 小地图自己叫 SCUM小地图.exe、MOD 管理器叫 SCUM-ModManager.exe，都被那段宽松的进程匹配当成了游戏本体。</li>
+                  <li>🎯 <b>现在只认本体</b>：SCUM.exe / SCUM-Win64-Shipping.exe 两个整名相等才算，大小写不敏感，别的一律不算。</li>
+                  <li>✅ 单测 848 项（新增进程判定 8 项）</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v2.0.4</span>
                 <span class="clnew">最新</span>
