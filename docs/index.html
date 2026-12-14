@@ -1489,10 +1489,10 @@ html{overflow-x:hidden}
 <!-- ========== 更新日志（懒加载，源文件 changelog.html） ========== -->
 <section id="changelog">
   <div class="wrap">
-    <div class="sec-head rv">
+<div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v1.9.6</span>，一共一百九十六批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.6</span>，一共二百零六批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
     <div class="rv" id="clBox" data-src="changelog.html">
       <p>更新日志加载中…</p>
@@ -1950,6 +1950,7 @@ html{overflow-x:hidden}
   var box = document.getElementById('clBox');
   if (!box) return;
   var url = box.getAttribute('data-src') || 'changelog.html';
+  url += (url.indexOf('?') < 0 ? '?' : '&') + 'v=1797242452184';
   var state = 0;
   function reveal(el) {
     if (!('IntersectionObserver' in window)) { el.classList.add('in'); return; }
@@ -1960,7 +1961,7 @@ html{overflow-x:hidden}
   }
   function load() {
     if (state) return; state = 1;
-    fetch(url, { cache: 'force-cache' }).then(function (r) {
+    fetch(url, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.text();
     }).then(function (t) {
