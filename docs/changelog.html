@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.1","fileSize":"152MB","inLanguage":"zh-CN","datePublished":"2026-12-15","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.2","fileSize":"152MB","inLanguage":"zh-CN","datePublished":"2026-12-15","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -777,14 +777,29 @@ html{overflow-x:hidden}
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.1</span>，一共二百十一批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.2</span>，一共二百十二批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v2.1.1</span>
+                <span class="clv">v2.1.2</span>
                 <span class="clnew">最新</span>
+                <span class="clt">外壳版本读数修好 · MOD 管理器报错修复</span>
+                <span class="cld">2026-12-15</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🩺 <b>「外壳版本」真的能读了</b>：上一版只在启动自检里用了这个检测，设置页那个读数接口还是空的，永远显示「没问题」，装过增量包的机器也看不出来 exe 旧了。现在真读 exe 的文件版本跟程序版本比，落后就标出来。</li>
+                  <li>🧩 <b>MOD 管理器那条提示出来了</b>：v1.0.5 加的「装一次完整包才更新」，主进程要用的两个函数压根没定义，一调就报错、被静默吞掉，提示条永远不出现。现在跟小地图共用同一份实现，装过增量包的机器打开就能看到。</li>
+                  <li>🔍 <b>版本号比对更宽松</b>：exe 的版本号可能带第四位（2.1.2.0），现在统一只取主.次.修三段再比，不会因为多一位就判错。</li>
+                  <li>✅ 单测 861 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.1.1</span>
                 <span class="clt">图标全量换新 · 外壳自动修复</span>
                 <span class="cld">2026-12-15</span>
         </summary>
