@@ -287,7 +287,21 @@ html{overflow-x:hidden}
   <section id="log">
     <div class="wrap clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.4</span><span class="new">最新</span><span class="d">2026-12-15</span></div>
+      <div class="clog-h"><span class="v">v1.0.5</span><span class="new">最新</span><span class="d">2026-12-15</span></div>
+      <p class="clog-t">MOD 下载不再被墙卡死</p>
+      <p class="clsec">修复</p>
+      <ul class="clul">
+        <li><b>⬇️ 下载总失败（connect ETIMEDOUT）</b>　国内直连源站的下载经常二十多秒超时，报 connect ETIMEDOUT。现在默认先走加速镜像，源站只当最后的兜底，实测同一个文件 5.6 秒下完、sha256 一致。</li>
+        <li><b>⏱️ 连不上不再干等</b>　连接阶段单独加了 12 秒上限，一个源卡住就立刻换下一个，不用对着进度条等二十多秒才看到失败。</li>
+      </ul>
+      <p class="clsec">优化</p>
+      <ul class="clul">
+        <li><b>🛡️ 镜像抽风自动回源</b>　镜像下回来的文件 sha256 对不上会自动淘汰、换下一个候选，最后才用源站，不会因为镜像出问题就装进坏包。</li>
+        <li><b>🖼️ 图标去掉白底</b>　图标原来是白底压进去的，任务栏、桌面快捷方式外面一圈白框。现在把白底抠成透明，黑方块直接贴在任务栏和壁纸上，和小地图图标摆一起更整齐。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.4</span><span class="d">2026-12-15</span></div>
       <p class="clog-t">换新图标 + 独立版最小化按钮修好</p>
       <p class="clsec">优化</p>
       <ul class="clul">
