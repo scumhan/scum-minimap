@@ -6,8 +6,8 @@
 <title>红外线枪灯MOD — SCUM MOD 下载与安装说明</title>
 <meta name="description" content="红外线枪灯MOD（韩老魔）：把简易枪灯改成红外激光，红色激光点加光束，指哪打哪。只玩家端装就生效，服务器不用装；别人看你还是普通手电筒，只有自己能看到红外。 附安装步骤、文件校验与来源说明。">
 <meta name="theme-color" content="#0e0c0a">
-<link rel="icon" href="../../icon32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../../icon32.png">
+<link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="红外线枪灯MOD — SCUM MOD 下载与安装说明">
@@ -89,6 +89,9 @@ h2{margin:0 0 8px;font-size:clamp(21px,3vw,27px);font-weight:780;letter-spacing:
 .mod-hero{position:relative;margin:6px 0 28px;border:1px solid var(--line2);border-radius:18px;overflow:hidden;background:radial-gradient(700px 300px at 50% 0%,var(--hue-soft,#fe9f0222),transparent 72%),linear-gradient(160deg,#1a1409,#0b0906);display:grid;place-items:center;padding:30px 16px}
 .mod-hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(320px 200px at 50% 50%,#000,transparent);pointer-events:none}
 .mod-hero img{position:relative;z-index:1;height:300px;width:auto;max-width:86%;object-fit:contain;filter:drop-shadow(0 24px 44px rgba(0,0,0,.65))}
+/* 预览视频：配了 video 的 MOD 在 hero 下面出一块播放器 */
+.mod-video{margin:-8px 0 28px;border:1px solid var(--line2);border-radius:18px;overflow:hidden;background:#07050a;display:grid;place-items:center;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.mod-video video{display:block;width:100%;max-height:520px;background:#07050a}
 .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
 .card-body h3{margin:0;font-size:16.5px;font-weight:700;line-height:1.35}
 .card-body h3 a{color:var(--fg)}
@@ -263,6 +266,7 @@ html{overflow-x:hidden}
 </nav>
 <div class="wrap">
   <figure class="mod-hero" style="--hue:#ff3b30;--hue-soft:#ff3b3022"><img src="../img/ir-flashlight.webp" alt="红外线枪灯MOD"></figure>
+  
   <div class="detail">
     <div>
       <p class="eyebrow" style="margin-bottom:10px">SCUM / MOD</p>
@@ -332,6 +336,7 @@ html{overflow-x:hidden}
         <h2>其他 MOD</h2>
       </div>
       <div class="related">
+<a class="rel" href="../akm-neonpulse/"><img class="relico" src="../img/akm-neonpulse.webp" alt="" aria-hidden="true"><span><b>AKM 霓虹脉冲皮肤MOD</b><span>v1.0.0 · 3.1 MB</span></span></a>
 <a class="rel" href="../infinite-weight/"><span class="relico" aria-hidden="true">🏋️</span><span><b>无限负重MOD</b><span>v1.0.0 · 49.2 KB</span></span></a>
 <a class="rel" href="../minimap-dlw/"><span class="relico" aria-hidden="true">🗺️</span><span><b>小地图MOD</b><span>v1.0.2 · 38 MB</span></span></a>
 <a class="rel" href="../horse-mount/"><span class="relico" aria-hidden="true">🐎</span><span><b>动物坐骑MOD</b><span>v1.0.0 · 62 MB</span></span></a>
