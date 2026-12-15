@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.9","fileSize":"152MB","inLanguage":"zh-CN","datePublished":"2026-12-15","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.0","fileSize":"152MB","inLanguage":"zh-CN","datePublished":"2026-12-15","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -777,14 +777,30 @@ html{overflow-x:hidden}
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.9</span>，一共二百零九批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.0</span>，一共二百十批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v2.0.9</span>
+                <span class="clv">v2.1.0</span>
                 <span class="clnew">最新</span>
+                <span class="clt">MOD 下载走镜像 · 今日活跃修复</span>
+                <span class="cld">2026-12-15</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>⬇️ <b>MOD 下载不再被墙卡死</b>：国内直连 Release 源站经常 connect ETIMEDOUT，一个文件干等二十多秒然后失败。现在默认先走加速镜像，源站只当兜底；连接阶段单独 12 秒上限，卡住立刻换下一个候选。实测同一个文件 5.6 秒下完，sha256 跟源站一致。</li>
+                  <li>👥 <b>「今日活跃」修好了</b>：签到用的公共服务器域名解析被污染，连不上就静默重试，顶栏一直显示「—」。现在换成跟在线人数同一台服务器，连不上自动换备用，8 秒握手没成功就切走。</li>
+                  <li>🩺 <b>外壳版本提示</b>：装过增量包的机器上 exe 还是旧的、桌面和任务栏图标还是旧图标 —— 增量包只换程序文件，换不掉 exe 外壳。现在会提示「装一次完整包才更新」，点「知道了」关掉，同一个版本不再出现。</li>
+                  <li>📦 <b>MOD 管理器 v1.0.5 同批</b>：上面三项全带上，详情见 <a href="./mods/modmgr/">MOD 管理器日志</a>。</li>
+                  <li>✅ 单测 857 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.9</span>
                 <span class="clt">全套新图标</span>
                 <span class="cld">2026-12-15</span>
         </summary>
