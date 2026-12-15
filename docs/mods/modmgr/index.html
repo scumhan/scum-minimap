@@ -6,8 +6,8 @@
 <title>SCUM MOD 管理器 · 更新日志</title>
 <meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.3。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
-<link rel="icon" href="../../icon32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../../icon32.png">
+<link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
@@ -89,6 +89,9 @@ h2{margin:0 0 8px;font-size:clamp(21px,3vw,27px);font-weight:780;letter-spacing:
 .mod-hero{position:relative;margin:6px 0 28px;border:1px solid var(--line2);border-radius:18px;overflow:hidden;background:radial-gradient(700px 300px at 50% 0%,var(--hue-soft,#fe9f0222),transparent 72%),linear-gradient(160deg,#1a1409,#0b0906);display:grid;place-items:center;padding:30px 16px}
 .mod-hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(320px 200px at 50% 50%,#000,transparent);pointer-events:none}
 .mod-hero img{position:relative;z-index:1;height:300px;width:auto;max-width:86%;object-fit:contain;filter:drop-shadow(0 24px 44px rgba(0,0,0,.65))}
+/* 预览视频：配了 video 的 MOD 在 hero 下面出一块播放器 */
+.mod-video{margin:-8px 0 28px;border:1px solid var(--line2);border-radius:18px;overflow:hidden;background:#07050a;display:grid;place-items:center;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.mod-video video{display:block;width:100%;max-height:520px;background:#07050a}
 .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
 .card-body h3{margin:0;font-size:16.5px;font-weight:700;line-height:1.35}
 .card-body h3 a{color:var(--fg)}
@@ -284,7 +287,24 @@ html{overflow-x:hidden}
   <section id="log">
     <div class="wrap clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.3</span><span class="new">最新</span><span class="d">2026-12-13</span></div>
+      <div class="clog-h"><span class="v">v1.0.4</span><span class="new">最新</span><span class="d">2026-12-15</span></div>
+      <p class="clog-t">换新图标 + 独立版最小化按钮修好</p>
+      <p class="clsec">优化</p>
+      <ul class="clul">
+        <li><b>🎨 新图标</b>　换成暗色玻璃底 + 琥珀六边形的 HUD 风格，和小地图新图标同一套材质配色，两个程序摆一起看得出是一家人。任务栏、托盘、窗口标题栏、开始菜单、桌面快捷方式全部同步。</li>
+        <li><b>🔍 小尺寸单独补偿</b>　16/24 两个尺寸单独收紧裁切 + 提亮，缩到任务栏大小六边形和琥珀描边还认得出，不会糊成黑块。</li>
+      </ul>
+      <p class="clsec">修复</p>
+      <ul class="clul">
+        <li><b>🪟 最小化按钮点了没反应</b>　MOD 窗口是无边框的，右上角那颗「─」原来只在带地图的主进程里注册过。独立版没有地图主进程，所以点了没反应——现在独立入口自己也注册一份，点一下就收到任务栏。</li>
+      </ul>
+      <p class="clsec">内部</p>
+      <ul class="clul">
+        <li><b>打包 + 出图</b>　assets/modmgr.ico 重打包多尺寸，modmgr32.png / modmgr256.png 由同一张母版出图（scripts/_mkicon_modmgr.py，改参数可重跑）；build/modmgr.yml 的 files 白名单补上三个图标文件，不会漏进包。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.3</span><span class="d">2026-12-13</span></div>
       <p class="clog-t">增量更新：116 MB → 9 MB</p>
       <p class="clsec">新增</p>
       <ul class="clul">
