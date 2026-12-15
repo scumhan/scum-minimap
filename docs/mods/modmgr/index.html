@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.4。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.6。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.4。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.6。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.4。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.6。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -272,12 +272,12 @@ html{overflow-x:hidden}
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.0.4</span></h2>
+        <h2>当前版本 <span class="v">v1.0.6</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，清单跟小地图共用，装过的东西两边都认。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjQvU0NVTS1Nb2RNYW5hZ2VyLTEuMC40LXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjYvU0NVTS1Nb2RNYW5hZ2VyLTEuMC42LXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -287,12 +287,30 @@ html{overflow-x:hidden}
   <section id="log">
     <div class="wrap clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.5</span><span class="new">最新</span><span class="d">2026-12-15</span></div>
-      <p class="clog-t">MOD 下载不再被墙卡死</p>
+      <div class="clog-h"><span class="v">v1.0.6</span><span class="new">最新</span><span class="d">2026-12-15</span></div>
+      <p class="clog-t">外壳版本提示修好了</p>
+      <p class="clsec">修复</p>
+      <ul class="clul">
+        <li><b>🧩 顶栏那条提示以前出不来</b>　1.0.5 加的「装一次完整包才更新」，主进程要用的两个函数压根没定义，一调就 ReferenceError，被静默吞掉 —— 装过增量包的机器一条提示都看不到。现在跟小地图共用同一份实现，打开就能看到 exe 到底旧不旧。</li>
+        <li><b>🔍 版本号比对更宽松</b>　exe 的 FileVersion 可能是 1.0.5.0，也可能带逗号或空格。现在统一只取 主.次.修 三段再比，不会因为多一位就判错。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 这次发的是完整包</b>　增量包只换 resources/app，换不掉 exe 外壳 —— 刚修好提示条就让大家看到一条「该换完整包了」的提示，不合适。所以直接发完整包，一次到位。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.5</span><span class="d">2026-12-15</span></div>
+      <p class="clog-t">MOD 下载走镜像 · 今日活跃修复</p>
       <p class="clsec">修复</p>
       <ul class="clul">
         <li><b>⬇️ 下载总失败（connect ETIMEDOUT）</b>　国内直连源站的下载经常二十多秒超时，报 connect ETIMEDOUT。现在默认先走加速镜像，源站只当最后的兜底，实测同一个文件 5.6 秒下完、sha256 一致。</li>
         <li><b>⏱️ 连不上不再干等</b>　连接阶段单独加了 12 秒上限，一个源卡住就立刻换下一个，不用对着进度条等二十多秒才看到失败。</li>
+        <li><b>👥 今日活跃一直是「—」</b>　顶栏那个数字从 12 月 10 号起就没动过。签到用的公共服务器域名解析被污染了，连不上就静默重试，界面上什么也看不出来。现在换成跟在线人数同一台服务器，连不上自动换备用，8 秒握手没成功就切走。</li>
+      </ul>
+      <p class="clsec">新增</p>
+      <ul class="clul">
+        <li><b>🩺 外壳版本检测</b>　装过增量包的机器上，exe 还是旧版、桌面和任务栏图标还是旧的 —— 增量包只换程序文件，换不掉 exe 外壳。现在发现 exe 版本跟程序版本对不上，就在顶栏下面挂一条提示，写明「装一次完整包才更新」；点「知道了」关掉，同一个版本不再出现。</li>
       </ul>
       <p class="clsec">优化</p>
       <ul class="clul">
