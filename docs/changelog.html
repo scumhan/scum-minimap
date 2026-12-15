@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.6","fileSize":"147MB","inLanguage":"zh-CN","datePublished":"2026-12-14","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.9","fileSize":"152MB","inLanguage":"zh-CN","datePublished":"2026-12-15","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -777,14 +777,62 @@ html{overflow-x:hidden}
     <div class="sec-head rv">
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.6</span>，一共二百零六批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.0.9</span>，一共二百零九批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
             <details class="cl-item now" open>
               <summary>
-                <span class="clv">v2.0.6</span>
+                <span class="clv">v2.0.9</span>
                 <span class="clnew">最新</span>
+                <span class="clt">全套新图标</span>
+                <span class="cld">2026-12-15</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🎨 <b>新图标</b>：深色玻璃底 + 琥珀定位针的 HUD 地图视窗，四角琥珀角标、暗色地形等高线。任务栏、托盘、窗口标题栏、桌面快捷方式、下载站 favicon、手机端网页图标全部同步。</li>
+                  <li>🔍 <b>小尺寸单独补偿</b>：16/24 两个尺寸收紧裁切 + 提亮，缩到任务栏大小定位针还看得见。</li>
+                  <li>📌 207 / 208 两批一起发：窗口按钮和标点悬停见下面两条。</li>
+                  <li>✅ 单测 857 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.8</span>
+                <span class="clt">标点悬停点亮 · Del 删除</span>
+                <span class="cld">2026-12-15</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🖱 <b>悬停点亮</b>：鼠标压到标点上，那颗点套一圈亮白环、再罩一层同色淡光，亮着的那颗就是 Del 要删的。</li>
+                  <li>⌨️ <b>Del 一键删除</b>：鼠标压着谁就删谁；没压着就删刚选中的（单击对焦的、标点列表里点的）。</li>
+                  <li>🔧 <b>去掉左键双击标点</b>：和右键菜单重复，双击不再触发。</li>
+                  <li>📌 <b>没单独发版，跟着 v2.0.9 一起发</b>：装 2.0.9 就都有。</li>
+                  <li>✅ 单测 857 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.7</span>
+                <span class="clt">窗口按钮与地图开关</span>
+                <span class="cld">2026-12-15</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🪟 <b>窗口右上角按钮</b>：MOD 管理器「─」缩到任务栏；设置页右上角补上「─」「✕」，跟别的窗口一个位置。</li>
+                  <li>🙈 <b>隐藏 / 显示地图</b>：设置页底栏那颗「重启程序」换成隐藏 / 显示地图，不关设置窗口就能把地图收起来，采集器和热键照常跑。</li>
+                  <li>⏻ <b>重启程序挪进系统页</b>：从底栏搬到「系统 → 软件更新」，托盘菜单也补了一项兜底。</li>
+                  <li>📦 <b>MOD 管理器 v1.0.4 同批</b>：独立版补上最小化按钮，详情见 <a href="./mods/modmgr/">MOD 管理器日志</a>。</li>
+                  <li>📌 <b>没单独发版，跟着 v2.0.9 一起发</b>：装 2.0.9 就都有。</li>
+                  <li>✅ 单测 857 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.0.6</span>
                 <span class="clt">高清底图进安装包 · 无边框不再误判</span>
                 <span class="cld">2026-12-14</span>
         </summary>
