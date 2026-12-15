@@ -83,6 +83,7 @@ h2{margin:0 0 8px;font-size:clamp(21px,3vw,27px);font-weight:780;letter-spacing:
 .card-cover{position:relative;aspect-ratio:16/7;display:grid;place-items:center;background:radial-gradient(420px 220px at 30% 20%,var(--hue-soft),transparent 70%),linear-gradient(150deg,#1a1409,#0d0a06);border-bottom:1px solid var(--line2);overflow:hidden}
 .card-cover::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(200px 120px at 50% 50%,#000,transparent)}
 .card-cover .ico{font-size:52px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));position:relative;z-index:1}
+.card-cover .icoimg{height:104px;width:auto;max-width:74%;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 12px 26px rgba(0,0,0,.6))}
 .card-cover .vtag{position:absolute;right:10px;top:10px;z-index:2;font-family:var(--mono);font-size:11px;color:var(--hue);background:rgba(0,0,0,.55);border:1px solid var(--hue-line);border-radius:6px;padding:2px 8px}
 .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
 .card-body h3{margin:0;font-size:16.5px;font-weight:700;line-height:1.35}
@@ -169,6 +170,7 @@ h2{margin:0 0 8px;font-size:clamp(21px,3vw,27px);font-weight:780;letter-spacing:
 .rel{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:12px 14px}
 .rel:hover{border-color:rgba(254,159,2,.35);text-decoration:none}
 .rel .ico{font-size:26px;line-height:1}
+.rel .relico{height:30px;width:auto;max-width:56px;object-fit:contain;flex:0 0 auto}
 .rel b{display:block;font-size:13px;color:var(--fg);font-weight:650}
 .rel span{font-size:11.5px;color:var(--fg3);font-family:var(--mono)}
 .note-card{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:18px 20px;font-size:13px;color:var(--fg2);line-height:1.8}
@@ -303,7 +305,7 @@ html{overflow-x:hidden}
       </div>
       <div class="grid" id="grid">
 <article class="card" data-idx="0" data-words="红外线枪灯mod 韩老魔 枪灯 红外 激光 玩家端 把简易枪灯改成红外激光，红色激光点加光束，指哪打哪。只玩家端装就生效，服务器不用装；别人看你还是普通手电筒，只有自己能看到红外。" data-count="0" data-bytes="4670571" data-name="红外线枪灯MOD" style="--hue:#ff3b30;--hue-soft:#ff3b3022;--hue-line:#ff3b3055">
-      <div class="card-cover"><span class="ico" aria-hidden="true">🔴</span><span class="vtag">v1.0.0</span></div>
+      <div class="card-cover"><img class="icoimg" src="/assets/mods/ir-flashlight.webp" alt="" aria-hidden="true"><span class="vtag">v1.0.0</span></div>
       <div class="card-body">
         <h3><a href="./ir-flashlight/">红外线枪灯MOD</a></h3>
         <p class="byline">by 韩老魔 · 原创 / 自制</p>
