@@ -141,6 +141,21 @@ h2{margin:0 0 8px;font-size:clamp(21px,3vw,27px);font-weight:780;letter-spacing:
 .detail{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px;align-items:start;padding:26px 0 0;position:relative;z-index:1}
 .detail h1{font-size:clamp(26px,4vw,38px);margin-bottom:10px}
 .detail .desc{font-size:14.5px;color:var(--fg2);margin:16px 0 0;line-height:1.8;white-space:pre-line}
+.modlog{margin-top:26px;border-top:1px solid var(--line2);padding-top:20px}
+.modlog h3{font-size:15px;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+.modlog .cnt{font-family:var(--mono);font-size:11px;color:var(--ac);background:rgba(254,159,2,.12);border:1px solid rgba(254,159,2,.28);border-radius:20px;padding:1px 8px}
+.mlv{border:1px solid var(--line2);border-radius:10px;margin-bottom:10px;background:var(--panel);overflow:hidden}
+.mlv summary{cursor:pointer;padding:11px 14px;display:flex;align-items:center;gap:10px;list-style:none}
+.mlv summary::-webkit-details-marker{display:none}
+.mlv summary .v{font-family:var(--mono);font-size:12.5px;color:var(--ac);font-weight:600}
+.mlv summary .d{font-family:var(--mono);font-size:11.5px;color:var(--fg3)}
+.mlv summary .t{font-size:13px;color:var(--fg);flex:1}
+.mlv[open] summary{border-bottom:1px solid var(--line2)}
+.mlg{padding:12px 14px 4px}
+.mlg>b{display:block;font-size:12px;color:var(--fg3);letter-spacing:.06em;margin-bottom:6px}
+.mlg ul{margin:0;padding:0 0 8px 16px}
+.mlg li{font-size:13px;color:var(--fg2);line-height:1.75;margin-bottom:6px}
+.mlg li b{color:var(--fg)}
 .info{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:6px 18px}
 .info dl{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0}
 .info dt{font-size:12.5px;color:var(--fg3);padding:11px 0;border-bottom:1px solid rgba(255,255,255,.05)}
@@ -337,6 +352,17 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
       <p class="byline" style="font-size:13px">by 韩老魔 · 原创 / 自制 · v1.0.1</p>
       <div class="tags" style="margin-top:12px"><span class="tag">皮肤</span><span class="tag">枪皮</span><span class="tag">AKM</span><span class="tag">霓虹</span><span class="tag">玩家端</span></div>
       <p class="desc">把 AKM 换成霓虹脉冲涂装：亮粉枪身配青紫流光，材质带动态效果。v1.0.1 补上了物品图标贴图——背包和拾取界面里 AKM 和弹夹的图标也是霓虹脉冲款，之前是原版图标。枪身和弹夹是两套独立的包，只想要枪皮就只装枪身包，弹夹包单独装也能用，两个都装外观最完整。只玩家端安装。</p>
+      <section class="modlog">
+        <h3>版本历史 <span class="cnt">2</span></h3>
+        <details class="mlv" open>
+      <summary><span class="v">v1.0.1</span><span class="d">2026-12-15</span><span class="t">补物品图标贴图</span></summary>
+        <div class="mlg"><b>优化</b><ul><li><b>🖼️ 物品图标也是霓虹款</b>　背包和拾取界面里 AKM 和弹夹的图标也换成霓虹脉冲款，之前是原版图标。</li></ul></div>
+    </details>
+<details class="mlv">
+      <summary><span class="v">v1.0.0</span><span class="d">2026-12-15</span><span class="t">首次上架</span></summary>
+        <div class="mlg"><b>新增</b><ul><li><b>🎨 AKM 霓虹脉冲皮肤</b>　亮粉枪身配青紫流光，材质带动态效果。枪身和弹夹是两套独立的包，可单独装。只玩家端安装。</li></ul></div>
+    </details>
+      </section>
       <div class="warn" style="margin-top:20px"><b>来源说明：</b>皮肤只改外观，不改任何数值，也不影响弹道和伤害。两个 pak 互不依赖，可以只装其中一个；和别的同时改 AKM 的皮肤 MOD 会冲突，装之前先把旧的 AKM 皮清掉。</div>
       
       <div class="dlbox">
