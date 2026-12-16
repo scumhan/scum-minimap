@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.6。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.8。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.6。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.8。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.6。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.8。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -350,12 +350,12 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.0.6</span></h2>
-        <p>装 pak、装 UE4SS、看推荐库、回滚备份，清单跟小地图共用，装过的东西两边都认。</p>
+        <h2>当前版本 <span class="v">v1.0.8</span></h2>
+        <p>装 pak、装 UE4SS、看推荐库、回滚备份，小地图不再带 MOD 管理，装 mod 认准这个；以前装的不用重装。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjYvU0NVTS1Nb2RNYW5hZ2VyLTEuMC42LXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjgvU0NVTS1Nb2RNYW5hZ2VyLTEuMC44LXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -365,7 +365,32 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
   <section id="log">
     <div class="wrap"><div class="clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.6</span><span class="new">最新</span><span class="d">2026-12-15</span></div>
+      <div class="clog-h"><span class="v">v1.0.8</span><span class="new">最新</span><span class="d">2026-12-16</span></div>
+      <p class="clog-t">内部整理，用法没变</p>
+      <p class="clsec">变更</p>
+      <ul class="clul">
+        <li><b>🔧 程序内部重新整理了一遍</b>　装 mod、启停、拖拽排加载顺序、推荐库、UE4SS 这些功能一个没动，界面和按钮位置也都没变，打开还是原来的样子。这次只是把跟另一个程序共用的那部分零件分开摆放，以后两边各改各的，不会互相拖累。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 增量包就能更新</b>　改动全在程序文件里，exe 外壳和图标都没动，装过老版本的走增量包就行，不用重新下整包。</li>
+        <li><b>🧩 装 mod 认准这个程序</b>　小地图那边不再带 MOD 管理了，装 pak、排加载顺序、开 UE4SS 都在这里做。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.7</span><span class="d">2026-12-16</span></div>
+      <p class="clog-t">图标换新</p>
+      <p class="clsec">变更</p>
+      <ul class="clul">
+        <li><b>🖼 图标全套换新</b>　桌面快捷方式、开始菜单、任务栏、窗口左上角、资源管理器里看到的图标一起换掉，跟小地图同一套设计。托盘图标补了高分屏版本，250% / 300% 缩放下不再发虚。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 为什么是完整包</b>　图标是烧在 exe 外壳里的资源，增量包只换程序文件、换不掉外壳，所以这次必须走完整安装包（约 116 MB）。装的时候程序会先退出，装完自己开起来。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.6</span><span class="d">2026-12-15</span></div>
       <p class="clog-t">外壳版本提示修好了</p>
       <p class="clsec">修复</p>
       <ul class="clul">
