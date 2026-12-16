@@ -141,6 +141,21 @@ h2{margin:0 0 8px;font-size:clamp(21px,3vw,27px);font-weight:780;letter-spacing:
 .detail{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px;align-items:start;padding:26px 0 0;position:relative;z-index:1}
 .detail h1{font-size:clamp(26px,4vw,38px);margin-bottom:10px}
 .detail .desc{font-size:14.5px;color:var(--fg2);margin:16px 0 0;line-height:1.8;white-space:pre-line}
+.modlog{margin-top:26px;border-top:1px solid var(--line2);padding-top:20px}
+.modlog h3{font-size:15px;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+.modlog .cnt{font-family:var(--mono);font-size:11px;color:var(--ac);background:rgba(254,159,2,.12);border:1px solid rgba(254,159,2,.28);border-radius:20px;padding:1px 8px}
+.mlv{border:1px solid var(--line2);border-radius:10px;margin-bottom:10px;background:var(--panel);overflow:hidden}
+.mlv summary{cursor:pointer;padding:11px 14px;display:flex;align-items:center;gap:10px;list-style:none}
+.mlv summary::-webkit-details-marker{display:none}
+.mlv summary .v{font-family:var(--mono);font-size:12.5px;color:var(--ac);font-weight:600}
+.mlv summary .d{font-family:var(--mono);font-size:11.5px;color:var(--fg3)}
+.mlv summary .t{font-size:13px;color:var(--fg);flex:1}
+.mlv[open] summary{border-bottom:1px solid var(--line2)}
+.mlg{padding:12px 14px 4px}
+.mlg>b{display:block;font-size:12px;color:var(--fg3);letter-spacing:.06em;margin-bottom:6px}
+.mlg ul{margin:0;padding:0 0 8px 16px}
+.mlg li{font-size:13px;color:var(--fg2);line-height:1.75;margin-bottom:6px}
+.mlg li b{color:var(--fg)}
 .info{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:6px 18px}
 .info dl{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0}
 .info dt{font-size:12.5px;color:var(--fg3);padding:11px 0;border-bottom:1px solid rgba(255,255,255,.05)}
@@ -337,6 +352,13 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
       <p class="byline" style="font-size:13px">by 韩老魔 · 原创 / 自制 · v1.0.0</p>
       <div class="tags" style="margin-top:12px"><span class="tag">枪灯</span><span class="tag">红外</span><span class="tag">激光</span><span class="tag">玩家端</span></div>
       <p class="desc">把简易枪灯改成红外激光，红色激光点加光束，指哪打哪。只玩家端装就生效，服务器不用装；别人看你还是普通手电筒，只有自己能看到红外。</p>
+      <section class="modlog">
+        <h3>版本历史 <span class="cnt">1</span></h3>
+        <details class="mlv" open>
+      <summary><span class="v">v1.0.0</span><span class="d">2026-12-15</span><span class="t">首次上架</span></summary>
+        <div class="mlg"><b>新增</b><ul><li><b>📦 红外线枪灯MOD</b>　把简易枪灯改成红外激光，红色激光点加光束，指哪打哪。只玩家端装就生效，服务器不用装；别人看你还是普通手电筒，只有自己能看到红外。</li></ul></div>
+    </details>
+      </section>
       <div class="warn" style="margin-top:20px"><b>来源说明：</b>改的是游戏里的「简易枪灯」，装到枪上就是红外激光；跟小地图、背包类 mod 不冲突，可以一起装。</div>
       
       <div class="dlbox">
