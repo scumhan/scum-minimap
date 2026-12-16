@@ -26,7 +26,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.6","fileSize":"144MB","inLanguage":"zh-CN","datePublished":"2026-12-16","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.7","fileSize":"144MB","inLanguage":"zh-CN","datePublished":"2026-12-16","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -871,11 +871,25 @@ html{overflow-x:hidden}
       <span class="sec-ghost" aria-hidden="true">05</span>
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.6</span>，一共二百十六批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.7</span>，一共二百十七批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
 <details class="cl-item now" open>
+              <summary>
+                <span class="clv">v2.1.7</span>
+                <span class="clt">整包不再重复下载</span>
+                <span class="cld">2026-12-16</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🔁 <b>修好「每次重启都重新下一遍完整包」</b>：上一版判断整包装没装过看的是程序版本号。从增量包升上来的机器，程序已经是新版、外层 exe 还停在旧版，两个号一模一样 —— 刚下好的整包被当成「装过了」，安装那步直接跳过，下次启动再把包删掉，外壳自检又发现 exe 是旧的，再下一百多兆。现在只看 exe 外壳版本。</li>
+                  <li>🛑 <b>整包装两次不成就不再重下</b>：杀软拦、UAC 被取消这类原因不会自己好，以前每次启动都白下一遍。现在同一版试装两次没成就停手，设置页留手动安装的入口。</li>
+                  <li>✅ 单测 870 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v2.1.6</span>
                 <span class="clt">小地图摘掉 MOD 管理 · 整包改成启动就装</span>
