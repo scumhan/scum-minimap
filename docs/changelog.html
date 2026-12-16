@@ -26,7 +26,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.5","fileSize":"152MB","inLanguage":"zh-CN","datePublished":"2026-12-16","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.6","fileSize":"144MB","inLanguage":"zh-CN","datePublished":"2026-12-16","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -871,11 +871,26 @@ html{overflow-x:hidden}
       <span class="sec-ghost" aria-hidden="true">05</span>
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.5</span>，一共二百十五批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.6</span>，一共二百十六批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
 <details class="cl-item now" open>
+              <summary>
+                <span class="clv">v2.1.6</span>
+                <span class="clt">小地图摘掉 MOD 管理 · 整包改成启动就装</span>
+                <span class="cld">2026-12-16</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🧩 <b>小地图里不再有 MOD 管理</b>：设置页底栏那颗「🧩 MOD 管理」按钮、托盘里的 MOD 模式整套摘掉。装 pak、启停、排加载顺序、推荐库、UE4SS 这些功能一个没少，全在独立的 SCUM MOD 管理器里，两个程序可以同时开。</li>
+                  <li>⚙️ <b>整包下好改成启动时就装</b>：以前下好了要等你关程序才装，现在启动早期就检查待装包，装好自己开起来；退出那条留着兜底，游戏在跑时不动。</li>
+                  <li>📦 <b>安装包瘦身约 8MB</b>：UE4SS 安装包、mod 页面和相关模块都不再打进小地图。</li>
+                  <li>✅ 单测 867 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v2.1.5</span>
                 <span class="clt">图标换新 · 整包自动补装修好</span>
