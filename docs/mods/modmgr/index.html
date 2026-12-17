@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.0。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.1。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.0。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.1。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.0。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.1。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -350,12 +350,12 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.1.0</span></h2>
+        <h2>当前版本 <span class="v">v1.1.1</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，小地图不再带 MOD 管理，装 mod 认准这个；以前装的不用重装。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4xLjAvU0NVTS1Nb2RNYW5hZ2VyLTEuMS4wLXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4xLjEvU0NVTS1Nb2RNYW5hZ2VyLTEuMS4xLXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -365,18 +365,22 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
   <section id="log">
     <div class="wrap"><div class="clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.1.0</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
-      <p class="clog-t">更新快多了 · 先走加速镜像</p>
+      <div class="clog-h"><span class="v">v1.1.1</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <p class="clog-t">整合包也能一键装了 · 商城进推荐库 · 下载走镜像</p>
       <p class="clsec">变更</p>
       <ul class="clul">
-        <li><b>⚡ 下载先走加速镜像</b>　以前是先连官方源站、连不上才换镜像，国内直连只有几十 KB/s，一个 9 MB 的包能磨好几分钟。现在顺序反过来：先试加速镜像，源站留作最后兜底，正常几秒到十几秒下完。</li>
-        <li><b>⏱ 龟速自动换源</b>　有些镜像能连上但给不动数据。现在开下 15 秒还没到 256 KB 就自动掐掉换下一个源，不再让你盯着 0% 干等。</li>
-        <li><b>🛡 换源不降安全</b>　不管从哪个源下，落盘后照样校验 sha256，对不上直接删掉不装，不会因为换了镜像就放宽校验。</li>
+        <li><b>🧩 支持「整合包」</b>　以前只认单个 pak，文件一律塞进 Content\Paks\~mods、还得带序号。像游戏内网页商城这种，要同时往 Binaries\Win64 放宿主程序、往 Content\Paks\~MeyroHttpProbe 放注入包、再往游戏根放一个启动器，完全装不了。现在这类包按「整合包」处理：按包里原有的目录结构铺到游戏目录，不加序号、不进 ~mods。</li>
+        <li><b>🏪 游戏内网页商城进推荐库</b>　商城这条直接在推荐库里，点一下装好，进游戏掏手机就能逛。地址默认指向 57893 服，装之前可以改成自己的站点，改完会写进 MallSite.txt；不改就用包里自带的。</li>
+        <li><b>📥 拖进来自己认</b>　不用管清单里怎么标：把这类 zip 拖进窗口，程序看结构就知道是整合包（有 Binaries\ 或者 Content\Paks\ 下非 ~mods 的独立目录），自动走整合包那条路。普通 pak 包带个 README 也不会被误认。</li>
+        <li><b>🧹 停用和卸载收得干净</b>　整合包铺出去的文件按它自己的账本撤，撤完顺手把空出来的专属目录收掉，不留一堆空文件夹。装之前如果那个位置已经有游戏原文件，会先备份一份，卸载时原样还原。</li>
+        <li><b>⚡ 下载先走加速镜像</b>　以前源站排第一，国内直连源站只有几十 KB/s，9 MB 的增量包能卡在 0% 不动。现在镜像优先、源站兜底。</li>
+        <li><b>⏱ 龟速自动换源</b>　15 秒还没下到 256 KB 就掐断换下一个源，不用手动重试。换源不降安全，落盘后照样校验 sha256。</li>
       </ul>
       <p class="clsec">说明</p>
       <ul class="clul">
-        <li><b>📦 这次仍是增量包（约 9 MB）</b>　只动了下载逻辑，外壳一个字节没变，老用户走增量更新，不用重下 116 MB 整包。</li>
-        <li><b>🔄 装完会自己重启</b>　增量包是覆盖磁盘上的程序文件，正在跑的进程还是旧代码，所以装完程序会自动重启一次，重启后版本号才变成新号。这一步是正常的，不是没更新。</li>
+        <li><b>📦 这次是增量包（约 9 MB）</b>　只动了程序逻辑和界面，外壳一个字节没变，老用户走增量更新，不用重下整包。</li>
+        <li><b>🔄 装完要重启游戏</b>　整合包铺的是游戏启动前就要加载的东西（宿主程序、注入 pak），装完或改完地址都得重启游戏才生效，热切换不认。</li>
+        <li><b>⚠️ 两个整合包不能抢同一个位置</b>　同一个落点已经归别的整合包了，后装的那个会直接拒绝并告诉你是被谁占了 —— 硬覆盖的结果是两个包都坏，卸载谁都会删掉对方的东西。</li>
       </ul>
     </article>
     <article class="clog">
