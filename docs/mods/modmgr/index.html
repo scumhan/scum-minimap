@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.8。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.0。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.8。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.0。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.8。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.0。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -350,12 +350,12 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.1.8</span></h2>
+        <h2>当前版本 <span class="v">v1.2.0</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，小地图不再带 MOD 管理，装 mod 认准这个；以前装的不用重装。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4xLjgvU0NVTS1Nb2RNYW5hZ2VyLTEuMS44LXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L2RsL1NDVU0tTW9kTWFuYWdlci0xLjIuMC1zZXR1cC5leGU=">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -365,7 +365,33 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
   <section id="log">
     <div class="wrap"><div class="clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.1.8</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <div class="clog-h"><span class="v">v1.2.0</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <p class="clog-t">MOD 页也能换皮肤了</p>
+      <p class="clsec">新增</p>
+      <ul class="clul">
+        <li><b>🎨 顶栏「皮肤」</b>　十二套配色，点一下当场换。以前只有小地图设置页能换主题，独立版没有设置页，等于换不了 —— 现在 MOD 页自己就有这个入口。</li>
+        <li><b>🔄 两边一起变</b>　小地图设置页换主题，开着的 MOD 窗口立刻跟着换；在 MOD 页换，开着的设置页也立刻跟上，不用关掉重开。</li>
+        <li><b>💾 记住选择</b>　写进和小地图共用的那份 config.json，独立版、内置版重启后都还是这套。小地图和独立版同时开时，跨进程要下次打开才同步。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 只动了界面</b>　安装、MOD 清单、UE4SS、备份这些逻辑一行没改，包体和上一版一样。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.1.9</span><span class="d">2026-12-17</span></div>
+      <p class="clog-t">图标提示不再误报</p>
+      <p class="clsec">修复</p>
+      <ul class="clul">
+        <li><b>🖼️ 图标已经是最新的，不会再提示「还是旧版」</b>　以前只要 exe 外壳版本跟程序版本对不上就提示「图标还是旧版」。可图标最后一次换新是 1.0.8，之后外壳一直没动过 —— 停在那版的外壳，桌面、任务栏、开始菜单的图标早就是新的。现在改成跟「图标版本」比，只有真的比换图标那一版还旧才提示。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 增量更新</b>　外壳没换，老用户走增量包，下完重启管理器生效。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.1.8</span><span class="d">2026-12-17</span></div>
       <p class="clog-t">修掉 1.1.7 的两个毛病</p>
       <p class="clsec">修复</p>
       <ul class="clul">
