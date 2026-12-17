@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.8。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.9。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.8。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.9。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.8。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.9。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -350,12 +350,12 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.0.8</span></h2>
+        <h2>当前版本 <span class="v">v1.0.9</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，小地图不再带 MOD 管理，装 mod 认准这个；以前装的不用重装。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjgvU0NVTS1Nb2RNYW5hZ2VyLTEuMC44LXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjkvU0NVTS1Nb2RNYW5hZ2VyLTEuMC45LXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -365,7 +365,22 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
   <section id="log">
     <div class="wrap"><div class="clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.8</span><span class="new">最新</span><span class="d">2026-12-16</span></div>
+      <div class="clog-h"><span class="v">v1.0.9</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <p class="clog-t">mod 更新更顺手 · 一键全部更新</p>
+      <p class="clsec">变更</p>
+      <ul class="clul">
+        <li><b>🔄 更新按钮单独写成「更新」</b>　以前已经装了、但源站有新版本的 mod，按钮跟没装过的一样写「下载」，很容易看漏。现在这条单独显示「更新」，一眼就知道它该更了。</li>
+        <li><b>⚡ 一键全部更新</b>　推荐库标题栏多了「全部更新（N）」，有几条能更直接写在括号里。点一下挨个装，中间有一条失败不会挡住后面的，跑完告诉你成了几个、卡在哪一条。</li>
+        <li><b>🏷 「我的 mod」页也能看到新版</b>　已经装上的 mod 如果源站出了新版本，名字后面会挂个黄色「有新版」标签，鼠标放上去能看到新版号，操作栏直接给「更新」按钮，不用再切回推荐库找同一条。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 这次是增量包（约 9 MB）</b>　只改了程序界面，外壳一个字节没动，老用户走增量更新，不用重下 116 MB 的整包。</li>
+        <li><b>🧩 更新时会先删旧版本</b>　点「更新」以后程序先把旧版本的目录清掉再装新包，不会出现新旧两个 pak 同时留在 mods 目录里互相打架。游戏开着的时候会拦住，先退游戏再更新。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.8</span><span class="d">2026-12-16</span></div>
       <p class="clog-t">图标换新 · 内部整理</p>
       <p class="clsec">变更</p>
       <ul class="clul">
