@@ -21,7 +21,7 @@
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/meyro-mall/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/meyro-mall/">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"游戏内网页商城（Meyro Mall）","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.0","fileSize":"1.2MB","author":{"@type":"Person","name":"Meyro"},"description":"把服务器网页商城塞进游戏里的手机面板：掏出手机就能逛商城、下单。不是单个 pak —— 它要同时往 Content\\Paks 放一个注入包、往 Binaries\\Win64 放本地网页宿主，所以按「整合包」装：铺到游戏目录的多个位置，不加序号、不进 ~mods。装完重启游戏生效。地址默认指向 5789 服，装的时候可以改成自己的站点。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"游戏内网页商城（Meyro Mall）","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.0.0","fileSize":"1.2MB","author":{"@type":"Person","name":"Meyro"},"description":"把服务器网页商城塞进游戏里的手机面板：掏出手机就能逛商城、下单。不是单个 pak —— 它要同时往 Content\\Paks 放一个注入包、往 Binaries\\Win64 放本地网页宿主，所以按「整合包」装：铺到游戏目录的多个位置，不加序号、不进 ~mods。装完重启游戏生效。地址默认指向 57893 服，装的时候可以改成自己的站点。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
 <style>
 :root{--bg:#0e0c0a;--bg2:#14110d;--panel:#1a1613;--panel2:#221d18;--line:rgba(254,159,2,.15);--line2:rgba(255,255,255,.07);--fg:#f7ead6;--fg2:#c3b096;--fg3:#8c7d68;--ac:#fe9f02;--ac-l:#ffb733;--ac-d:#cc851b;--ac2:#ff6a2c;--t1:#ffd166;--r:14px;--mono:ui-monospace,"Cascadia Mono","SF Mono",Consolas,monospace}
 *{box-sizing:border-box}
@@ -351,7 +351,7 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
       <h1>游戏内网页商城（Meyro Mall）</h1>
       <p class="byline" style="font-size:13px">by Meyro · 原创 / 自制 · v2.0.0</p>
       <div class="tags" style="margin-top:12px"><span class="tag">商城</span><span class="tag">网页</span><span class="tag">手机</span><span class="tag">玩家端</span><span class="tag">整合包</span></div>
-      <p class="desc">把服务器网页商城塞进游戏里的手机面板：掏出手机就能逛商城、下单。不是单个 pak —— 它要同时往 Content\Paks 放一个注入包、往 Binaries\Win64 放本地网页宿主，所以按「整合包」装：铺到游戏目录的多个位置，不加序号、不进 ~mods。装完重启游戏生效。地址默认指向 5789 服，装的时候可以改成自己的站点。</p>
+      <p class="desc">把服务器网页商城塞进游戏里的手机面板：掏出手机就能逛商城、下单。不是单个 pak —— 它要同时往 Content\Paks 放一个注入包、往 Binaries\Win64 放本地网页宿主，所以按「整合包」装：铺到游戏目录的多个位置，不加序号、不进 ~mods。装完重启游戏生效。地址默认指向 57893 服，装的时候可以改成自己的站点。</p>
       <section class="modlog">
         <h3>版本历史 <span class="cnt">1</span></h3>
         <details class="mlv" open>
@@ -364,7 +364,7 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
       
       <div class="dlbox">
         <h3>下载</h3>
-        <p class="sub">单个 pak 文件，放进 ~mods 即可 · 1.2 MB</p>
+        <p class="sub">整合包 · 按目录铺到游戏根，不加序号、不进 ~mods · 1.2 MB</p>
 <div class="dlrow">
       <div class="filemeta"><b>SCUM_MeyroMall_2.0.0.zip</b><span>1.2 MB</span></div>
       <button class="btn btn-main btn-sm" type="button" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZC1tZXlyby1tYWxsLXYyLjAuMC9TQ1VNX01leXJvTWFsbF8yLjAuMC56aXA=" data-dl-mode="mirror">⬇ 加速下载</button>
@@ -388,7 +388,7 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
       </div>
       <div class="note-card" style="margin-top:16px">
         <p><b>装之前先看：</b></p>
-        <p>· pak 平铺进 <code>SCUM\Content\Paks\~mods</code>，别套文件夹</p>
+        <p>· 整合包按目录铺到游戏根，<b>不要</b>手工塞进 <code>~mods</code></p>
         <p>· 玩家端装就行，服务端不用装</p>
         <p>· 官服 / 反作弊服可能禁用 MOD</p>
       </div>
@@ -405,9 +405,9 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
       </div>
       <ol class="steps">
         <li><b>下载</b>：上面点「加速下载」，不行换「直连」。</li>
-        <li><b>找目录</b>：Steam 库 → 右键 SCUM → 管理 → 浏览本地文件 → <code>SCUM\Content\Paks</code>。</li>
-        <li><b>放文件</b>：进 <code>~mods</code>（没有就新建），把 pak 平铺放进去，不要套文件夹。</li>
-        <li><b>重启游戏</b>：多人玩法服务端也要装同一份，否则只有单机生效。</li>
+        <li><b>一键装（推荐）</b>：打开 SCUM MOD 管理器 → 推荐库 → 这条 → 「下载」，程序按包里的目录结构铺好，不加序号、不进 <code>~mods</code>。手上有 zip 也可以直接拖进管理器窗口。</li>
+        <li><b>改地址（可选）</b>：装之前在管理器里填自己的商城地址，会写进 <code>Binaries\Win64\MeyroMall\MallSite.txt</code>；不填就用包里自带的。</li>
+        <li><b>重启游戏</b>：重启后掏出手机就能逛商城。地址改过必须重启游戏才生效。</li>
       </ol>
       <div class="warn"><b>提示：</b>游戏大更新后 MOD 可能失效，等作者更新版本；装之前备份 <code>~mods</code> 和存档。</div>
     </div>
