@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.1。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.2。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.1。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.2。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.1。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.2。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -350,12 +350,12 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.1.1</span></h2>
+        <h2>当前版本 <span class="v">v1.1.2</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，小地图不再带 MOD 管理，装 mod 认准这个；以前装的不用重装。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4xLjEvU0NVTS1Nb2RNYW5hZ2VyLTEuMS4xLXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4xLjIvU0NVTS1Nb2RNYW5hZ2VyLTEuMS4yLXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -365,7 +365,26 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
   <section id="log">
     <div class="wrap"><div class="clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.1.1</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <div class="clog-h"><span class="v">v1.1.2</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <p class="clog-t">商城装不全修好了 · 站点可选可改</p>
+      <p class="clsec">修复</p>
+      <ul class="clul">
+        <li><b>🧩 从推荐库装整合包只铺了一半</b>　商城这种整合包从库里装，最后只落了 Binaries 下三个文件 —— 游戏根目录的启动器和 Content\Paks 里的注入包都没装上，得自己手动拷。根因是带多个下载地址的条目会走「多文件」那条路，解压后只把 pak 摊平出来，别的文件连同目录层级一起丢了。现在解压完先看结构，是整合包就整包按原样铺。</li>
+      </ul>
+      <p class="clsec">变更</p>
+      <ul class="clul">
+        <li><b>🏪 商城站点可选了</b>　商城一共三个站，对应三个服。库里那张卡片现在是下拉：57891 / 57892 / 57893，也能自己填。装之前会先弹一句提醒，说清装哪个站就只能进那个服、启动得用游戏根目录的启动商城.exe（带 -nobattleye，开了 BattlEye 的服进不去）、游戏里按 ↑ 开关手机。</li>
+        <li><b>🔁 装好的商城能直接换站点</b>　以前换服得卸载重装。现在「我的 mod」里商城那条多了个站点下拉，选一下就把库里的 MallSite.txt 改掉、重新对账写进游戏，重启游戏生效。三个站地址长度一模一样，全量对账只比大小会以为没变，所以改的时候连游戏目录里那份一起改。</li>
+        <li><b>⚠️ 商城条目挂上「仅限对应商城服」</b>　装好的商城在列表里带这个角标，鼠标放上去能看到当前站点和启动方式，免得过几天忘了它只认一个服。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 这次还是增量包</b>　只动了程序逻辑和界面，外壳一个字节没换，老用户走增量更新，不用重下整包。</li>
+        <li><b>🔄 装完重启管理器</b>　界面和主进程都改了，装完把管理器关掉重开。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.1.1</span><span class="d">2026-12-17</span></div>
       <p class="clog-t">整合包也能一键装了 · 商城进推荐库 · 下载走镜像</p>
       <p class="clsec">变更</p>
       <ul class="clul">
