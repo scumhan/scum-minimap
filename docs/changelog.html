@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图">
 <meta property="og:title" content="更新日志 · SCUM 小地图">
-<meta property="og:description" content="自动读游戏坐标，在屏幕一角画实时雷达。队友位置共享、标点带距离、57 个热键。Windows 10 / 11，免费。">
+<meta property="og:description" content="自动读游戏坐标，在屏幕一角画实时雷达。队友位置共享、标点带距离、59 个热键。Windows 10 / 11，免费。">
 <meta property="og:image" content="og.jpg">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +26,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.1.7","fileSize":"144MB","inLanguage":"zh-CN","datePublished":"2026-12-16","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.2.3","fileSize":"153MB","inLanguage":"zh-CN","datePublished":"2026-12-17","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -702,7 +702,7 @@
   @keyframes livePulse { 0%,100% { opacity: 1 } 50% { opacity: .45 } }
   .liveband { border-top: 1px solid rgba(255,255,255,.06); border-bottom: 1px solid rgba(255,255,255,.06); background: rgba(255,255,255,.015); }
   .lb-in {
-    display: grid; grid-template-columns: repeat(3, minmax(0,1fr)) auto;
+    display: grid; grid-template-columns: repeat(4, minmax(0,1fr)) auto;
     grid-template-rows: auto auto; gap: 14px 24px; align-items: center;
     padding-top: 20px; padding-bottom: 20px;
   }
@@ -710,9 +710,9 @@
   .lb-k { font-size: 12px; color: var(--fg3); letter-spacing: .04em; }
   .lb-v { font-size: 28px; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
   .lb-chart { display: flex; flex-direction: column; gap: 2px; }
-  .lb-chart { grid-column: 1 / 4; grid-row: 2; max-width: 460px; margin: 0; width: 100%; }
+  .lb-chart { grid-column: 1 / 5; grid-row: 2; max-width: 460px; margin: 0; width: 100%; }
   .lb-item { grid-row: 1; }
-  .lb-radar { grid-column: 4; grid-row: 1 / 3; display: grid; place-items: center; }
+  .lb-radar { grid-column: 5; grid-row: 1 / 3; display: grid; place-items: center; }
   .lb-radar .radar { width: 250px; max-width: 250px; }
   .lb-radar .radar-tag { font-size: 11px; }
   #liveSpark { width: 100%; height: auto; display: block; }
@@ -724,7 +724,7 @@
   .spark-day { fill: var(--fg3); font-size: 7.5px; }
   .spark-empty { fill: var(--fg3); font-size: 10px; }
   @media (max-width: 860px) {
-    .lb-in { grid-template-columns: repeat(3, minmax(0,1fr)); grid-template-rows: none; gap: 12px; }
+    .lb-in { grid-template-columns: repeat(2, minmax(0,1fr)); grid-template-rows: none; gap: 12px; }
     .lb-item { grid-row: auto; }
     .lb-chart { grid-column: 1 / -1; grid-row: auto; margin: 4px 0 0; max-width: none; }
     .lb-radar { grid-column: 1 / -1; grid-row: auto; margin-top: 8px; }
@@ -871,11 +871,116 @@ html{overflow-x:hidden}
       <span class="sec-ghost" aria-hidden="true">05</span>
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.1.7</span>，一共二百十七批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.2.3</span>，一共二百二十三批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
 <details class="cl-item now" open>
+              <summary>
+                <span class="clv">v2.2.3</span>
+                <span class="clt">启动游戏 · 换肤面板 · 热键补表 · 风偏转正 · 活跃开关（223–226 四批同发）</span>
+                <span class="cld">2026-12-17</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🚀 <b>底栏多了「启动游戏」</b>：在「🧩 MOD 管理」左边，点一下直接进游戏。装没装 mod 它自己认 —— 有启用的 pak mod 或 UE4SS 开着，就带 <code>-nobattleye -fileopenlog</code> 直接跑；商城整合包交给它自带的启动器；一个都没开就走 Steam 正常启动，不硬塞参数。五种结果各一句 toast，连点也不会开两个进程。</li>
+                  <li>🎨 <b>十二套换肤收进「🎨」面板</b>：顶栏不再横铺十二个色点，点开是 6×2 色块面板，点外面或按 Esc 收起，点色块当场换色、面板不关。腾出来的位置放「在线 N」「活跃 N」。</li>
+                  <li>⌨️ <b>该关的热键真的关了</b>：启动时注册的热键从 11 个降到 9 个，<b>Ctrl+Shift+I</b>、<b>Ctrl+Alt+W</b> 不再占键；自己改过键位的保持注册。老配置的热键默认表按出厂表补齐，以后新增默认关的热键会自动补。</li>
+                  <li>🏷 <b>风偏读数转正</b>：「💨 风偏」不再挂「· 测试」，11 个语言包同步删掉那条带 Beta 的词条；换算、地图角读数、弹道参数一行没动。</li>
+                  <li>👥 <b>今日活跃自己一个开关</b>：「活跃 N 人」以前跟「显示在线人数」共用一个开关，想关在线数的人连活跃也一起没了。现在「在线人数」「今日活跃」各有一个开关，极简模式的勾选也拆成两条；老配置没有这个字段，按开处理。</li>
+                  <li>✅ 993 项测试全过，lint / check_all 通过</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.2.2</span>
+                <span class="clt">大地图检测 + 风偏标上「测试中」（没单独发版，内容并进 v2.2.3）</span>
+                <span class="cld">2026-12-17</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🗺️ <b>大地图检测</b>：设置页新卡。按 M 打开游戏大地图时，可以让小地图自动收起来（或切作战模式），两张大图不再叠一起。屏幕边缘取 12 个点投票判定，带迟滞防闪；校准一次要 3 秒倒数，换分辨率会提示重新校准。热键 Ctrl+Alt+I，出厂关着。</li>
+                  <li>⚠️ <b>风偏整页挂上黄条</b>：设置页「💨 风偏」最上面一条警示色横幅 —— <b>测试功能 · 作者还在测试阶段，暂不要使用</b>。算法和常数还在拿实弹对，算出来的 click 数可能不准，别拿它当真枪实弹的修正量。</li>
+                  <li>🏷 <b>导航标签带「· 测试」</b>：二级标签从「💨 风偏」改成「💨 风偏 · 测试」，不点进去也知道这页还没定稿。</li>
+                  <li>🖥 <b>地图底栏读数加前缀</b>：开着地图角上那行读数时，前面多一段「⚠ 测试·勿用」，横风、修几 click 照常算，但一眼能看出这不是准数。</li>
+                  <li>📖 <b>两张卡片补一句</b>：「地图角上读数」和「这套数字怎么来的」各加一行同样的提示，翻到哪儿都能看到。</li>
+                  <li>✅ 5 条文案进 11 个语言包</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.2.1</span>
+                <span class="clt">采集健康度面板（没单独发版，内容并进 v2.2.3）</span>
+                <span class="cld">2026-12-17</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>📊 <b>采集到底采得动采不动，一眼看得见</b>：设置页「📡 坐标采集」里多了一块实时面板。上面四个数 —— 每分钟采了几次、成功率多少、延迟中位多少毫秒、这 60 秒一共采到几次；下面一条 60 秒的柱状图，一根柱子管 2 秒，高度是那两秒的延迟（越高越卡）。</li>
+                  <li>🎨 <b>柱子颜色直接说问题在哪</b>：绿色是正常拿到坐标，黄色是延迟偏高（超过 180ms，这一拍在等），红色是发了键但没拿到（游戏没在前台、键被抢、剪贴板被占），灰色是这两秒压根没发键（没开采集 / 游戏不在前台 / 人没动）。跑起来一眼就能分出是「一直绿偶尔黄」还是「隔一段就整片红」。</li>
+                  <li>🎯 <b>数字自己会变色</b>：不用记标准。每分钟掉到 60 以下变黄、30 以下变红；成功率掉到 90% 以下变黄、70% 以下变红；延迟超过 180ms 变黄、300ms 变红。正常跑着应该是一排绿、每分钟一百多次、成功率 95% 以上、延迟 40ms 上下。</li>
+                  <li>🩺 <b>跟「故障自查」分工不同</b>：自查是体检 —— 点一下，把现在哪儿坏了全查一遍；这块是仪表 —— 一直在跑，每秒都在动，看的是趋势。查不出来但感觉不对的时候看这块。</li>
+                  <li>✅ 单测 952 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.2.0</span>
+                <span class="clt">一键全屏出厂开 · 采集提速三倍 · 配套联动（没单独发版，内容并进 v2.2.3）</span>
+                <span class="cld">2026-12-17</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>⛶ <b>出厂就开着</b>：设置页「🗺️ 地图」→「🔷 地图形状」里那颗「一键全屏（地图上多一颗 ⛶）」默认打勾。装完地图左侧工具栏就有那颗 ⛶：点一下铺满当前这块屏，再点一下回到原位。这个勾只管按钮在不在，不点它不会自己铺屏。</li>
+                  <li>🔁 <b>老用户升级也跟着开</b>：以前装过、这个勾是关着的，升级上来自动打开一次；打开后自己再关掉就一直是关的，以后升级不会再顶回来。</li>
+                  <li>⌨️ <b>热键没变</b>：Ctrl+Alt+F11 还是出厂不注册，要用去「⌨️ 热键」页打开，跟那颗按钮同一个开关。</li>
+                  <li>🧩 <b>勾上一条，配套的自己跟着勾</b>：配套那几条一起勾上；还没装就先把开关弹回去、问一句「装好再启用？」，下完一起开，不开半套。关掉被引用的连带关掉，卸掉被引用的先停掉再对账 —— 不然商城开着、皮肤没了，游戏里还是原版配色。</li>
+                  <li>👥 <b>顶栏能看在线人数</b>：跟小地图共用一块板子，显示的是「小地图 + MOD 管理器」的合计在线数（两边各报各的，ID 不一样：同一台机器两个都开着就算两个；小地图里内置的 MOD 管理不开第二个进程，不额外计数）；30 秒一跳，95 秒没心跳算走。</li>
+                  <li>🧩 <b>MOD 管理页版本号对上了</b>：左上角原来跟着小地图显示，现在读 MOD 管理器自己的版本（v1.1.9），点它也能弹出更新日志抽屉了。</li>
+                  <li>⚡ <b>采集快了三倍：1.2 秒 → 0.4 秒</b>：箭头老比人慢半拍，根子在采样频率 —— 跑步时位置差 1.7 米、开车差 33 米。这一批把整条链路压了一遍：采集键按住 85ms → 45ms、松开 35ms → 20ms、发完键不再死等 280ms（改成 10ms 一步轮询剪贴板）、两轮间隔 1200ms → 400ms。一轮从约 1.75 秒压到约 0.65 秒。</li>
+                  <li>🛡 <b>静止时不再傻快</b>：站着不动超过 30 轮（约 12 秒）才慢慢拉长间隔，最多 2 倍（400 → 800ms）；一动立刻回满速。原来 8 轮就降频、最多拖到 3 倍。</li>
+                  <li>⌨️ <b>想跑满速就用单键</b>：默认的 Ctrl + C 是组合键，按得越勤，Ctrl 万一没被游戏认到、裸 C 落地就蹲一下的机会越多。在「📡 采集」里换成单键（推荐 F11）后，会问一句要不要把间隔压到 400ms —— 单键按失败只是这一拍没读到坐标，不会蹲下。</li>
+                  <li>🎯 <b>箭头提前量跟着收</b>：采样快了，位置平滑的固定提前量从 300ms 收到 150ms —— 跑步只超前 22cm、开车 90cm，比原来贴地得多。</li>
+                  <li>✅ 单测 940 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.1.9</span>
+                <span class="clt">风偏换算进小地图（没单独发版，内容并进 v2.2.3）</span>
+                <span class="cld">2026-12-17</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>💨 <b>风偏换算</b>：设置页「服务器 · 作战」组最后一个子页是「💨 风偏」—— 原来那一格是「🔔 提醒」，上一批挪去「📍 标点」组了。填测距、风速、风向、自己朝哪、现在归零多少，下面直接出结论：这一枪横风多少、往哪修、修几个 click，顺手算一个建议归零。风向填的是「风吹来的方向」，朝向只用来算横风分量，正对风、背对风不用修。</li>
+                  <li>🔫 <b>弹药库自动带参数</b>：65 种弹药的初速和弹道系数都内置了，先选口径再选弹，初速和 BC 自动填好，也能自己改。镜档默认 0.1 密位/click，个人校准 1.0 = 不修正。</li>
+                  <li>🖥 <b>地图角上常驻读数</b>：开了以后地图底栏多一行「💨 横风 2.4 → 修 +3 右」，朝向跟着地图转。热键 Ctrl+Alt+W，出厂默认关。</li>
+                  <li>📖 <b>跟射击复盘助手同一套算法</b>：滞后时间法，常数和边界完全一致；1500m 以外、横风不到 0.3m/s、要修超过 30 click 都直接提示别硬算。</li>
+                  <li>🧩 <b>装 MOD 顺带装配套</b>：清单里能写「配套」了，装一条时把配套的一起下、装完自动勾上启用（商城带黑金主菜单这种）；配套的那条打「XX 配套」角标，带安装警告的确认单里提前写明会多装什么。整合包、外链、带安装警告的不自动装。</li>
+                  <li>⏻ <b>更新卡只剩一颗重启键</b>：原来两颗（重启程序 / 重启生效）点下去都是重启，现在一颗，平时灰着、有装好的包自己变高亮。顺手修好「手里有等重启的包时点检查更新，被『已是最新』盖掉」。</li>
+                  <li>✅ 单测 934 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
+              <summary>
+                <span class="clv">v2.1.8</span>
+                <span class="clt">MOD 管理回到小地图（没单独发版，内容并进 v2.2.3）</span>
+                <span class="cld">2026-12-17</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🧩 <b>MOD 管理加回小地图</b>：设置页底栏那颗「🧩 MOD 管理」回来了，点进去整个程序切 MOD 模式，装 pak、启停、排加载顺序、配套联动、整合包、推荐库、UE4SS 全在里头。进去之前地图、准星、教程先藏起来，热键和采集器一起停；点「返回小地图」按进来时的样子还回来。</li>
+                  <li>📦 <b>安装包回到约 153MB</b>：UE4SS 安装包和 mod 页面重新打进包，装 UE4SS 不用联网。</li>
+                  <li>🔒 <b>两个程序不会打架</b>：内置版和独立版同时开，后开的那个会提示「另一个程序正在管理 MOD」。</li>
+                  <li>✅ 单测 892 项</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v2.1.7</span>
                 <span class="clt">整包不再重复下载</span>
