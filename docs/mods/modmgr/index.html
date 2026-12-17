@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.9。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.0。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.9。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.0。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.0.9。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.1.0。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -350,12 +350,12 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.0.9</span></h2>
+        <h2>当前版本 <span class="v">v1.1.0</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，小地图不再带 MOD 管理，装 mod 认准这个；以前装的不用重装。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4wLjkvU0NVTS1Nb2RNYW5hZ2VyLTEuMC45LXNldHVwLmV4ZQ==">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L3NjdW1oYW4vc2N1bS1taW5pbWFwL3JlbGVhc2VzL2Rvd25sb2FkL21vZG1nci12MS4xLjAvU0NVTS1Nb2RNYW5hZ2VyLTEuMS4wLXNldHVwLmV4ZQ==">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -365,7 +365,22 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
   <section id="log">
     <div class="wrap"><div class="clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.0.9</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <div class="clog-h"><span class="v">v1.1.0</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <p class="clog-t">更新快多了 · 先走加速镜像</p>
+      <p class="clsec">变更</p>
+      <ul class="clul">
+        <li><b>⚡ 下载先走加速镜像</b>　以前是先连官方源站、连不上才换镜像，国内直连只有几十 KB/s，一个 9 MB 的包能磨好几分钟。现在顺序反过来：先试加速镜像，源站留作最后兜底，正常几秒到十几秒下完。</li>
+        <li><b>⏱ 龟速自动换源</b>　有些镜像能连上但给不动数据。现在开下 15 秒还没到 256 KB 就自动掐掉换下一个源，不再让你盯着 0% 干等。</li>
+        <li><b>🛡 换源不降安全</b>　不管从哪个源下，落盘后照样校验 sha256，对不上直接删掉不装，不会因为换了镜像就放宽校验。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>📦 这次仍是增量包（约 9 MB）</b>　只动了下载逻辑，外壳一个字节没变，老用户走增量更新，不用重下 116 MB 整包。</li>
+        <li><b>🔄 装完会自己重启</b>　增量包是覆盖磁盘上的程序文件，正在跑的进程还是旧代码，所以装完程序会自动重启一次，重启后版本号才变成新号。这一步是正常的，不是没更新。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.0.9</span><span class="d">2026-12-17</span></div>
       <p class="clog-t">mod 更新更顺手 · 一键全部更新</p>
       <p class="clsec">变更</p>
       <ul class="clul">
