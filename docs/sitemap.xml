@@ -41,6 +41,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://scumhan.github.io/scum-minimap/mods/meyro-mall/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scumhan.github.io/scum-minimap/mods/infinite-weight/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
