@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCUM MOD 管理器 · 更新日志</title>
-<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.0。日志跟小地图工具的更新分开记。">
+<meta name="description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.1。日志跟小地图工具的更新分开记。">
 <meta name="theme-color" content="#0e0c0a">
 <link rel="icon" href="../../modmgr32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../modmgr256.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SCUM 小地图 · MOD 专区">
 <meta property="og:title" content="SCUM MOD 管理器 · 更新日志">
-<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.0。日志跟小地图工具的更新分开记。">
+<meta property="og:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.1。日志跟小地图工具的更新分开记。">
 <meta property="og:image" content="../../og.png">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SCUM MOD 管理器 · 更新日志">
-<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.0。日志跟小地图工具的更新分开记。">
+<meta name="twitter:description" content="SCUM MOD 管理器（只管装 mod 的独立小工具）每一版改了什么，当前 v1.2.1。日志跟小地图工具的更新分开记。">
 <meta name="twitter:image" content="../../og.png">
 <link rel="canonical" href="https://scumhan.github.io/scum-minimap/mods/modmgr/">
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/mods/modmgr/">
@@ -350,12 +350,12 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
     <div class="box">
       <div class="ico" aria-hidden="true">🎛️</div>
       <div class="txt">
-        <h2>当前版本 <span class="v">v1.2.0</span></h2>
+        <h2>当前版本 <span class="v">v1.2.1</span></h2>
         <p>装 pak、装 UE4SS、看推荐库、回滚备份，小地图不再带 MOD 管理，装 mod 认准这个；以前装的不用重装。</p>
         <p>约 116 MB · Windows 10 / 11 · 装完自动删安装包</p>
       </div>
       <div class="act">
-        <a class="btn btn-main btn-sm" data-dl="L2RsL1NDVU0tTW9kTWFuYWdlci0xLjIuMC1zZXR1cC5leGU=">下载安装包</a>
+        <a class="btn btn-main btn-sm" data-dl="L2RsL1NDVU0tTW9kTWFuYWdlci0xLjIuMS1zZXR1cC5leGU=">下载安装包</a>
         <a class="btn btn-ghost btn-sm" href="../">全部 MOD</a>
       </div>
     </div>
@@ -365,7 +365,23 @@ h1 { overflow-wrap: anywhere; word-break: break-word }
   <section id="log">
     <div class="wrap"><div class="clwrap">
     <article class="clog">
-      <div class="clog-h"><span class="v">v1.2.0</span><span class="new">最新</span><span class="d">2026-12-17</span></div>
+      <div class="clog-h"><span class="v">v1.2.1</span><span class="new">最新</span><span class="d">2026-12-18</span></div>
+      <p class="clog-t">存档能清了</p>
+      <p class="clsec">新增</p>
+      <ul class="clul">
+        <li><b>🧹 底栏「清理存档」</b>　SCUM 的存档目录会越攒越多：装过的 mod 每个世界对象留一份 .sav，卸载本地 pak 也删不掉。现在一个按钮进去，按来源分组列出来，勾哪些清哪些。</li>
+        <li><b>🗂 按来源分好组</b>　小地图设置、白虎货车、Midway 系列、meyro-mall、领地……每组多少个、占多大，一眼看清，不用对着文件名猜。</li>
+        <li><b>🛡 小地图自己的不删</b>　停车点、标点、设置也在同一个目录、也是 .sav，删了这些用户标记全没。这一组前端灰掉勾不上，后端也硬拒。</li>
+        <li><b>🔔 卸载时顺手问一句</b>　卸掉本地 mod，如果存档里还有它留下的东西，会问你要不要一起清。</li>
+      </ul>
+      <p class="clsec">说明</p>
+      <ul class="clul">
+        <li><b>💾 删之前先备份</b>　选中的文件先整份复制到 mods\backup\saves-clean-时间戳 再删；复制失败一个都不动，原文件留着。</li>
+        <li><b>📦 只动了存档这块</b>　安装、MOD 清单、UE4SS、皮肤、启动都跟上一版一样，只多了存档清理。</li>
+      </ul>
+    </article>
+    <article class="clog">
+      <div class="clog-h"><span class="v">v1.2.0</span><span class="d">2026-12-17</span></div>
       <p class="clog-t">MOD 页也能换皮肤了</p>
       <p class="clsec">新增</p>
       <ul class="clul">
