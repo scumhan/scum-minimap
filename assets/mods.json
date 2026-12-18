@@ -1,0 +1,488 @@
+{
+  "ver": 1,
+  "updatedAt": "2026-12-18T07:13:44Z",
+  "items": [
+    {
+      "id": "obsidian-gt",
+      "side": "client",
+      "name": "黑曜GT载具MOD",
+      "author": "韩老魔",
+      "desc": "把原版小红车 WolfsWagen 整车换成黑曜GT：车身、四门、引擎盖、保险杠、轮毂全部换新模型，配黑色车漆和碳纤维材质，车内视角、后视镜、导航屏也一起做了，背包里车辆本体和 30 多个配件的图标同步换新，包内还替换了 10 段车辆音效。纯外观，不改数值——车速、油耗、耐久、载重跟原版完全一样。只玩家端装就生效，服务器不用装；没装的队友看你还是原版小红车。",
+      "ver": "1.0.0",
+      "license": "own",
+      "size": 51293042,
+      "sha256": "bea5f69cefd5aaa0f0ff0bb8accff0560476639e7c5ab01b616bffba3b49df4d",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-obsidian-gt-v1.0.0/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "替换的是游戏里的 WolfsWagen（俗称小红车），不是新增车辆——世界里刷出来的小红车全部变成黑曜GT。跟小地图、枪灯、背包类 mod 不冲突，可以一起装；纯客户端，服务器和队友都不用装。",
+      "downloads": 7,
+      "tags": [
+        "载具",
+        "车",
+        "WolfsWagen",
+        "黑曜GT",
+        "玩家端"
+      ],
+      "files": [
+        {
+          "name": "SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
+          "bytes": 51293042,
+          "sha256": "bea5f69cefd5aaa0f0ff0bb8accff0560476639e7c5ab01b616bffba3b49df4d",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-obsidian-gt-v1.0.0/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak"
+        }
+      ],
+      "updatedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "akm-neonpulse",
+      "side": "client",
+      "name": "AKM 霓虹脉冲皮肤MOD",
+      "author": "韩老魔",
+      "desc": "把 AKM 换成霓虹脉冲涂装：亮粉枪身配青紫流光，材质带动态效果。v1.0.1 补上了物品图标贴图——背包和拾取界面里 AKM 和弹夹的图标也是霓虹脉冲款，之前是原版图标。枪身和弹夹是两套独立的包，只想要枪皮就只装枪身包，弹夹包单独装也能用，两个都装外观最完整。只玩家端安装。v1.0.2 把包体重新压缩了一遍，贴图内容没变、体积小了 6%，加载更轻。",
+      "ver": "1.0.2",
+      "license": "own",
+      "size": 3218792,
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-akm-neonpulse-v1.0.2/SCUM_AKM_NeonPulse_Body_v1.0.2.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "皮肤只改外观，不改任何数值，也不影响弹道和伤害。两个 pak 互不依赖，可以只装其中一个；和别的同时改 AKM 的皮肤 MOD 会冲突，装之前先把旧的 AKM 皮清掉。",
+      "downloads": 20,
+      "tags": [
+        "皮肤",
+        "枪皮",
+        "AKM",
+        "霓虹",
+        "玩家端"
+      ],
+      "filesOptional": true,
+      "filesNote": "这条 MOD 有两个文件：枪身包和弹夹包，互相独立、可单独装。只想要枪皮就只装枪身包，两个都装外观最完整。",
+      "files": [
+        {
+          "name": "SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
+          "bytes": 2600917,
+          "sha256": "34be4d1de391d9cbc0ef9d400288201badd6265c394a49651a8752d04cf23d09",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-akm-neonpulse-v1.0.2/SCUM_AKM_NeonPulse_Body_v1.0.2.pak"
+        },
+        {
+          "name": "SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
+          "bytes": 617875,
+          "sha256": "5492b214004decd4fa7c3177e398bf1f5394fde4a4b577adce39c6b04d9eccec",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-akm-neonpulse-v1.0.2/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak"
+        }
+      ],
+      "updatedAt": "2026-12-17T10:50:40Z"
+    },
+    {
+      "id": "ir-flashlight",
+      "side": "client",
+      "name": "红外线枪灯MOD",
+      "author": "韩老魔",
+      "desc": "把简易枪灯改成红外激光，红色激光点加光束，指哪打哪。只玩家端装就生效，服务器不用装；别人看你还是普通手电筒，只有自己能看到红外。v1.0.1 重新打包压缩，包体从 4.5 MB 降到 3.5 MB，装法和外观都没变，旧的包删掉换新的就行。",
+      "ver": "1.0.1",
+      "license": "own",
+      "size": 3685979,
+      "sha256": "8432db7131d980baa2b984b20703a60a60173bbeeee721343178c194b842835f",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_IRFlashlight_v1.0.1.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-irflashlight-v1.0.1/SCUM_IRFlashlight_v1.0.1.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "改的是游戏里的「简易枪灯」，装到枪上就是红外激光；跟小地图、背包类 mod 不冲突，可以一起装。",
+      "downloads": 16,
+      "tags": [
+        "枪灯",
+        "红外",
+        "激光",
+        "玩家端"
+      ],
+      "files": [
+        {
+          "name": "SCUM_IRFlashlight_v1.0.1.pak",
+          "bytes": 3685979,
+          "sha256": "8432db7131d980baa2b984b20703a60a60173bbeeee721343178c194b842835f",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_IRFlashlight_v1.0.1.pak",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-irflashlight-v1.0.1/SCUM_IRFlashlight_v1.0.1.pak"
+        }
+      ],
+      "updatedAt": "2026-12-17T10:50:57Z"
+    },
+    {
+      "id": "infinite-weight",
+      "side": "server",
+      "name": "无限负重MOD",
+      "author": "韩老魔",
+      "desc": "负重再多也不掉移速，取消负重惩罚。只服务器端装，玩家端不用装就生效；单机玩要自己装到 ~mods。",
+      "ver": "1.0.0",
+      "license": "own",
+      "size": 50390,
+      "sha256": "d72365d186156673515a41a838b2e7d817c6035196d2378e6a7d271fc4958d6b",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_InfiniteWeight_v1.0.0.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-infiniteweight-v1.0.0/SCUM_InfiniteWeight_v1.0.0.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "服务器端改负重惩罚，跟千格背包、背包嵌套都不冲突，可以一起装。",
+      "downloads": 14,
+      "tags": [
+        "负重",
+        "服务器端",
+        "轻量"
+      ],
+      "files": [
+        {
+          "name": "SCUM_InfiniteWeight_v1.0.0.pak",
+          "bytes": 50390,
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_InfiniteWeight_v1.0.0.pak",
+          "sha256": "d72365d186156673515a41a838b2e7d817c6035196d2378e6a7d271fc4958d6b"
+        }
+      ]
+    },
+    {
+      "id": "minimap-dlw",
+      "side": "client",
+      "name": "「ATLAS」小地图 MOD",
+      "author": "韩老魔",
+      "desc": "ATLAS 重制版游戏内小地图：小地图面板可调尺寸与位置，交互大地图支持自定义标记、导航、队友方位、时钟和事件通知。玩家端安装即可，mod 服和单机可用，官服不能用。",
+      "ver": "1.0.3",
+      "license": "own",
+      "size": 9678260,
+      "sha256": "f90a5390b0c74a9847d0e1ba69d89947c3ad50c96dc41a5a105eca629e7fd9a8",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ATLAS_Minimap_v1.0.3.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-minimap-v1.0.3/SCUM_ATLAS_Minimap_v1.0.3.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "",
+      "downloads": 160,
+      "tags": [
+        "小地图",
+        "游戏内",
+        "ATLAS"
+      ],
+      "files": [
+        {
+          "name": "SCUM_ATLAS_Minimap_v1.0.3.pak",
+          "bytes": 9678260,
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ATLAS_Minimap_v1.0.3.pak",
+          "sha256": "f90a5390b0c74a9847d0e1ba69d89947c3ad50c96dc41a5a105eca629e7fd9a8"
+        }
+      ],
+      "sourceLabel": ""
+    },
+    {
+      "id": "horse-mount",
+      "side": "both",
+      "name": "动物坐骑MOD",
+      "author": "玩家分享",
+      "desc": "13 种动物坐骑，马、驴、熊、狼、野猪、鹿、山羊、兔、母鸡、乌鸦、鲨鱼和军人僵尸都能骑。玩家端和服务端都要装，单机只装玩家端。生成指令点右边「指令」，逐条复制。",
+      "ver": "1.0.0",
+      "license": "permitted",
+      "size": 64963728,
+      "sha256": "d3834a2d0c59c006d99049766bd71b1891643de8b78ccc893755a1754c396342",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_HorseDirtbikePrototype_v1.0.0.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-horsemount-v1.0.0/scumhan_HorseDirtbikePrototype_v1.0.0.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "玩家分享，作者未署名。乌鸦和鲨鱼已确认能飞行。",
+      "downloads": 85,
+      "tags": [
+        "坐骑",
+        "动物",
+        "载具"
+      ],
+      "files": [
+        {
+          "name": "scumhan_HorseDirtbikePrototype_v1.0.0.pak",
+          "bytes": 64963728,
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_HorseDirtbikePrototype_v1.0.0.pak",
+          "sha256": "d3834a2d0c59c006d99049766bd71b1891643de8b78ccc893755a1754c396342"
+        }
+      ],
+      "commands": [
+        {
+          "name": "马",
+          "cmd": "#SpawnVehicle BPC_Horse_Dirtbike_Prototype",
+          "note": "生成马坐骑"
+        },
+        {
+          "name": "驴",
+          "cmd": "#SpawnVehicle BPC_Donkey_Dirtbike_Prototype",
+          "note": "生成驴坐骑"
+        },
+        {
+          "name": "熊",
+          "cmd": "#SpawnVehicle BPC_Bear_Dirtbike_Prototype",
+          "note": "生成熊坐骑"
+        },
+        {
+          "name": "狼",
+          "cmd": "#SpawnVehicle BPC_Wolf_Dirtbike_Prototype",
+          "note": "生成狼坐骑"
+        },
+        {
+          "name": "野猪",
+          "cmd": "#SpawnVehicle BPC_Boar_Dirtbike_Prototype",
+          "note": "生成野猪坐骑"
+        },
+        {
+          "name": "公鹿",
+          "cmd": "#SpawnVehicle BPC_Buck_Dirtbike_Prototype",
+          "note": "生成公鹿坐骑"
+        },
+        {
+          "name": "母鹿",
+          "cmd": "#SpawnVehicle BPC_Doe_Dirtbike_Prototype",
+          "note": "生成母鹿坐骑"
+        },
+        {
+          "name": "山羊",
+          "cmd": "#SpawnVehicle BPC_Goat_Dirtbike_Prototype",
+          "note": "生成山羊坐骑"
+        },
+        {
+          "name": "兔",
+          "cmd": "#SpawnVehicle BPC_Rabbit_Dirtbike_Prototype",
+          "note": "生成兔子坐骑"
+        },
+        {
+          "name": "母鸡",
+          "cmd": "#SpawnVehicle BPC_Hen_Dirtbike_Prototype",
+          "note": "生成母鸡坐骑"
+        },
+        {
+          "name": "乌鸦",
+          "cmd": "#SpawnVehicle BPC_Crow_Dirtbike_Prototype",
+          "note": "生成乌鸦坐骑，能飞行"
+        },
+        {
+          "name": "鲨鱼",
+          "cmd": "#SpawnVehicle BPC_Shark_Dirtbike_Prototype",
+          "note": "生成鲨鱼坐骑，能飞行"
+        },
+        {
+          "name": "军人僵尸",
+          "cmd": "#SpawnVehicle BPC_MilitaryZombie_Dirtbike_Prototype",
+          "note": "生成军人僵尸坐骑"
+        }
+      ]
+    },
+    {
+      "id": "superbackpacks",
+      "side": "both",
+      "name": "千格背包MOD",
+      "author": "韩老魔",
+      "desc": "背包容量扩到 1000kg（千格），装完就是大背包。玩家端和服务器端都要装，单机可用。",
+      "ver": "1.0.0",
+      "license": "own",
+      "size": 231400,
+      "sha256": "33896e958d6c0c319a963d5efc223304efa0d9899642d1bda49407d79c222137",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-superbackpacks-v1.0.0/scumhan_SuperBackpacks_1000kg_v1.0.0.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "",
+      "downloads": 42,
+      "tags": [
+        "背包",
+        "容量"
+      ],
+      "conflicts": [
+        "backpack-combo"
+      ],
+      "files": [
+        {
+          "name": "scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
+          "bytes": 231400,
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
+          "sha256": "33896e958d6c0c319a963d5efc223304efa0d9899642d1bda49407d79c222137"
+        }
+      ]
+    },
+    {
+      "id": "backpack-combo",
+      "side": "both",
+      "name": "背包嵌套+紧凑物品-MOD",
+      "author": "韩老魔",
+      "desc": "紧凑物品 + 背包嵌套，一套两个文件（主 MOD + 补丁），点一次安装就全装上。玩家端和服务器端都要装，只装玩家端就只能单机用；官服不能用。",
+      "originNote": "两个文件必须配套，少一个不生效。服务器端也要装一份。",
+      "ver": "1.0.0",
+      "license": "own",
+      "size": 5366661,
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak"
+      ],
+      "home": "https://github.com/scumhan/scum-minimap/releases/tag/mod-backpack-combo-v1.0.0",
+      "downloads": 49,
+      "tags": [
+        "背包",
+        "物品",
+        "嵌套"
+      ],
+      "files": [
+        {
+          "name": "SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
+          "bytes": 5166361,
+          "sha256": "975a62111f44221825470e196d52ec187a23d0f09116f269822125dc88f7bd04",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-backpack-combo-v1.0.0/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak"
+        },
+        {
+          "name": "SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak",
+          "bytes": 200300,
+          "sha256": "3804afd2161a20afa8861e3b9792eecfa5b251f13b907b0c9c82b7e97f2680f7",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-backpack-combo-v1.0.0/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak"
+        }
+      ],
+      "conflicts": [
+        "superbackpacks"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ]
+    },
+    {
+      "id": "meyro-mall",
+      "kind": "bundle",
+      "side": "client",
+      "name": "游戏内网页商城（Meyro Mall）",
+      "author": "Meyro",
+      "desc": "把服务器网页商城塞进游戏里的手机面板：掏出手机就能逛商城、下单。不是单个 pak —— 它要同时往 Content\\Paks 放一个注入包、往 Binaries\\Win64 放本地网页宿主，所以按「整合包」装：铺到游戏目录的多个位置，不加序号、不进 ~mods。装完重启游戏生效，游戏里按 ↑ 开关手机面板。站点一共三个、对应三个服，装的时候选一个，装完也能直接换。启动要双击 Steam 目录 steamapps\\common\\SCUM 里的「启动商城.exe」（比游戏本体高一层，管理器会自动铺对），它带 -nobattleye，只进不开 BattlEye 的对应商城服。配套的「5789 黑金主菜单MOD」跟它勾选联动：勾上商城会自动勾上黑金主菜单（没装会先提示下载），取消黑金主菜单则连带取消商城 —— 商城开着、皮肤关着，界面还是原版配色，等于白装。",
+      "ver": "2.0.0",
+      "license": "own",
+      "size": 1293641,
+      "site": "https://57893.scum8.com/mod.html",
+      "sites": [
+        {
+          "id": "57891",
+          "label": "57891 服",
+          "url": "https://57891.scum8.com/mod.html"
+        },
+        {
+          "id": "57892",
+          "label": "57892 服",
+          "url": "https://57892.scum8.com/mod.html"
+        },
+        {
+          "id": "57893",
+          "label": "57893 服",
+          "url": "https://57893.scum8.com/mod.html"
+        }
+      ],
+      "installWarn": "装之前先看清站点：这个整合包只适用你选的那个商城服，装完就只能进那个服。启动必须双击 Steam 目录 steamapps\\common\\SCUM 里的「启动商城.exe」—— 管理器会自动把它铺到那一层（游戏本体在它下面的 SCUM\\ 里，别放错层）。它带 -nobattleye，开了 BattlEye 的服进不去。游戏里按 ↑ 开关手机面板。",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_MeyroMall_2.0.0.zip",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-meyro-mall-v2.0.0/SCUM_MeyroMall_2.0.0.zip"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "https://www.scum8.com/",
+      "originNote": "只玩家端安装，服务器那边不用动。注入包挂的是 The_Island 主地图，和别的改主地图的 mod 会打架。卸载走管理器就行，铺出去的文件按账本收干净，覆盖过的原文件也会还原。",
+      "downloads": 7,
+      "tags": [
+        "商城",
+        "网页",
+        "手机",
+        "玩家端",
+        "整合包"
+      ],
+      "files": [
+        {
+          "name": "SCUM_MeyroMall_2.0.0.zip",
+          "bytes": 1293641,
+          "sha256": "90e3a413366eea84fcbe749b2182078cb15ebc46213c55bf7bb861a09beeb290",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_MeyroMall_2.0.0.zip",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-meyro-mall-v2.0.0/SCUM_MeyroMall_2.0.0.zip"
+        }
+      ],
+      "updatedAt": "2026-12-17T11:55:00Z",
+      "pairs": [
+        "blackgold-menu"
+      ],
+      "sha256": "90e3a413366eea84fcbe749b2182078cb15ebc46213c55bf7bb861a09beeb290"
+    },
+    {
+      "id": "blackgold-menu",
+      "side": "client",
+      "name": "5789 黑金主菜单MOD",
+      "author": "5789",
+      "desc": "主菜单换黑金配色：主菜单的连接界面、服务器列表、电台面板一整套皮肤跟着换，顺带几条电台音频。跟「游戏内网页商城（Meyro Mall）」配套用 —— 两个一起装视觉最统一；也能单独装，只改界面不改玩法，单机和 mod 服都能进。只玩家端安装，服务器那边不用动。",
+      "ver": "1.0.0",
+      "license": "permitted",
+      "size": 7813506,
+      "sha256": "2796369e7b5c7645e15a335af3d76fac364a96c35aa7d4b185e888d261179e9f",
+      "urls": [
+        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BlackGoldMenu_v1.0.0.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-blackgold-menu-v1.0.0/SCUM_5789_BlackGoldMenu_v1.0.0.pak"
+      ],
+      "mirrors": [
+        "https://gh-proxy.com/",
+        "https://ghproxy.net/"
+      ],
+      "home": "",
+      "originNote": "这套是 5789 服配套给的界面包，跟商城整合包同一个来源。只换 UI 皮肤和主菜单界面，不碰数值、不改地图，跟小地图 / 背包 / 枪灯这些都不冲突。卸载走管理器，按账本删干净。",
+      "downloads": 7,
+      "tags": [
+        "主菜单",
+        "黑金",
+        "界面",
+        "电台",
+        "玩家端",
+        "商城配套"
+      ],
+      "files": [
+        {
+          "name": "SCUM_5789_BlackGoldMenu_v1.0.0.pak",
+          "bytes": 7813506,
+          "sha256": "2796369e7b5c7645e15a335af3d76fac364a96c35aa7d4b185e888d261179e9f",
+          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BlackGoldMenu_v1.0.0.pak",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-blackgold-menu-v1.0.0/SCUM_5789_BlackGoldMenu_v1.0.0.pak"
+        }
+      ],
+      "updatedAt": "2026-12-17T10:40:00Z"
+    }
+  ]
+}
