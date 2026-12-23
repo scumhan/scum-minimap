@@ -26,7 +26,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.2.3","fileSize":"153MB","inLanguage":"zh-CN","datePublished":"2026-12-17","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.2.4","fileSize":"154MB","inLanguage":"zh-CN","datePublished":"2026-12-24","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -871,11 +871,26 @@ html{overflow-x:hidden}
       <span class="sec-ghost" aria-hidden="true">05</span>
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.2.3</span>，一共二百二十三批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.2.4</span>，一共二百二十四批，一批不少。点标题展开，看每一批改了什么。</p>
     </div>
 
     <div class="rv">
 <details class="cl-item now" open>
+              <summary>
+                <span class="clv">v2.2.4</span>
+                <span class="clt">内置 MOD 页：服务端和玩家端分开装</span>
+                <span class="cld">2026-12-24</span>
+        </summary>
+              <div class="cl-body">
+                <ul>
+                  <li>🧩 <b>同一个 mod 可以单独配服务端文件</b>：有的 mod 服务端和玩家端装的不是同一个包（商城、玩法类常见）。「我的 mod」每行多了「服务端同包」角标，点开能选文件或文件夹单独配一套；配好后角标变紫并显示文件数。玩家端照旧铺自己那套，服务端文件不进 <code>~mods</code>。</li>
+                  <li>📤 <b>导出服务器清单只拿服务端那份</b>：配了两套的，导出 <code>server-mods</code> 时用服务端文件，README 里标「两端不同版本」，不会把服务端包混发给玩家。</li>
+                  <li>🛡 <b>没配的一点不变</b>：绝大多数 mod 两端同一套，不配就还是老行为，导出照旧用玩家端那份，老清单不用动。</li>
+                  <li>✅ mods 测试 73 项、全套 1022 项全过，lint / check_all 通过</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v2.2.3</span>
                 <span class="clt">启动游戏 · 换肤面板 · 热键补表 · 风偏转正 · 活跃开关（223–226 四批同发）</span>
