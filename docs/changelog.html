@@ -26,7 +26,7 @@
 <meta property="og:url" content="https://scumhan.github.io/scum-minimap/changelog.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.2.5","fileSize":"154MB","inLanguage":"zh-CN","datePublished":"2026-12-28","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SCUM 小地图","alternateName":"SCUM Minimap","applicationCategory":"GameApplication","applicationSubCategory":"Game Utility","operatingSystem":"Windows 10, Windows 11","softwareVersion":"2.3.0","fileSize":"154MB","inLanguage":"zh-CN","datePublished":"2026-12-29","description":"SCUM 小地图：自动读游戏坐标，在屏幕一角画实时雷达，支持队友位置共享、标点追踪、28 个热键。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","availability":"https://schema.org/InStock"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -871,11 +871,28 @@ html{overflow-x:hidden}
       <span class="sec-ghost" aria-hidden="true">05</span>
       <span class="sec-no">05 / CHANGELOG</span>
       <h2>更新日志</h2>
-      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.2.5</span>，一共二百二十五批，一批不少。点标题展开，看每一批改了什么。</p>
+      <p class="sec-sub">从 v0.0.1 到 <span data-ver>v2.3.0</span>，一共二百三十批。点开实发版本，可查看该版本收录的批次。</p>
     </div>
 
     <div class="rv">
 <details class="cl-item now" open>
+              <summary>
+                <span class="clv">v2.3.0</span>
+                <span class="clt">后台算路、坐标采集、手机地图与管理器独立更新</span>
+                <span class="cld">2026-12-29</span>
+              </summary>
+              <div class="cl-body">
+                <ul>
+                  <li data-batch="230"><b>第 230 批 · 对应 v2.3.0</b>　后台算路、坐标采集、手机地图与管理器独立更新</li>
+                  <li><b>🧭 公路导航</b>　后台计算路线。改目标或取消导航后，过期结果不会覆盖当前路线。</li>
+                  <li><b>📍 坐标采集</b>　按设置的采集间隔判断状态。关闭采集、手动采集和没有样本时不再误报低频。</li>
+                  <li><b>📱 手机地图</b>　可按名称和分类查找标点，横屏时并排查看列表和地图。</li>
+                  <li><b>🧩 内置 MOD 管理</b>　可搜索、筛选和批量启停。筛选隐藏的项目不会被一起改动，重复导出时会保留原文件夹。</li>
+                  <li><b>🔄 管理器独立更新</b>　自动更新开启时，内置管理器会检查并下载兼容模块。下载完成后，完全退出小地图再启动即可生效。</li>
+                </ul>
+              </div>
+            </details>
+            <details class="cl-item">
               <summary>
                 <span class="clv">v2.2.5</span>
                 <span class="clt">下载更新和高清地图时优先直连青岛</span>
@@ -883,6 +900,7 @@ html{overflow-x:hidden}
               </summary>
               <div class="cl-body">
                 <ul>
+                  <li data-batch="229"><b>第 229 批 · 对应 v2.2.9</b>　下载更新和高清地图时优先直连青岛</li>
                   <li><b>⬇️ 优先直连青岛</b>　以前下载更新和高清地图时，有时要先等镜像超时。升级后，安装包、补丁和高清地图都会先从青岛站点下载。</li>
                   <li><b>🛡️ 自动切换备用线路</b>　主线路连接失败时，小地图会尝试 GitHub 镜像和直连地址。下载完成后照常校验文件。</li>
                   <li>📌 本次从旧版升级仍由旧版下载器完成。装好 v2.2.5 后，新的下载顺序就会生效。</li>
@@ -897,6 +915,7 @@ html{overflow-x:hidden}
         </summary>
               <div class="cl-body">
                 <ul>
+                  <li data-batch="228"><b>第 228 批 · 对应 v2.2.8</b>　内置 MOD 页支持玩家端和服务端分开装</li>
                   <li>🧩 <b>同一个 mod 可以单独配服务端文件</b>：有的 mod 服务端和玩家端装的不是同一个包（商城、玩法类常见）。「我的 mod」每行多了「服务端同包」角标，点开能选文件或文件夹单独配一套；配好后角标变紫并显示文件数。玩家端照旧铺自己那套，服务端文件不进 <code>~mods</code>。</li>
                   <li>📤 <b>导出服务器清单只拿服务端那份</b>：配了两套的，导出 <code>server-mods</code> 时用服务端文件，README 里标「两端不同版本」，不会把服务端包混发给玩家。</li>
                   <li>🛡 <b>没配的一点不变</b>：绝大多数 mod 两端同一套，不配就还是老行为，导出照旧用玩家端那份，老清单不用动。</li>
@@ -907,16 +926,22 @@ html{overflow-x:hidden}
             <details class="cl-item">
               <summary>
                 <span class="clv">v2.2.3</span>
-                <span class="clt">启动游戏 · 换肤面板 · 热键补表 · 风偏转正 · 活跃开关（223–226 四批同发）</span>
+                <span class="clt">启动游戏 · 换肤面板 · 热键默认设置 · 风偏与活跃人数</span>
                 <span class="cld">2026-12-17</span>
         </summary>
               <div class="cl-body">
                 <ul>
-                  <li>🚀 <b>底栏多了「启动游戏」</b>：在「🧩 MOD 管理」左边，点一下直接进游戏。装没装 mod 它自己认 —— 有启用的 pak mod 或 UE4SS 开着，就带 <code>-nobattleye -fileopenlog</code> 直接跑；商城整合包交给它自带的启动器；一个都没开就走 Steam 正常启动，不硬塞参数。五种结果各一句 toast，连点也不会开两个进程。</li>
-                  <li>🎨 <b>十二套换肤收进「🎨」面板</b>：顶栏不再横铺十二个色点，点开是 6×2 色块面板，点外面或按 Esc 收起，点色块当场换色、面板不关。腾出来的位置放「在线 N」「活跃 N」。</li>
-                  <li>⌨️ <b>该关的热键真的关了</b>：启动时注册的热键从 11 个降到 9 个，<b>Ctrl+Shift+I</b>、<b>Ctrl+Alt+W</b> 不再占键；自己改过键位的保持注册。老配置的热键默认表按出厂表补齐，以后新增默认关的热键会自动补。</li>
+                  <li data-batch="227"><b>第 227 批 · 对应 v2.2.7</b>　清理过期签到记录</li>
+                  <li>清理过期签到记录时，旧记录有时只清空了内容，仍留在列表中。现在会删除对应的过期记录。</li>
+                  <li data-batch="226"><b>第 226 批 · 对应 v2.2.6</b>　风偏标签与活跃人数开关</li>
                   <li>🏷 <b>风偏读数转正</b>：「💨 风偏」不再挂「· 测试」，11 个语言包同步删掉那条带 Beta 的词条；换算、地图角读数、弹道参数一行没动。</li>
                   <li>👥 <b>今日活跃自己一个开关</b>：「活跃 N 人」以前跟「显示在线人数」共用一个开关，想关在线数的人连活跃也一起没了。现在「在线人数」「今日活跃」各有一个开关，极简模式的勾选也拆成两条；老配置没有这个字段，按开处理。</li>
+                  <li data-batch="225"><b>第 225 批 · 对应 v2.2.5</b>　补齐热键默认设置</li>
+                  <li>⌨️ <b>该关的热键真的关了</b>：启动时注册的热键从 11 个降到 9 个，<b>Ctrl+Shift+I</b>、<b>Ctrl+Alt+W</b> 不再占键；自己改过键位的保持注册。老配置的热键默认表按出厂表补齐，以后新增默认关的热键会自动补。</li>
+                  <li data-batch="224"><b>第 224 批 · 对应 v2.2.4</b>　换肤面板与顶栏人数</li>
+                  <li>🎨 <b>十二套换肤收进「🎨」面板</b>：顶栏不再横铺十二个色点，点开是 6×2 色块面板，点外面或按 Esc 收起，点色块当场换色、面板不关。腾出来的位置放「在线 N」「活跃 N」。</li>
+                  <li data-batch="223"><b>第 223 批 · 对应 v2.2.3</b>　设置页直接启动游戏</li>
+                  <li>🚀 <b>底栏多了「启动游戏」</b>：在「🧩 MOD 管理」左边，点一下直接进游戏。装没装 mod 它自己认 —— 有启用的 pak mod 或 UE4SS 开着，就带 <code>-nobattleye -fileopenlog</code> 直接跑；商城整合包交给它自带的启动器；一个都没开就走 Steam 正常启动，不硬塞参数。五种结果各一句 toast，连点也不会开两个进程。</li>
                   <li>✅ 993 项测试全过，lint / check_all 通过</li>
                 </ul>
               </div>
