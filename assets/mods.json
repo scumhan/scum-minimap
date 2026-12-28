@@ -1,6 +1,6 @@
 {
   "ver": 1,
-  "updatedAt": "2026-12-18T07:13:44Z",
+  "updatedAt": "2026-12-28T01:22:45Z",
   "items": [
     {
       "id": "obsidian-gt",
@@ -13,7 +13,7 @@
       "size": 51293042,
       "sha256": "bea5f69cefd5aaa0f0ff0bb8accff0560476639e7c5ab01b616bffba3b49df4d",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-obsidian-gt-v1.0.0/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak"
       ],
       "mirrors": [
@@ -22,7 +22,7 @@
       ],
       "home": "",
       "originNote": "替换的是游戏里的 WolfsWagen（俗称小红车），不是新增车辆——世界里刷出来的小红车全部变成黑曜GT。跟小地图、枪灯、背包类 mod 不冲突，可以一起装；纯客户端，服务器和队友都不用装。",
-      "downloads": 7,
+      "downloads": 8,
       "tags": [
         "载具",
         "车",
@@ -35,7 +35,7 @@
           "name": "SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
           "bytes": 51293042,
           "sha256": "bea5f69cefd5aaa0f0ff0bb8accff0560476639e7c5ab01b616bffba3b49df4d",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-obsidian-gt-v1.0.0/SCUM_ObsidianGT_WolfsWagen_v1.0.0.pak"
         }
       ],
@@ -51,8 +51,8 @@
       "license": "own",
       "size": 3218792,
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-akm-neonpulse-v1.0.2/SCUM_AKM_NeonPulse_Body_v1.0.2.pak"
       ],
       "mirrors": [
@@ -76,14 +76,14 @@
           "name": "SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
           "bytes": 2600917,
           "sha256": "34be4d1de391d9cbc0ef9d400288201badd6265c394a49651a8752d04cf23d09",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_AKM_NeonPulse_Body_v1.0.2.pak",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-akm-neonpulse-v1.0.2/SCUM_AKM_NeonPulse_Body_v1.0.2.pak"
         },
         {
           "name": "SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
           "bytes": 617875,
           "sha256": "5492b214004decd4fa7c3177e398bf1f5394fde4a4b577adce39c6b04d9eccec",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-akm-neonpulse-v1.0.2/SCUM_AKM_NeonPulse_Mag_v1.0.2.pak"
         }
       ],
@@ -100,7 +100,7 @@
       "size": 3685979,
       "sha256": "8432db7131d980baa2b984b20703a60a60173bbeeee721343178c194b842835f",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_IRFlashlight_v1.0.1.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_IRFlashlight_v1.0.1.pak",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-irflashlight-v1.0.1/SCUM_IRFlashlight_v1.0.1.pak"
       ],
       "mirrors": [
@@ -109,7 +109,7 @@
       ],
       "home": "",
       "originNote": "改的是游戏里的「简易枪灯」，装到枪上就是红外激光；跟小地图、背包类 mod 不冲突，可以一起装。",
-      "downloads": 16,
+      "downloads": 21,
       "tags": [
         "枪灯",
         "红外",
@@ -121,7 +121,7 @@
           "name": "SCUM_IRFlashlight_v1.0.1.pak",
           "bytes": 3685979,
           "sha256": "8432db7131d980baa2b984b20703a60a60173bbeeee721343178c194b842835f",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_IRFlashlight_v1.0.1.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_IRFlashlight_v1.0.1.pak",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-irflashlight-v1.0.1/SCUM_IRFlashlight_v1.0.1.pak"
         }
       ],
@@ -138,7 +138,7 @@
       "size": 50390,
       "sha256": "d72365d186156673515a41a838b2e7d817c6035196d2378e6a7d271fc4958d6b",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_InfiniteWeight_v1.0.0.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_InfiniteWeight_v1.0.0.pak",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-infiniteweight-v1.0.0/SCUM_InfiniteWeight_v1.0.0.pak"
       ],
       "mirrors": [
@@ -147,7 +147,7 @@
       ],
       "home": "",
       "originNote": "服务器端改负重惩罚，跟千格背包、背包嵌套都不冲突，可以一起装。",
-      "downloads": 14,
+      "downloads": 17,
       "tags": [
         "负重",
         "服务器端",
@@ -157,7 +157,7 @@
         {
           "name": "SCUM_InfiniteWeight_v1.0.0.pak",
           "bytes": 50390,
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_InfiniteWeight_v1.0.0.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_InfiniteWeight_v1.0.0.pak",
           "sha256": "d72365d186156673515a41a838b2e7d817c6035196d2378e6a7d271fc4958d6b"
         }
       ]
@@ -167,14 +167,14 @@
       "side": "client",
       "name": "「ATLAS」小地图 MOD",
       "author": "韩老魔",
-      "desc": "ATLAS 重制版游戏内小地图：小地图面板可调尺寸与位置，交互大地图支持自定义标记、导航、队友方位、时钟和事件通知。玩家端安装即可，mod 服和单机可用，官服不能用。",
-      "ver": "1.0.3",
+      "desc": "ATLAS 游戏内小地图：队友全图同步（0.5 秒刷新、朝向箭头、距离），七种战术报点（集合 / 目标 / 危险 / 物资 / 车辆 / 基地 / 求救，每人三个、60 秒过期），四座地堡开放与重置倒计时、撤离提醒，驾驶自动缩放与偏航重算，最近三次停车记录与车位分享；支持不同分辨率与系统缩放的显示器自适应。面板可调尺寸与位置，交互大地图支持自定义标记与导航。玩家端安装即可，mod 服和单机可用，官服不能用。",
+      "ver": "1.0.5",
       "license": "own",
-      "size": 9678260,
-      "sha256": "f90a5390b0c74a9847d0e1ba69d89947c3ad50c96dc41a5a105eca629e7fd9a8",
+      "size": 9973028,
+      "sha256": "cf51b18ea5526a110a82403d3306a05db44ebd6879b8c4864f05634b3ada26bf",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ATLAS_Minimap_v1.0.3.pak",
-        "https://github.com/scumhan/scum-minimap/releases/download/mod-minimap-v1.0.3/SCUM_ATLAS_Minimap_v1.0.3.pak"
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_ATLAS_Minimap_v1.0.5.pak",
+        "https://github.com/scumhan/scum-minimap/releases/download/mod-minimap-v1.0.5/SCUM_ATLAS_Minimap_v1.0.5.pak"
       ],
       "mirrors": [
         "https://gh-proxy.com/",
@@ -182,21 +182,26 @@
       ],
       "home": "",
       "originNote": "",
-      "downloads": 160,
+      "downloads": 179,
       "tags": [
         "小地图",
         "游戏内",
-        "ATLAS"
+        "ATLAS",
+        "队友",
+        "战术报点",
+        "导航"
       ],
       "files": [
         {
-          "name": "SCUM_ATLAS_Minimap_v1.0.3.pak",
-          "bytes": 9678260,
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_ATLAS_Minimap_v1.0.3.pak",
-          "sha256": "f90a5390b0c74a9847d0e1ba69d89947c3ad50c96dc41a5a105eca629e7fd9a8"
+          "name": "SCUM_ATLAS_Minimap_v1.0.5.pak",
+          "bytes": 9973028,
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_ATLAS_Minimap_v1.0.5.pak",
+          "sha256": "cf51b18ea5526a110a82403d3306a05db44ebd6879b8c4864f05634b3ada26bf",
+          "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-minimap-v1.0.5/SCUM_ATLAS_Minimap_v1.0.5.pak"
         }
       ],
-      "sourceLabel": ""
+      "sourceLabel": "",
+      "updatedAt": "2026-12-21T15:00:00Z"
     },
     {
       "id": "horse-mount",
@@ -209,7 +214,7 @@
       "size": 64963728,
       "sha256": "d3834a2d0c59c006d99049766bd71b1891643de8b78ccc893755a1754c396342",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_HorseDirtbikePrototype_v1.0.0.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/scumhan_HorseDirtbikePrototype_v1.0.0.pak",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-horsemount-v1.0.0/scumhan_HorseDirtbikePrototype_v1.0.0.pak"
       ],
       "mirrors": [
@@ -218,7 +223,7 @@
       ],
       "home": "",
       "originNote": "玩家分享，作者未署名。乌鸦和鲨鱼已确认能飞行。",
-      "downloads": 85,
+      "downloads": 91,
       "tags": [
         "坐骑",
         "动物",
@@ -228,7 +233,7 @@
         {
           "name": "scumhan_HorseDirtbikePrototype_v1.0.0.pak",
           "bytes": 64963728,
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_HorseDirtbikePrototype_v1.0.0.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/scumhan_HorseDirtbikePrototype_v1.0.0.pak",
           "sha256": "d3834a2d0c59c006d99049766bd71b1891643de8b78ccc893755a1754c396342"
         }
       ],
@@ -311,7 +316,7 @@
       "size": 231400,
       "sha256": "33896e958d6c0c319a963d5efc223304efa0d9899642d1bda49407d79c222137",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-superbackpacks-v1.0.0/scumhan_SuperBackpacks_1000kg_v1.0.0.pak"
       ],
       "mirrors": [
@@ -320,7 +325,7 @@
       ],
       "home": "",
       "originNote": "",
-      "downloads": 42,
+      "downloads": 43,
       "tags": [
         "背包",
         "容量"
@@ -332,7 +337,7 @@
         {
           "name": "scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
           "bytes": 231400,
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/scumhan_SuperBackpacks_1000kg_v1.0.0.pak",
           "sha256": "33896e958d6c0c319a963d5efc223304efa0d9899642d1bda49407d79c222137"
         }
       ]
@@ -348,8 +353,8 @@
       "license": "own",
       "size": 5366661,
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak"
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak"
       ],
       "home": "https://github.com/scumhan/scum-minimap/releases/tag/mod-backpack-combo-v1.0.0",
       "downloads": 49,
@@ -363,14 +368,14 @@
           "name": "SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
           "bytes": 5166361,
           "sha256": "975a62111f44221825470e196d52ec187a23d0f09116f269822125dc88f7bd04",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-backpack-combo-v1.0.0/SCUM_5789_CompactItems_Light_P_1796284219167_ce9a.pak"
         },
         {
           "name": "SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak",
           "bytes": 200300,
           "sha256": "3804afd2161a20afa8861e3b9792eecfa5b251f13b907b0c9c82b7e97f2680f7",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-backpack-combo-v1.0.0/SCUM_5789_BackpackNesting_P_1796284219167_9er6.pak"
         }
       ],
@@ -412,7 +417,7 @@
       ],
       "installWarn": "装之前先看清站点：这个整合包只适用你选的那个商城服，装完就只能进那个服。启动必须双击 Steam 目录 steamapps\\common\\SCUM 里的「启动商城.exe」—— 管理器会自动把它铺到那一层（游戏本体在它下面的 SCUM\\ 里，别放错层）。它带 -nobattleye，开了 BattlEye 的服进不去。游戏里按 ↑ 开关手机面板。",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_MeyroMall_2.0.0.zip",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_MeyroMall_2.0.0.zip",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-meyro-mall-v2.0.0/SCUM_MeyroMall_2.0.0.zip"
       ],
       "mirrors": [
@@ -434,7 +439,7 @@
           "name": "SCUM_MeyroMall_2.0.0.zip",
           "bytes": 1293641,
           "sha256": "90e3a413366eea84fcbe749b2182078cb15ebc46213c55bf7bb861a09beeb290",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_MeyroMall_2.0.0.zip",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_MeyroMall_2.0.0.zip",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-meyro-mall-v2.0.0/SCUM_MeyroMall_2.0.0.zip"
         }
       ],
@@ -455,7 +460,7 @@
       "size": 7813506,
       "sha256": "2796369e7b5c7645e15a335af3d76fac364a96c35aa7d4b185e888d261179e9f",
       "urls": [
-        "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BlackGoldMenu_v1.0.0.pak",
+        "https://hanlaomo.cn/downloads/scum/mods/SCUM_5789_BlackGoldMenu_v1.0.0.pak",
         "https://github.com/scumhan/scum-minimap/releases/download/mod-blackgold-menu-v1.0.0/SCUM_5789_BlackGoldMenu_v1.0.0.pak"
       ],
       "mirrors": [
@@ -478,7 +483,7 @@
           "name": "SCUM_5789_BlackGoldMenu_v1.0.0.pak",
           "bytes": 7813506,
           "sha256": "2796369e7b5c7645e15a335af3d76fac364a96c35aa7d4b185e888d261179e9f",
-          "url": "https://hanlaomo-dl.oss-cn-hangzhou.aliyuncs.com/dl/mods/SCUM_5789_BlackGoldMenu_v1.0.0.pak",
+          "url": "https://hanlaomo.cn/downloads/scum/mods/SCUM_5789_BlackGoldMenu_v1.0.0.pak",
           "mirror": "https://github.com/scumhan/scum-minimap/releases/download/mod-blackgold-menu-v1.0.0/SCUM_5789_BlackGoldMenu_v1.0.0.pak"
         }
       ],
