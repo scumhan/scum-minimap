@@ -886,7 +886,7 @@ html{overflow-x:hidden}
       </p>
       <div class="cta">
         <button class="btn btn-main" id="dlSetup" type="button"><span>⚡ 下载安装包（推荐）<span class="btn-sub">国内直连 · <span data-ver>v2.2.4</span> · <span data-size>154 MB</span> · Win10/11</span></span></button>
-        <button class="btn btn-ghost" id="dlMirror" type="button"><span>🚀 镜像线路<span class="btn-sub">OSS 下不动时换这条 · 同一个包</span></span></button>
+        <button class="btn btn-ghost" id="dlMirror" type="button"><span>🚀 镜像线路<span class="btn-sub">主线路下载慢时换这条 · 同一个包</span></span></button>
       </div>
       <p class="site-url">本站地址 <code>scumhan.github.io/scum-minimap</code> · 收藏这一页，更新都在这</p>
       <p class="meta">
@@ -1744,8 +1744,8 @@ html{overflow-x:hidden}
   var REPO   = D('L3NjdW1oYW4vc2N1bS1taW5pbWFw');
   var TAG_T  = D('cmVsZWFzZXMvZG93bmxvYWQvdiVWJS8=');
   var EXE_T  = D('U0NVTS1taW5pbWFwLSVWJS1zZXR1cC5leGU=');
-  /* 第两百一十三批：国内下载优先走 OSS。源站直连在国内时好时坏，
-     镜像也只能算兜底；OSS 实测能跑到 9 MB/s，152 MB 一分钟内下完。
+  /* 主线路从青岛站点下载，
+     保留原有镜像和备用源。
      域名同样不明文，跟上面几条一个写法。 */
   var OSS    = D('aHR0cHM6Ly9oYW5sYW9tby5jbi9kb3dubG9hZHMvc2N1bS8=');
 
