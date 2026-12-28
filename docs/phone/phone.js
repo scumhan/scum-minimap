@@ -97,14 +97,15 @@
     if (!window.PI || PI.lang === code) return;
     PI.setLang(code);
     PI.apply(document.body);
-    document.title = T(document.title);
+    document.title = T('SCUM 小地图 · 手机');
     if (statRaw) setStat(statRaw.txt, statRaw.cls);
     var rt = $('roTip');
     if (rt && !rt.classList.contains('hide')) {
       rt.innerHTML = T('这台手机现在是<b>只读</b>，只能看，改不了。');
     }
     capTip();
-    renderList();
+    listOptions();
+    if (listOpen) renderList();
     buildPick();
     dirty = true;
   }
@@ -130,6 +131,13 @@
 
   /* ---------- 配对 ---------- */
   function showPair(msg) {
+    if (listOpen) closeList(false);
+    $('sheet').classList.add('hide');
+    state = null;
+    phMk = null;
+    if (listSearch) listSearch.value = '';
+    if (listType) listType.value = '';
+    capTip();
     $('pair').classList.remove('hide');
     $('main').classList.add('hide');
     $('err').textContent = msg ? T(msg) : '';
@@ -275,6 +283,7 @@
   // 一帧到了：局域网 SSE 和跨网中转都走这里，画法只有一份
   function applyFrame(s) {
     if (!s) return;
+    var initial = !state;
     state = s;
     // 第一百一十批：标点改成单独一条事件了，帧里没有。整份替换会把它冲掉，
     // 所以每次新帧都把最近一份标点贴回去
@@ -285,8 +294,19 @@
     applyLand(state.land);
     lastFrame = Date.now();
     if (state.lang) applyLang(state.lang);
-    if (follow && state.me) { vx = state.me.gx; vy = state.me.gy; }
-    else if (!state.__init) { state.__init = 1; if (state.me) { vx = state.me.gx; vy = state.me.gy; } }
+    // 每一帧都是新对象，不能在帧上记初始化状态，否则点击标点后又被拉回自己。
+    if ((follow || initial) && state.me) { vx = state.me.gx; vy = state.me.gy; }
+    // 标点没变但人在移动时也刷新远近，每秒最多重排一次。
+    if (listOpen && !document.hidden && !listTimer &&
+        (listX !== (state.me && state.me.gx) || listY !== (state.me && state.me.gy) ||
+        listScale !== ML.mapScale(state))) {
+      var wait = listAt + 1000 - lastFrame;
+      if (wait <= 0) renderList();
+      else listTimer = setTimeout(function () {
+        listTimer = 0;
+        if (listOpen && !document.hidden) renderList();
+      }, wait);
+    }
     var sp = $('spd');
     if (state.me && state.me.spd != null && shOn('spd', true)) {
       sp.classList.remove('hide');
@@ -314,7 +334,7 @@
     if (state) { state.mk = phMk.mk; state.mkt = phMk.mkt; }
     capTip();
     // 第一百一十五批：列表开着的时候标点变了，当场重排，不用关了再开
-    if ($('plist') && !$('plist').classList.contains('hide')) renderList();
+    if (listOpen) renderList();
     dirty = true;
   }
 
@@ -379,6 +399,7 @@
     H = cv.clientHeight || window.innerHeight;
     cv.width = Math.round(W * DPR);
     cv.height = Math.round(H * DPR);
+    if (listOpen) layoutList();
     dirty = true;
   }
 
@@ -621,56 +642,170 @@
     dirty = true;
   }
 
-  function renderList() {
-    var box = $('plistBody');
-    // mklist.js 没拿到（老缓存、加载失败）就当没这个功能，别把整个页面拖崩
-    if (!box || typeof ML === 'undefined') return;
-    box.innerHTML = '';
-    var gs = ML.group((phMk && phMk.mk) || [], state && state.me);
-    if (!gs.length) {
-      var e = document.createElement('p');
-      e.className = 'pempty';
-      e.textContent = T('现在没有标点。电脑上加的、手机上打的都会出现在这里。');
-      box.appendChild(e);
-      return;
-    }
-    for (var g = 0; g < gs.length; g++) {
-      var h = document.createElement('div');
-      h.className = 'pgh';
-      h.textContent = gs[g].label + ' · ' + gs[g].items.length;
-      box.appendChild(h);
-      for (var i = 0; i < gs[g].items.length; i++) {
-        (function (it, idx) {
-          var b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'prow';
-          var nm = document.createElement('span');
-          nm.className = 'pn';
-          nm.textContent = ML.titleOf(it, idx);
-          var ds = document.createElement('span');
-          ds.className = 'pd';
-          ds.textContent = it.ds || '';
-          b.appendChild(nm);
-          b.appendChild(ds);
-          b.onclick = function () {
-            flyTo(it.gx, it.gy);
-            if ($('plist')) $('plist').classList.add('hide');
-            if ($('sheet')) $('sheet').classList.add('hide');
-          };
-          box.appendChild(b);
-        })(gs[g].items[i], i);
+  var listBox = $('plistBody'), listSearch = $('listSearch'), listType = $('listType');
+  var listOpen = false, listFromSheet = false, listGroups = [], listViews = [];
+  var listAt = 0, listX, listY, listScale, listRaf = 0, listTimer = 0;
+  var rowStep = 54, headStep = 34;
+
+  function listOptions() {
+    if (!listType || !window.ML) return;
+    ML.TYPES.forEach(function (pair, idx) {
+      var option = listType.options[idx + 1];
+      if (!option) {
+        option = document.createElement('option');
+        option.value = pair[0];
+        listType.appendChild(option);
       }
-    }
+      option.textContent = ML.labelOf(pair[0]);
+    });
+  }
+
+  function renderList() {
+    if (listTimer) { clearTimeout(listTimer); listTimer = 0; }
+    var me = state && state.me;
+    listX = me && me.gx;
+    listY = me && me.gy;
+    listAt = Date.now();
+    listScale = ML.mapScale(state);
+    listGroups = ML.group(phMk && phMk.mk, me, listScale);
+    layoutList();
+  }
+
+  function layoutList() {
+    var grouped = ML.filter(listGroups, listSearch.value, listType.value);
+    var total = 0, matches = 0;
+    listGroups.forEach(function (g) { total += g.items.length; });
+    rowStep = clamp(Math.round(54 * (curSc || 1)), 49, 76);
+    headStep = clamp(Math.round(34 * (curSc || 1)), 30, 50);
+    listBox.style.setProperty('--prow-h', rowStep + 'px');
+    listBox.style.setProperty('--phead-h', headStep + 'px');
+    grouped.forEach(function (g, idx) {
+      var view = listViews[idx];
+      if (!view) {
+        var el = document.createElement('div');
+        el.className = 'pgroup';
+        var head = document.createElement('div');
+        head.className = 'pgh';
+        el.appendChild(head);
+        listBox.appendChild(el);
+        view = listViews[idx] = { el: el, head: head, rows: new Map() };
+      }
+      view.items = g.items;
+      matches += g.items.length;
+      view.height = headStep + g.items.length * rowStep;
+      view.el.style.height = view.height + 'px';
+      var title = g.label + ' · ' + g.items.length;
+      if (view.head.textContent !== title) view.head.textContent = title;
+    });
+    while (listViews.length > grouped.length) listViews.pop().el.remove();
+    var empty = $('listEmpty');
+    empty.classList.toggle('hide', matches > 0);
+    if (!matches) empty.textContent = total ? T('没有匹配的标点') : T('现在没有标点。电脑上加的、手机上打的都会出现在这里。');
+    var count = $('listCount'), label = matches + ' / ' + total;
+    if (count.textContent !== label) count.textContent = label;
+    $('listReset').disabled = !listSearch.value && !listType.value;
+    drawListRows();
+  }
+
+  // 吸顶组标题始终保留。每组只挂视口及其上下三行，滚动时复用重叠的按钮。
+  function drawListRows() {
+    var top = -listBox.scrollTop, height = listBox.clientHeight;
+    listViews.forEach(function (v) {
+      var range = ML.visibleRows(v.items.length, top + headStep, height, rowStep);
+      top += v.height;
+      v.rows.forEach(function (row, idx) {
+        if (idx < range[0] || idx >= range[1]) { row.remove(); v.rows.delete(idx); }
+      });
+      var after = null;
+      for (var i = range[1] - 1; i >= range[0]; i--) {
+        var item = v.items[i], row = v.rows.get(i);
+        if (!row) {
+          row = document.createElement('button');
+          row.type = 'button';
+          row.className = 'prow';
+          row.appendChild(document.createElement('span')).className = 'pn';
+          row.appendChild(document.createElement('span')).className = 'pd';
+          row.onclick = pickRow;
+          v.el.insertBefore(row, after);
+          v.rows.set(i, row);
+        }
+        after = row;
+        row.pin = item;
+        row.style.top = (headStep + i * rowStep) + 'px';
+        if (row.firstChild.textContent !== item.title) row.firstChild.textContent = item.title;
+        if (row.lastChild.textContent !== item.ds) row.lastChild.textContent = item.ds;
+      }
+    });
+  }
+
+  function pickRow() {
+    flyTo(this.pin.gx, this.pin.gy);
+    closeList(false);
+  }
+
+  function showList(fromSheet) {
+    // 手机可能暂时命中旧缓存。列表依赖不全时不影响配对、地图和打点。
+    if (!listSearch || !listBox || !listType || !window.ML || !ML.filter) return;
+    listFromSheet = fromSheet;
+    $('sheet').classList.add('hide');
+    $('main').classList.add('list-open');
+    $('plist').classList.remove('hide');
+    listOptions();
+    resize();
+    listOpen = true;
+    renderList();
+  }
+
+  function closeList(back) {
+    listOpen = false;
+    if (listTimer) { clearTimeout(listTimer); listTimer = 0; }
+    if (listRaf) { cancelAnimationFrame(listRaf); listRaf = 0; }
+    listSearch.blur();
+    $('plist').classList.add('hide');
+    $('main').classList.remove('list-open');
+    if (back && listFromSheet) $('sheet').classList.remove('hide');
+    listGroups = [];
+    while (listViews.length) listViews.pop().el.remove();
+    resize();
+  }
+
+  function filterList() {
+    if (!listOpen) return;
+    listBox.scrollTop = 0;
+    layoutList();
+  }
+
+  if (listSearch && listType && listBox) {
+    listSearch.oninput = filterList;
+    listSearch.onkeydown = function (e) {
+      if (e.key === 'Enter' && !e.isComposing) this.blur();
+    };
+    listType.onchange = filterList;
+    $('listReset').onclick = function () {
+      listSearch.value = '';
+      listType.value = '';
+      filterList();
+    };
+    listBox.addEventListener('scroll', function () {
+      if (listOpen && !listRaf) listRaf = requestAnimationFrame(function () {
+        listRaf = 0;
+        if (listOpen) drawListRows();
+      });
+    }, { passive: true });
   }
 
   $('zin').onclick = function () { zoomBy(1.35); };  $('zout').onclick = function () { zoomBy(1 / 1.35); };
   $('fit').onclick = fitAll;
   $('me').onclick = goMe;
 
-  $('menu').onclick = function () { $('sheet').classList.remove('hide'); };
+  $('menu').onclick = function () {
+    if (listOpen) closeList(false);
+    $('sheet').classList.remove('hide');
+  };
   $('closeSheet').onclick = function () { $('sheet').classList.add('hide'); };
-  if ($('openList')) $('openList').onclick = function () { renderList(); $('plist').classList.remove('hide'); };
-  if ($('closeList')) $('closeList').onclick = function () { $('plist').classList.add('hide'); };
+  if ($('openList')) $('openList').onclick = function () { showList(true); };
+  if ($('quickList')) $('quickList').onclick = function () { showList(false); };
+  if ($('closeList')) $('closeList').onclick = function () { closeList(true); };
 
   $('oPeer').onchange = function () { opt.peer = this.checked; saveOpt(); dirty = true; };
   $('oMark').onchange = function () { opt.mark = this.checked; saveOpt(); dirty = true; };
@@ -706,7 +841,7 @@
   // 两张表放两处迟早对不上（漏一个类型，那类点就在列表里归错组）。
   // mklist.js 万一没加载上，退回只有「收藏」一类，至少还能打点
   var MK_PICK = (typeof ML !== 'undefined' && ML.TYPES)
-    ? ML.TYPES : [['custom', '★ 收藏']];
+    ? (ML.QUICK || ML.TYPES) : [['custom', '★ 收藏']];
   var markMode = 0;
   var pending = null;
   var pickType = 'custom';
@@ -893,6 +1028,12 @@
   }
 
   /* ---------- 启动 ---------- */
+  // 局域网策略只允许外部脚本，首屏翻译也在这里执行。
+  if (window.PI) {
+    PI.detect();
+    PI.apply(document.body);
+    document.title = T('SCUM 小地图 · 手机');
+  }
   window.addEventListener('resize', function () { resize(); });
   window.addEventListener('orientationchange', function () { setTimeout(resize, 260); });
 
@@ -1015,13 +1156,9 @@
   }
 
   requestAnimationFrame(loop);
-})();
 
-// 第一百零八批：能离线就离线。局域网 http 下浏览器不给注册 Service Worker
-// （非安全上下文），静默跳过 —— 这是规矩，不是出错。真挂上 https
-// （Tailscale Serve 或者自己的反代）之后，这里才真的接管离线缓存
-// 第一百一十八批：跨网页面走的是公网 https，但没部署 sw.js（不缓存中转页面，
-// 免得旧版本一直赖在手机里），所以这条只留给局域网
-if (!NET && 'serviceWorker' in navigator && window.isSecureContext) {
-  navigator.serviceWorker.register('sw.js').catch(function () {});
-}
+  // NET 是页内变量。仅在可信的局域网页注册，跨网中转页不缓存。
+  if (!NET && 'serviceWorker' in navigator && window.isSecureContext) {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  }
+})();

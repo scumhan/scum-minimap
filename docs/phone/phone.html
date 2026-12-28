@@ -13,6 +13,7 @@
      局域网下页面在根（/），公网托管在 /scum-minimap/phone/ 下，
      绝对路径 /phone/x 到了公网就是 404。相对路径两边都对 -->
 <link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="phone.css">
 </head>
@@ -25,14 +26,14 @@
 
     <!-- 局域网：同一个 WiFi 下，填 6 位配对码 -->
     <div id="pairLan">
-      <p class="tip">在电脑上打开 设置 → 📱 手机 → 📡 局域网，把 6 位配对码填在这里</p>
+      <p class="tip">在电脑上打开 设置 → 👥 队友 → 📱 手机 → 📡 局域网，把 6 位配对码填在这里</p>
       <input id="code" class="code" type="tel" inputmode="numeric" autocomplete="one-time-code"
              maxlength="6" placeholder="000000" aria-label="配对码">
     </div>
 
     <!-- 第一百一十八批：跨网。人不在家，走公共中转，填房间号和密码 -->
     <div id="pairNet" class="hide">
-      <p class="tip">不在家也能看：填电脑上 设置 → 📱 手机 → 🌐 跨网 里的房间号和密码</p>
+      <p class="tip">不在家也能看：填电脑上 设置 → 👥 队友 → 📱 手机 → 🌐 跨网 里的房间号和密码</p>
       <input id="nroom" class="name" type="text" maxlength="24" autocomplete="off"
              autocapitalize="none" autocorrect="off" spellcheck="false"
              placeholder="房间号" aria-label="房间号">
@@ -46,7 +47,7 @@
     <input id="name" class="name" type="text" maxlength="16" placeholder="这台手机的名字（可不填）" aria-label="设备名">
     <button id="go" class="big">连接</button>
     <p id="err" class="err"></p>
-    <p class="tip" style="margin-top:14px"><a id="switchMode" href="#" style="color:#7fd1ff">改用跨网 / 局域网</a></p>
+    <p class="tip switch"><a id="switchMode" href="#">改用跨网 / 局域网</a></p>
   </div>
 </section>
 
@@ -68,6 +69,7 @@
     <button id="zin" class="b">＋</button>
     <button id="zout" class="b">－</button>
     <button id="mark" class="b wide">⚑ 打点</button>
+    <button id="quickList" type="button" class="b" aria-label="标点列表" title="标点列表">☷</button>
     <button id="menu" class="b">⋯</button>
   </div>
 
@@ -110,9 +112,20 @@
   <!-- 第一百一十五批：标点列表，按类型分组、组内按远近排 -->
   <div id="plist" class="sheet hide">
     <div class="sheet-in">
-      <h4>标点列表</h4>
-      <div id="plistBody" class="plist"></div>
-      <button id="closeList" class="big">收起</button>
+      <div class="phead">
+        <h4>标点列表</h4>
+        <output id="listCount" aria-live="polite"></output>
+        <button id="closeList" type="button">收起</button>
+      </div>
+      <div class="pfilter">
+        <input id="listSearch" type="search" placeholder="搜索标点" aria-label="搜索标点"
+               maxlength="80" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+        <select id="listType" aria-label="全部类型"><option value="">全部类型</option></select>
+        <button id="listReset" type="button" aria-label="清除筛选" title="清除筛选" disabled>↺</button>
+      </div>
+      <div id="plistBody" class="plist">
+        <p id="listEmpty" class="pempty hide" role="status"></p>
+      </div>
     </div>
   </div>
 </section>
@@ -122,11 +135,5 @@
 <script src="pairparse.js"></script>
 <script src="net.js?v=131"></script>
 <script src="phone.js"></script>
-<script>
-  // 手机页多语言：?lang= → 上次选的 → 系统语言。连上电脑后由电脑的设置覆盖
-  PI.setLang(PI.detect());
-  PI.apply(document.body);
-  document.title = T(document.title);
-</script>
 </body>
 </html>

@@ -31,17 +31,19 @@ html, body {
 
 /* ---------- 配对 ---------- */
 #pair {
-  display: flex; align-items: center; justify-content: center;
+  display: flex; align-items: flex-start; justify-content: center; overflow-y: auto;
   padding: calc(20px + env(safe-area-inset-top)) 20px calc(20px + env(safe-area-inset-bottom));
   background: radial-gradient(circle at 50% 0%, #16242e 0%, var(--bg) 65%);
 }
-.card { width: 100%; max-width: 380px; text-align: center; }
+.card { width: 100%; max-width: 380px; text-align: center; margin: auto 0; }
 .logo {
   font-size: calc(26px * var(--ui)); letter-spacing: 3px; font-weight: 800; color: var(--acc);
   text-shadow: 0 0 22px rgba(127, 212, 255, .35);
 }
 .logo em { display: block; font-size: calc(11px * var(--ui)); letter-spacing: 6px; font-style: normal; color: var(--dim); margin-top: 4px; }
 .tip { color: var(--dim); font-size: calc(13px * var(--ui)); margin: 18px 0 16px; line-height: 1.7; }
+.tip.switch { margin-top: 14px; }
+#switchMode { color: #7fd1ff; }
 
 .code {
   width: 100%; height: calc(64px * var(--ui)); margin-bottom: 10px;
@@ -196,29 +198,95 @@ html, body {
   .hud { padding-top: calc(4px + env(safe-area-inset-top)); }
 }
 
-/* ---------- 第一百一十五批：标点列表 ---------- */
-.plist { margin-bottom: 10px; }
+/* 列表的搜索和收起按钮不随结果滚走。横屏时列表停靠右侧，保留地图操作空间。 */
+#quickList { display: none; }
+#plist .sheet-in {
+  display: flex; flex-direction: column;
+  height: 78%; max-height: none; overflow: hidden;
+  padding: 6px 14px calc(8px + env(safe-area-inset-bottom));
+}
+.phead, .pfilter { display: flex; flex: none; gap: 8px; align-items: center; }
+.phead h4 {
+  margin: 0; color: var(--txt); font-weight: 650; font-size: clamp(15px, 1.1rem, 20px);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.phead output { color: var(--dim); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#closeList {
+  margin-left: auto; min-width: 44px; min-height: 44px; border: 0; padding: 0 4px;
+  background: transparent; color: var(--acc); font-size: clamp(14px, 1rem, 18px);
+}
+.pfilter { padding: 4px 0 8px; }
+.pfilter > * {
+  min-width: 0; height: 44px; border: 1px solid #364c5c; border-radius: 10px;
+  color: var(--txt); background: var(--bg); font-size: clamp(16px, 1rem, 19px); padding: 0 8px;
+}
+#listSearch { flex: 1; user-select: text; -webkit-user-select: text; }
+#listSearch::placeholder { color: var(--dim); }
+#listType { flex: 0 1 40%; text-overflow: ellipsis; }
+#listReset { flex: 0 0 44px; color: var(--acc); font-size: 23px; }
+#listReset:disabled { color: var(--dim); opacity: .45; }
+.pfilter > *:focus-visible, .prow:focus-visible { outline: 2px solid var(--acc); outline-offset: -2px; }
+.plist { flex: 1; overflow-y: auto; overscroll-behavior: contain; overflow-anchor: none; }
+.pgroup { position: relative; }
 /* 分组标题吸顶，往下翻一长串还知道自己在看哪一类 */
 .pgh {
   position: sticky; top: 0; z-index: 1;
-  padding: calc(8px * var(--ui)) 2px calc(6px * var(--ui));
-  font-size: calc(12px * var(--ui)); color: var(--dim);
+  height: var(--phead-h); line-height: var(--phead-h); padding: 0 2px;
+  font-size: clamp(13px, .85rem, 18px); color: var(--dim);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   background: var(--panel);
 }
 .prow {
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  width: 100%; height: calc(48px * var(--ui));
+  position: absolute; left: 0; width: 100%; height: calc(var(--prow-h) - 5px);
   padding: 0 calc(12px * var(--ui));
-  margin-bottom: 6px; border-radius: 10px;
+  margin: 0; border-radius: 10px;
   background: rgba(19, 28, 35, .92); border: 1px solid var(--line); color: var(--txt);
-  font-size: calc(15px * var(--ui)); text-align: left;
+  font-size: clamp(14px, 1rem, 22px); text-align: left;
 }
 .prow:active { filter: brightness(1.25); }
 .prow .pn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.prow .pd { flex: none; color: var(--dim); font-size: calc(13px * var(--ui)); }
+.prow .pd { flex: none; color: var(--dim); font-size: clamp(13px, .86rem, 18px); font-variant-numeric: tabular-nums; }
 .pempty {
-  margin: 0 0 10px; color: var(--dim);
+  margin: 16px 0; color: var(--dim); text-align: center;
   font-size: calc(13px * var(--ui)); line-height: 1.7;
+}
+
+@media (orientation: landscape) and (min-width: 620px) {
+  #main {
+    --list-w: calc(clamp(304px, 39vw, 410px) + env(safe-area-inset-right));
+  }
+  #quickList { display: block; }
+  .hud, .bar, .mkbar {
+    padding-left: calc(10px + env(safe-area-inset-left));
+    padding-right: calc(10px + env(safe-area-inset-right));
+  }
+  #sheet { justify-content: flex-end; }
+  #sheet .sheet-in, #plist .sheet-in {
+    max-height: 100%; height: 100%; width: var(--list-w);
+    padding-top: calc(6px + env(safe-area-inset-top));
+    padding-right: calc(12px + env(safe-area-inset-right));
+    border-radius: 0; border: none; border-left: 1px solid var(--line);
+  }
+  #plist { left: auto; width: var(--list-w); }
+  #main.list-open #cv { width: calc(100% - var(--list-w)); }
+  #main.list-open .hud, #main.list-open .bar, #main.list-open .mkbar {
+    right: var(--list-w); padding-right: 10px;
+  }
+  #main.list-open #quickList { display: none; }
+  #main.list-open .bar { gap: 5px; }
+  #main.list-open .bar .b { flex-basis: 44px; padding: 0 3px; font-size: clamp(14px, 1rem, 18px); }
+  #main.list-open .bar .wide { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #main.list-open .hud { gap: 4px; }
+  #main.list-open .pill { min-width: 0; padding: 0 6px; overflow: hidden; text-overflow: ellipsis; }
+  #main.list-open .ic { flex: none; width: 44px; height: 44px; }
+  .mkbar { max-height: 100%; overflow-y: auto; }
+}
+
+@media (max-width: 380px), (orientation: landscape) and (max-width: 850px) {
+  .pfilter { gap: 5px; }
+  .pfilter input, .pfilter select { padding: 0 5px; font-size: 16px; }
+  #listType { flex-basis: 41%; }
 }
 
 /* 第一百零九批：电脑上勾了「强制横屏」，竖着拿也按上面那套紧凑排布走 ——

@@ -15,20 +15,21 @@
 // 第一百二十二批加了 pairparse.js（粘贴拆房间号密码），升到 v5
 // 第一百二十四批改了 net.js 的订阅主题（跨网连不上的根因），升到 v6 ——
 // 不升的话手机上还可能是旧壳，跨网照样连不上
-const CACHE = 'smm-phone-v6';
+// 标点筛选需要 phone.js、mklist.js、样式和翻译同步更新。局域网首页使用根路径别名。
+const CACHE = 'smm-phone-v7';
 
 // 壳文件：少一样页面就白屏，必须拿到
 const SHELL = [
   '/',
-  '/phone/phone.css',
-  '/phone/pi18n.js',
-  '/phone/mklist.js',
-  '/phone/pairparse.js',
-  '/phone/net.js',
-  '/phone/phone.js',
-  '/phone/manifest.json',
-  '/phone/icon-192.png',
-  '/phone/icon-512.png',
+  '/phone.css',
+  '/pi18n.js',
+  '/mklist.js',
+  '/pairparse.js',
+  '/net.js?v=131',
+  '/phone.js',
+  '/manifest.json',
+  '/icon-192.png',
+  '/icon-512.png',
   '/qrcode.js'
 ];
 
@@ -53,7 +54,7 @@ self.addEventListener('activate', function (e) {
   e.waitUntil((async function () {
     const keys = await caches.keys();
     await Promise.all(keys.map(function (k) {
-      if (k !== CACHE) return caches.delete(k);
+      if (k.indexOf('smm-phone-') === 0 && k !== CACHE) return caches.delete(k);
     }));
     await self.clients.claim();
   })());
