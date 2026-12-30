@@ -1,12 +1,12 @@
 {
   "format": "scum-modmgr-v1",
-  "version": "1.2.8",
+  "version": "1.2.9",
   "api": 1,
   "minHost": {
-    "minimap": "2.3.3",
-    "modmgr": "1.2.8"
+    "minimap": "2.3.4",
+    "modmgr": "1.2.9"
   },
-  "bytes": 465535,
-  "sha256": "bb19cc76895c1c14892e3edbbfdc1b9ec10a839f6645c6fa34f885f11e59eb19",
-  "signature": "NDR5RmMrV7X2w4PTPA16wMjwyQUSCKDVXbtGYEBaSBBPWB+sS5f+nm1G8OWDmHSyfa+1grQ6jqnHppiU+RI/BQ=="
+  "bytes": 760436,
+  "sha256": "50881055f4081498b118fa4ede5a259f489165aeddf3afaf30cafdb17e242f95",
+  "signature": "PMscfMNhBuS+LhbXjHtVRZyptU9K/YNCfu1KNFdxSKwvwB1Sqc4pSIimJ1O6DuO5ah4feGk7fF2+VVqAvRXBAw=="
 }
